@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-28T23:49:46.748804+09:00",
+  "generated_at": "2026-11-29T08:10:45.805725+09:00",
   "countries": {
     "us": {
       "name": "미국",
-      "crimson_desert_rank": 16,
-      "rank_diff": 1,
+      "crimson_desert_rank": 17,
+      "rank_diff": -1,
       "rivals": [
         {
           "app_id": "1091500",
@@ -22,25 +22,7 @@
           "is_discounted": true,
           "discount_pct": 10,
           "rank": 2,
-          "rank_diff": 1
-        },
-        {
-          "app_id": "2138330",
-          "name": "Cyberpunk 2077: Phantom Liberty",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 40,
-          "rank": 3,
-          "rank_diff": 1
-        },
-        {
-          "app_id": "4126040",
-          "name": "Aniimo",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 4,
-          "rank_diff": 3
+          "rank_diff": 0
         },
         {
           "app_id": "2767030",
@@ -48,8 +30,17 @@
           "is_free": true,
           "is_discounted": false,
           "discount_pct": 0,
+          "rank": 4,
+          "rank_diff": 1
+        },
+        {
+          "app_id": "4435490",
+          "name": "Call of Duty®: Modern Warfare® 4",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 15,
           "rank": 5,
-          "rank_diff": -3
+          "rank_diff": 2
         },
         {
           "app_id": "1174180",
@@ -58,16 +49,7 @@
           "is_discounted": true,
           "discount_pct": 75,
           "rank": 6,
-          "rank_diff": -1
-        },
-        {
-          "app_id": "4435490",
-          "name": "Call of Duty®: Modern Warfare® 4",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 15,
-          "rank": 7,
-          "rank_diff": -1
+          "rank_diff": 0
         },
         {
           "app_id": "730",
@@ -75,8 +57,17 @@
           "is_free": true,
           "is_discounted": false,
           "discount_pct": 0,
-          "rank": 8,
+          "rank": 7,
           "rank_diff": 1
+        },
+        {
+          "app_id": "2138330",
+          "name": "Cyberpunk 2077: Phantom Liberty",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 40,
+          "rank": 8,
+          "rank_diff": -5
         },
         {
           "app_id": "1172470",
@@ -85,7 +76,7 @@
           "is_discounted": false,
           "discount_pct": 0,
           "rank": 9,
-          "rank_diff": -1
+          "rank_diff": 0
         },
         {
           "app_id": "3393110",
@@ -94,7 +85,16 @@
           "is_discounted": false,
           "discount_pct": 0,
           "rank": 10,
-          "rank_diff": 4
+          "rank_diff": 0
+        },
+        {
+          "app_id": "4126040",
+          "name": "Aniimo",
+          "is_free": true,
+          "is_discounted": false,
+          "discount_pct": 0,
+          "rank": 11,
+          "rank_diff": -7
         },
         {
           "app_id": "3768760",
@@ -102,8 +102,17 @@
           "is_free": false,
           "is_discounted": true,
           "discount_pct": 50,
-          "rank": 11,
-          "rank_diff": 1
+          "rank": 12,
+          "rank_diff": -1
+        },
+        {
+          "app_id": "1086940",
+          "name": "Baldur's Gate 3",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 30,
+          "rank": 13,
+          "rank_diff": 2
         },
         {
           "app_id": "4080220",
@@ -111,8 +120,8 @@
           "is_free": false,
           "is_discounted": true,
           "discount_pct": 50,
-          "rank": 13,
-          "rank_diff": 3
+          "rank": 14,
+          "rank_diff": -1
         },
         {
           "app_id": "4078430",
@@ -120,236 +129,8 @@
           "is_free": false,
           "is_discounted": true,
           "discount_pct": 20,
-          "rank": 14,
-          "rank_diff": -3
-        },
-        {
-          "app_id": "1086940",
-          "name": "Baldur's Gate 3",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 30,
           "rank": 15,
-          "rank_diff": -2
-        }
-      ],
-      "all_ranks": [
-        {
-          "rank": 1,
-          "name": "Cyberpunk 2077",
-          "rank_diff": 0
-        },
-        {
-          "rank": 2,
-          "name": "Warhammer 40,000: Dawn of War IV",
-          "rank_diff": 1
-        },
-        {
-          "rank": 3,
-          "name": "Cyberpunk 2077: Phantom Liberty",
-          "rank_diff": 1
-        },
-        {
-          "rank": 4,
-          "name": "Aniimo",
-          "rank_diff": 3
-        },
-        {
-          "rank": 5,
-          "name": "Marvel Rivals",
-          "rank_diff": -3
-        },
-        {
-          "rank": 6,
-          "name": "Red Dead Redemption 2",
           "rank_diff": -1
-        },
-        {
-          "rank": 7,
-          "name": "Call of Duty®: Modern Warfare® 4",
-          "rank_diff": -1
-        },
-        {
-          "rank": 8,
-          "name": "Counter-Strike 2",
-          "rank_diff": 1
-        },
-        {
-          "rank": 9,
-          "name": "Apex Legends™",
-          "rank_diff": -1
-        },
-        {
-          "rank": 10,
-          "name": "AION 2",
-          "rank_diff": 4
-        },
-        {
-          "rank": 11,
-          "name": "007 First Light",
-          "rank_diff": 1
-        },
-        {
-          "rank": 12,
-          "name": "Steam Frame",
-          "rank_diff": -2
-        },
-        {
-          "rank": 13,
-          "name": "EA SPORTS FC™ 27",
-          "rank_diff": 3
-        },
-        {
-          "rank": 14,
-          "name": "STAR WARS: Galactic Racer™",
-          "rank_diff": -3
-        },
-        {
-          "rank": 15,
-          "name": "Baldur's Gate 3",
-          "rank_diff": -2
-        }
-      ]
-    },
-    "gb": {
-      "name": "영국",
-      "crimson_desert_rank": 20,
-      "rank_diff": 2,
-      "rivals": [
-        {
-          "app_id": "2272360",
-          "name": "Warhammer 40,000: Dawn of War IV",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 10,
-          "rank": 1,
-          "rank_diff": 1
-        },
-        {
-          "app_id": "1091500",
-          "name": "Cyberpunk 2077",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 70,
-          "rank": 2,
-          "rank_diff": -1
-        },
-        {
-          "app_id": "4080220",
-          "name": "EA SPORTS FC™ 27",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 50,
-          "rank": 3,
-          "rank_diff": 0
-        },
-        {
-          "app_id": "1174180",
-          "name": "Red Dead Redemption 2",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 75,
-          "rank": 4,
-          "rank_diff": 2
-        },
-        {
-          "app_id": "730",
-          "name": "Counter-Strike 2",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 5,
-          "rank_diff": -1
-        },
-        {
-          "app_id": "2138330",
-          "name": "Cyberpunk 2077: Phantom Liberty",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 40,
-          "rank": 6,
-          "rank_diff": -1
-        },
-        {
-          "app_id": "3768760",
-          "name": "007 First Light",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 50,
-          "rank": 7,
-          "rank_diff": 0
-        },
-        {
-          "app_id": "1172470",
-          "name": "Apex Legends™",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 9,
-          "rank_diff": -1
-        },
-        {
-          "app_id": "1086940",
-          "name": "Baldur's Gate 3",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 30,
-          "rank": 10,
-          "rank_diff": 1
-        },
-        {
-          "app_id": "4262460",
-          "name": "ROB RUN",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 11,
-          "rank_diff": 1
-        },
-        {
-          "app_id": "3240220",
-          "name": "Grand Theft Auto V Enhanced",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 56,
-          "rank": 12,
-          "rank_diff": 6
-        },
-        {
-          "app_id": "4126040",
-          "name": "Aniimo",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 13,
-          "rank_diff": 2
-        },
-        {
-          "app_id": "2947440",
-          "name": "SILENT HILL f",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 72,
-          "rank": 14,
-          "rank_diff": -1
-        },
-        {
-          "app_id": "4435490",
-          "name": "Call of Duty®: Modern Warfare® 4",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 15,
-          "rank": 15,
-          "rank_diff": 4
-        },
-        {
-          "app_id": "2767030",
-          "name": "Marvel Rivals",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 16,
-          "rank_diff": -6
         },
         {
           "app_id": "230410",
@@ -357,29 +138,253 @@
           "is_free": true,
           "is_discounted": false,
           "discount_pct": 0,
-          "rank": 17,
+          "rank": 16,
+          "rank_diff": 0
+        }
+      ],
+      "all_ranks": [
+        {
+          "rank": 1,
+          "name": "Cyberpunk 2077",
+          "rank_diff": 0
+        },
+        {
+          "rank": 2,
+          "name": "Warhammer 40,000: Dawn of War IV",
+          "rank_diff": 0
+        },
+        {
+          "rank": 3,
+          "name": "Steam Frame",
+          "rank_diff": 9
+        },
+        {
+          "rank": 4,
+          "name": "Marvel Rivals",
+          "rank_diff": 1
+        },
+        {
+          "rank": 5,
+          "name": "Call of Duty®: Modern Warfare® 4",
+          "rank_diff": 2
+        },
+        {
+          "rank": 6,
+          "name": "Red Dead Redemption 2",
+          "rank_diff": 0
+        },
+        {
+          "rank": 7,
+          "name": "Counter-Strike 2",
+          "rank_diff": 1
+        },
+        {
+          "rank": 8,
+          "name": "Cyberpunk 2077: Phantom Liberty",
+          "rank_diff": -5
+        },
+        {
+          "rank": 9,
+          "name": "Apex Legends™",
+          "rank_diff": 0
+        },
+        {
+          "rank": 10,
+          "name": "AION 2",
+          "rank_diff": 0
+        },
+        {
+          "rank": 11,
+          "name": "Aniimo",
+          "rank_diff": -7
+        },
+        {
+          "rank": 12,
+          "name": "007 First Light",
           "rank_diff": -1
         },
         {
-          "app_id": "3393110",
-          "name": "AION 2",
+          "rank": 13,
+          "name": "Baldur's Gate 3",
+          "rank_diff": 2
+        },
+        {
+          "rank": 14,
+          "name": "EA SPORTS FC™ 27",
+          "rank_diff": -1
+        },
+        {
+          "rank": 15,
+          "name": "STAR WARS: Galactic Racer™",
+          "rank_diff": -1
+        },
+        {
+          "rank": 16,
+          "name": "Warframe",
+          "rank_diff": 0
+        }
+      ]
+    },
+    "gb": {
+      "name": "영국",
+      "crimson_desert_rank": 19,
+      "rank_diff": 1,
+      "rivals": [
+        {
+          "app_id": "2272360",
+          "name": "Warhammer 40,000: Dawn of War IV",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 10,
+          "rank": 1,
+          "rank_diff": 0
+        },
+        {
+          "app_id": "1091500",
+          "name": "Cyberpunk 2077",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 70,
+          "rank": 2,
+          "rank_diff": 0
+        },
+        {
+          "app_id": "4080220",
+          "name": "EA SPORTS FC™ 27",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 50,
+          "rank": 3,
+          "rank_diff": 0
+        },
+        {
+          "app_id": "730",
+          "name": "Counter-Strike 2",
           "is_free": true,
           "is_discounted": false,
           "discount_pct": 0,
-          "rank": 18,
+          "rank": 4,
+          "rank_diff": 1
+        },
+        {
+          "app_id": "1174180",
+          "name": "Red Dead Redemption 2",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 75,
+          "rank": 5,
           "rank_diff": -1
+        },
+        {
+          "app_id": "3768760",
+          "name": "007 First Light",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 50,
+          "rank": 6,
+          "rank_diff": 1
+        },
+        {
+          "app_id": "2138330",
+          "name": "Cyberpunk 2077: Phantom Liberty",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 40,
+          "rank": 7,
+          "rank_diff": -1
+        },
+        {
+          "app_id": "1172470",
+          "name": "Apex Legends™",
+          "is_free": true,
+          "is_discounted": false,
+          "discount_pct": 0,
+          "rank": 9,
+          "rank_diff": 0
+        },
+        {
+          "app_id": "4262460",
+          "name": "ROB RUN",
+          "is_free": true,
+          "is_discounted": false,
+          "discount_pct": 0,
+          "rank": 10,
+          "rank_diff": 1
+        },
+        {
+          "app_id": "1086940",
+          "name": "Baldur's Gate 3",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 30,
+          "rank": 11,
+          "rank_diff": -1
+        },
+        {
+          "app_id": "3240220",
+          "name": "Grand Theft Auto V Enhanced",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 56,
+          "rank": 12,
+          "rank_diff": 0
+        },
+        {
+          "app_id": "2767030",
+          "name": "Marvel Rivals",
+          "is_free": true,
+          "is_discounted": false,
+          "discount_pct": 0,
+          "rank": 13,
+          "rank_diff": 3
+        },
+        {
+          "app_id": "230410",
+          "name": "Warframe",
+          "is_free": true,
+          "is_discounted": false,
+          "discount_pct": 0,
+          "rank": 15,
+          "rank_diff": 2
+        },
+        {
+          "app_id": "5527800",
+          "name": "No Asteroids",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 20,
+          "rank": 16,
+          "rank_diff": 0
+        },
+        {
+          "app_id": "2947440",
+          "name": "SILENT HILL f",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 72,
+          "rank": 17,
+          "rank_diff": -3
+        },
+        {
+          "app_id": "4435490",
+          "name": "Call of Duty®: Modern Warfare® 4",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 15,
+          "rank": 18,
+          "rank_diff": -3
         }
       ],
       "all_ranks": [
         {
           "rank": 1,
           "name": "Warhammer 40,000: Dawn of War IV",
-          "rank_diff": 1
+          "rank_diff": 0
         },
         {
           "rank": 2,
           "name": "Cyberpunk 2077",
-          "rank_diff": -1
+          "rank_diff": 0
         },
         {
           "rank": 3,
@@ -388,90 +393,85 @@
         },
         {
           "rank": 4,
-          "name": "Red Dead Redemption 2",
-          "rank_diff": 2
+          "name": "Counter-Strike 2",
+          "rank_diff": 1
         },
         {
           "rank": 5,
-          "name": "Counter-Strike 2",
+          "name": "Red Dead Redemption 2",
           "rank_diff": -1
         },
         {
           "rank": 6,
+          "name": "007 First Light",
+          "rank_diff": 1
+        },
+        {
+          "rank": 7,
           "name": "Cyberpunk 2077: Phantom Liberty",
           "rank_diff": -1
         },
         {
-          "rank": 7,
-          "name": "007 First Light",
-          "rank_diff": 0
-        },
-        {
           "rank": 8,
           "name": "Football Manager 27",
-          "rank_diff": 1
+          "rank_diff": 0
         },
         {
           "rank": 9,
           "name": "Apex Legends™",
-          "rank_diff": -1
+          "rank_diff": 0
         },
         {
           "rank": 10,
-          "name": "Baldur's Gate 3",
-          "rank_diff": 1
-        },
-        {
-          "rank": 11,
           "name": "ROB RUN",
           "rank_diff": 1
         },
         {
+          "rank": 11,
+          "name": "Baldur's Gate 3",
+          "rank_diff": -1
+        },
+        {
           "rank": 12,
           "name": "Grand Theft Auto V Enhanced",
-          "rank_diff": 6
+          "rank_diff": 0
         },
         {
           "rank": 13,
-          "name": "Aniimo",
-          "rank_diff": 2
+          "name": "Marvel Rivals",
+          "rank_diff": 3
         },
         {
           "rank": 14,
-          "name": "SILENT HILL f",
-          "rank_diff": -1
+          "name": "Dead by Daylight",
+          "rank_diff": 5
         },
         {
           "rank": 15,
-          "name": "Call of Duty®: Modern Warfare® 4",
-          "rank_diff": 4
+          "name": "Warframe",
+          "rank_diff": 2
         },
         {
           "rank": 16,
-          "name": "Marvel Rivals",
-          "rank_diff": -6
+          "name": "No Asteroids",
+          "rank_diff": 0
         },
         {
           "rank": 17,
-          "name": "Warframe",
-          "rank_diff": -1
+          "name": "SILENT HILL f",
+          "rank_diff": -3
         },
         {
           "rank": 18,
-          "name": "AION 2",
-          "rank_diff": -1
-        },
-        {
-          "rank": 19,
-          "name": "Dead by Daylight",
-          "rank_diff": -5
+          "name": "Call of Duty®: Modern Warfare® 4",
+          "rank_diff": -3
         }
       ]
     },
     "de": {
       "name": "독일",
-      "crimson_desert_rank": 18,
-      "rank_diff": 4,
+      "crimson_desert_rank": 22,
+      "rank_diff": -4,
       "rivals": [
         {
           "app_id": "1091500",
@@ -489,7 +489,7 @@
           "is_discounted": true,
           "discount_pct": 10,
           "rank": 2,
-          "rank_diff": 1
+          "rank_diff": 0
         },
         {
           "app_id": "4080220",
@@ -498,7 +498,7 @@
           "is_discounted": true,
           "discount_pct": 50,
           "rank": 3,
-          "rank_diff": -1
+          "rank_diff": 0
         },
         {
           "app_id": "3393110",
@@ -510,22 +510,22 @@
           "rank_diff": 0
         },
         {
+          "app_id": "730",
+          "name": "Counter-Strike 2",
+          "is_free": true,
+          "is_discounted": false,
+          "discount_pct": 0,
+          "rank": 5,
+          "rank_diff": 3
+        },
+        {
           "app_id": "1174180",
           "name": "Red Dead Redemption 2",
           "is_free": false,
           "is_discounted": true,
           "discount_pct": 75,
-          "rank": 5,
-          "rank_diff": 2
-        },
-        {
-          "app_id": "4126040",
-          "name": "Aniimo",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
           "rank": 6,
-          "rank_diff": 0
+          "rank_diff": -1
         },
         {
           "app_id": "3768760",
@@ -534,16 +534,16 @@
           "is_discounted": true,
           "discount_pct": 50,
           "rank": 7,
-          "rank_diff": 2
+          "rank_diff": 0
         },
         {
-          "app_id": "730",
-          "name": "Counter-Strike 2",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
+          "app_id": "5527800",
+          "name": "No Asteroids",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 20,
           "rank": 8,
-          "rank_diff": -3
+          "rank_diff": 2
         },
         {
           "app_id": "2138330",
@@ -552,16 +552,16 @@
           "is_discounted": true,
           "discount_pct": 40,
           "rank": 9,
-          "rank_diff": -1
+          "rank_diff": 0
         },
         {
-          "app_id": "5527800",
-          "name": "No Asteroids",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 20,
+          "app_id": "4126040",
+          "name": "Aniimo",
+          "is_free": true,
+          "is_discounted": false,
+          "discount_pct": 0,
           "rank": 10,
-          "rank_diff": 0
+          "rank_diff": -4
         },
         {
           "app_id": "3240220",
@@ -570,7 +570,7 @@
           "is_discounted": true,
           "discount_pct": 56,
           "rank": 11,
-          "rank_diff": 1
+          "rank_diff": 0
         },
         {
           "app_id": "1172470",
@@ -579,7 +579,7 @@
           "is_discounted": false,
           "discount_pct": 0,
           "rank": 12,
-          "rank_diff": -1
+          "rank_diff": 0
         },
         {
           "app_id": "4435490",
@@ -588,7 +588,7 @@
           "is_discounted": true,
           "discount_pct": 15,
           "rank": 13,
-          "rank_diff": 2
+          "rank_diff": 0
         },
         {
           "app_id": "1771300",
@@ -596,8 +596,8 @@
           "is_free": false,
           "is_discounted": true,
           "discount_pct": 67,
-          "rank": 14,
-          "rank_diff": 0
+          "rank": 15,
+          "rank_diff": -1
         },
         {
           "app_id": "2483190",
@@ -606,16 +606,34 @@
           "is_discounted": true,
           "discount_pct": 25,
           "rank": 16,
-          "rank_diff": 4
+          "rank_diff": 0
         },
         {
-          "app_id": "2947440",
-          "name": "SILENT HILL f",
+          "app_id": "1086940",
+          "name": "Baldur's Gate 3",
           "is_free": false,
           "is_discounted": true,
-          "discount_pct": 72,
+          "discount_pct": 30,
           "rank": 17,
-          "rank_diff": -4
+          "rank_diff": 0
+        },
+        {
+          "app_id": "4262460",
+          "name": "ROB RUN",
+          "is_free": true,
+          "is_discounted": false,
+          "discount_pct": 0,
+          "rank": 19,
+          "rank_diff": 0
+        },
+        {
+          "app_id": "236390",
+          "name": "War Thunder",
+          "is_free": true,
+          "is_discounted": false,
+          "discount_pct": 0,
+          "rank": 20,
+          "rank_diff": 0
         }
       ],
       "all_ranks": [
@@ -627,12 +645,12 @@
         {
           "rank": 2,
           "name": "Warhammer 40,000: Dawn of War IV",
-          "rank_diff": 1
+          "rank_diff": 0
         },
         {
           "rank": 3,
           "name": "EA SPORTS FC™ 27",
-          "rank_diff": -1
+          "rank_diff": 0
         },
         {
           "rank": 4,
@@ -641,75 +659,95 @@
         },
         {
           "rank": 5,
-          "name": "Red Dead Redemption 2",
-          "rank_diff": 2
+          "name": "Counter-Strike 2",
+          "rank_diff": 3
         },
         {
           "rank": 6,
-          "name": "Aniimo",
-          "rank_diff": 0
+          "name": "Red Dead Redemption 2",
+          "rank_diff": -1
         },
         {
           "rank": 7,
           "name": "007 First Light",
-          "rank_diff": 2
+          "rank_diff": 0
         },
         {
           "rank": 8,
-          "name": "Counter-Strike 2",
-          "rank_diff": -3
+          "name": "No Asteroids",
+          "rank_diff": 2
         },
         {
           "rank": 9,
           "name": "Cyberpunk 2077: Phantom Liberty",
-          "rank_diff": -1
+          "rank_diff": 0
         },
         {
           "rank": 10,
-          "name": "No Asteroids",
-          "rank_diff": 0
+          "name": "Aniimo",
+          "rank_diff": -4
         },
         {
           "rank": 11,
           "name": "Grand Theft Auto V Enhanced",
-          "rank_diff": 1
+          "rank_diff": 0
         },
         {
           "rank": 12,
           "name": "Apex Legends™",
-          "rank_diff": -1
+          "rank_diff": 0
         },
         {
           "rank": 13,
           "name": "Call of Duty®: Modern Warfare® 4",
-          "rank_diff": 2
+          "rank_diff": 0
         },
         {
           "rank": 14,
-          "name": "Kingdom Come: Deliverance II",
+          "name": "Steam Frame",
           "rank_diff": 0
         },
         {
           "rank": 15,
-          "name": "Euro Truck Simulator 2",
-          "rank_diff": 4
+          "name": "Kingdom Come: Deliverance II",
+          "rank_diff": -1
         },
         {
           "rank": 16,
           "name": "Forza Horizon 6",
-          "rank_diff": 4
+          "rank_diff": 0
         },
         {
           "rank": 17,
-          "name": "SILENT HILL f",
-          "rank_diff": -4
+          "name": "Baldur's Gate 3",
+          "rank_diff": 0
+        },
+        {
+          "rank": 18,
+          "name": "Euro Truck Simulator 2",
+          "rank_diff": -3
+        },
+        {
+          "rank": 19,
+          "name": "ROB RUN",
+          "rank_diff": 0
+        },
+        {
+          "rank": 20,
+          "name": "War Thunder",
+          "rank_diff": 0
+        },
+        {
+          "rank": 21,
+          "name": "How They Built the Pyramids",
+          "rank_diff": 0
         }
       ]
     },
     "fr": {
       "name": "프랑스",
-      "crimson_desert_rank": 15,
-      "rank_diff": 4,
+      "crimson_desert_rank": 16,
+      "rank_diff": -1,
       "rivals": [
         {
           "app_id": "1091500",
@@ -727,16 +765,7 @@
           "is_discounted": true,
           "discount_pct": 10,
           "rank": 2,
-          "rank_diff": 3
-        },
-        {
-          "app_id": "4126040",
-          "name": "Aniimo",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 3,
-          "rank_diff": -1
+          "rank_diff": 0
         },
         {
           "app_id": "4080220",
@@ -744,8 +773,8 @@
           "is_free": false,
           "is_discounted": true,
           "discount_pct": 50,
-          "rank": 4,
-          "rank_diff": -1
+          "rank": 3,
+          "rank_diff": 1
         },
         {
           "app_id": "3393110",
@@ -753,7 +782,7 @@
           "is_free": true,
           "is_discounted": false,
           "discount_pct": 0,
-          "rank": 5,
+          "rank": 4,
           "rank_diff": 1
         },
         {
@@ -762,7 +791,7 @@
           "is_free": false,
           "is_discounted": true,
           "discount_pct": 75,
-          "rank": 6,
+          "rank": 5,
           "rank_diff": 1
         },
         {
@@ -771,17 +800,8 @@
           "is_free": false,
           "is_discounted": true,
           "discount_pct": 40,
-          "rank": 7,
-          "rank_diff": -3
-        },
-        {
-          "app_id": "1086940",
-          "name": "Baldur's Gate 3",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 30,
-          "rank": 8,
-          "rank_diff": 3
+          "rank": 6,
+          "rank_diff": 1
         },
         {
           "app_id": "4262460",
@@ -789,6 +809,24 @@
           "is_free": true,
           "is_discounted": false,
           "discount_pct": 0,
+          "rank": 7,
+          "rank_diff": 2
+        },
+        {
+          "app_id": "4126040",
+          "name": "Aniimo",
+          "is_free": true,
+          "is_discounted": false,
+          "discount_pct": 0,
+          "rank": 8,
+          "rank_diff": -5
+        },
+        {
+          "app_id": "1086940",
+          "name": "Baldur's Gate 3",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 30,
           "rank": 9,
           "rank_diff": -1
         },
@@ -799,7 +837,7 @@
           "is_discounted": true,
           "discount_pct": 15,
           "rank": 10,
-          "rank_diff": 2
+          "rank_diff": 0
         },
         {
           "app_id": "3768760",
@@ -808,14 +846,14 @@
           "is_discounted": true,
           "discount_pct": 50,
           "rank": 11,
-          "rank_diff": 2
+          "rank_diff": 0
         },
         {
-          "app_id": "3240220",
-          "name": "Grand Theft Auto V Enhanced",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 56,
+          "app_id": "730",
+          "name": "Counter-Strike 2",
+          "is_free": true,
+          "is_discounted": false,
+          "discount_pct": 0,
           "rank": 12,
           "rank_diff": 2
         },
@@ -826,16 +864,25 @@
           "is_discounted": false,
           "discount_pct": 0,
           "rank": 13,
-          "rank_diff": -4
+          "rank_diff": 0
         },
         {
-          "app_id": "730",
-          "name": "Counter-Strike 2",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
+          "app_id": "3240220",
+          "name": "Grand Theft Auto V Enhanced",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 56,
           "rank": 14,
-          "rank_diff": -4
+          "rank_diff": -2
+        },
+        {
+          "app_id": "5527800",
+          "name": "No Asteroids",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 20,
+          "rank": 15,
+          "rank_diff": 0
         }
       ],
       "all_ranks": [
@@ -847,74 +894,79 @@
         {
           "rank": 2,
           "name": "Warhammer 40,000: Dawn of War IV",
-          "rank_diff": 3
+          "rank_diff": 0
         },
         {
           "rank": 3,
-          "name": "Aniimo",
-          "rank_diff": -1
+          "name": "EA SPORTS FC™ 27",
+          "rank_diff": 1
         },
         {
           "rank": 4,
-          "name": "EA SPORTS FC™ 27",
-          "rank_diff": -1
-        },
-        {
-          "rank": 5,
           "name": "AION 2",
           "rank_diff": 1
         },
         {
-          "rank": 6,
+          "rank": 5,
           "name": "Red Dead Redemption 2",
           "rank_diff": 1
         },
         {
-          "rank": 7,
+          "rank": 6,
           "name": "Cyberpunk 2077: Phantom Liberty",
-          "rank_diff": -3
+          "rank_diff": 1
+        },
+        {
+          "rank": 7,
+          "name": "ROB RUN",
+          "rank_diff": 2
         },
         {
           "rank": 8,
-          "name": "Baldur's Gate 3",
-          "rank_diff": 3
+          "name": "Aniimo",
+          "rank_diff": -5
         },
         {
           "rank": 9,
-          "name": "ROB RUN",
+          "name": "Baldur's Gate 3",
           "rank_diff": -1
         },
         {
           "rank": 10,
           "name": "Call of Duty®: Modern Warfare® 4",
-          "rank_diff": 2
+          "rank_diff": 0
         },
         {
           "rank": 11,
           "name": "007 First Light",
-          "rank_diff": 2
+          "rank_diff": 0
         },
         {
           "rank": 12,
-          "name": "Grand Theft Auto V Enhanced",
+          "name": "Counter-Strike 2",
           "rank_diff": 2
         },
         {
           "rank": 13,
           "name": "Apex Legends™",
-          "rank_diff": -4
+          "rank_diff": 0
         },
         {
           "rank": 14,
-          "name": "Counter-Strike 2",
-          "rank_diff": -4
+          "name": "Grand Theft Auto V Enhanced",
+          "rank_diff": -2
+        },
+        {
+          "rank": 15,
+          "name": "No Asteroids",
+          "rank_diff": 0
         }
       ]
     },
     "ca": {
       "name": "캐나다",
-      "crimson_desert_rank": 16,
-      "rank_diff": 4,
+      "crimson_desert_rank": 14,
+      "rank_diff": 2,
       "rivals": [
         {
           "app_id": "1091500",
@@ -935,31 +987,22 @@
           "rank_diff": 0
         },
         {
-          "app_id": "2138330",
-          "name": "Cyberpunk 2077: Phantom Liberty",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 40,
-          "rank": 3,
-          "rank_diff": 0
-        },
-        {
           "app_id": "1174180",
           "name": "Red Dead Redemption 2",
           "is_free": false,
           "is_discounted": true,
           "discount_pct": 75,
-          "rank": 4,
-          "rank_diff": 0
+          "rank": 3,
+          "rank_diff": 1
         },
         {
-          "app_id": "4126040",
-          "name": "Aniimo",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 5,
-          "rank_diff": 0
+          "app_id": "2138330",
+          "name": "Cyberpunk 2077: Phantom Liberty",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 40,
+          "rank": 4,
+          "rank_diff": -1
         },
         {
           "app_id": "730",
@@ -980,13 +1023,13 @@
           "rank_diff": 0
         },
         {
-          "app_id": "4080220",
-          "name": "EA SPORTS FC™ 27",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 50,
+          "app_id": "1172470",
+          "name": "Apex Legends™",
+          "is_free": true,
+          "is_discounted": false,
+          "discount_pct": 0,
           "rank": 8,
-          "rank_diff": 3
+          "rank_diff": 6
         },
         {
           "app_id": "4435490",
@@ -995,16 +1038,16 @@
           "is_discounted": true,
           "discount_pct": 15,
           "rank": 9,
-          "rank_diff": 3
+          "rank_diff": 0
         },
         {
-          "app_id": "216150",
-          "name": "MapleStory",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
+          "app_id": "4080220",
+          "name": "EA SPORTS FC™ 27",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 50,
           "rank": 10,
-          "rank_diff": -1
+          "rank_diff": -2
         },
         {
           "app_id": "3768760",
@@ -1013,7 +1056,7 @@
           "is_discounted": true,
           "discount_pct": 50,
           "rank": 11,
-          "rank_diff": 3
+          "rank_diff": 0
         },
         {
           "app_id": "2767030",
@@ -1022,25 +1065,7 @@
           "is_discounted": false,
           "discount_pct": 0,
           "rank": 12,
-          "rank_diff": -4
-        },
-        {
-          "app_id": "2947440",
-          "name": "SILENT HILL f",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 72,
-          "rank": 13,
           "rank_diff": 0
-        },
-        {
-          "app_id": "1172470",
-          "name": "Apex Legends™",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 14,
-          "rank_diff": -4
         },
         {
           "app_id": "3240220",
@@ -1048,8 +1073,8 @@
           "is_free": false,
           "is_discounted": true,
           "discount_pct": 56,
-          "rank": 15,
-          "rank_diff": 1
+          "rank": 13,
+          "rank_diff": 2
         }
       ],
       "all_ranks": [
@@ -1065,17 +1090,17 @@
         },
         {
           "rank": 3,
-          "name": "Cyberpunk 2077: Phantom Liberty",
-          "rank_diff": 0
+          "name": "Red Dead Redemption 2",
+          "rank_diff": 1
         },
         {
           "rank": 4,
-          "name": "Red Dead Redemption 2",
-          "rank_diff": 0
+          "name": "Cyberpunk 2077: Phantom Liberty",
+          "rank_diff": -1
         },
         {
           "rank": 5,
-          "name": "Aniimo",
+          "name": "Steam Frame",
           "rank_diff": 0
         },
         {
@@ -1090,68 +1115,58 @@
         },
         {
           "rank": 8,
-          "name": "EA SPORTS FC™ 27",
-          "rank_diff": 3
+          "name": "Apex Legends™",
+          "rank_diff": 6
         },
         {
           "rank": 9,
           "name": "Call of Duty®: Modern Warfare® 4",
-          "rank_diff": 3
+          "rank_diff": 0
         },
         {
           "rank": 10,
-          "name": "MapleStory",
-          "rank_diff": -1
+          "name": "EA SPORTS FC™ 27",
+          "rank_diff": -2
         },
         {
           "rank": 11,
           "name": "007 First Light",
-          "rank_diff": 3
+          "rank_diff": 0
         },
         {
           "rank": 12,
           "name": "Marvel Rivals",
-          "rank_diff": -4
-        },
-        {
-          "rank": 13,
-          "name": "SILENT HILL f",
           "rank_diff": 0
         },
         {
-          "rank": 14,
-          "name": "Apex Legends™",
-          "rank_diff": -4
-        },
-        {
-          "rank": 15,
+          "rank": 13,
           "name": "Grand Theft Auto V Enhanced",
-          "rank_diff": 1
+          "rank_diff": 2
         }
       ]
     },
     "br": {
       "name": "브라질",
-      "crimson_desert_rank": 35,
-      "rank_diff": -6,
+      "crimson_desert_rank": 22,
+      "rank_diff": 13,
       "rivals": [
-        {
-          "app_id": "1091500",
-          "name": "Cyberpunk 2077",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 70,
-          "rank": 1,
-          "rank_diff": 0
-        },
         {
           "app_id": "1174180",
           "name": "Red Dead Redemption 2",
           "is_free": false,
           "is_discounted": true,
           "discount_pct": 75,
+          "rank": 1,
+          "rank_diff": 1
+        },
+        {
+          "app_id": "1091500",
+          "name": "Cyberpunk 2077",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 70,
           "rank": 2,
-          "rank_diff": 0
+          "rank_diff": -1
         },
         {
           "app_id": "4080220",
@@ -1172,22 +1187,13 @@
           "rank_diff": 0
         },
         {
-          "app_id": "2138330",
-          "name": "Cyberpunk 2077: Phantom Liberty",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 40,
-          "rank": 5,
-          "rank_diff": 0
-        },
-        {
           "app_id": "3240220",
           "name": "Grand Theft Auto V Enhanced",
           "is_free": false,
           "is_discounted": true,
           "discount_pct": 56,
-          "rank": 6,
-          "rank_diff": 0
+          "rank": 5,
+          "rank_diff": 1
         },
         {
           "app_id": "3393110",
@@ -1195,8 +1201,17 @@
           "is_free": true,
           "is_discounted": false,
           "discount_pct": 0,
+          "rank": 6,
+          "rank_diff": 1
+        },
+        {
+          "app_id": "2138330",
+          "name": "Cyberpunk 2077: Phantom Liberty",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 40,
           "rank": 7,
-          "rank_diff": 0
+          "rank_diff": -2
         },
         {
           "app_id": "1086940",
@@ -1205,7 +1220,7 @@
           "is_discounted": true,
           "discount_pct": 30,
           "rank": 8,
-          "rank_diff": 1
+          "rank_diff": 0
         },
         {
           "app_id": "2947440",
@@ -1214,7 +1229,7 @@
           "is_discounted": true,
           "discount_pct": 72,
           "rank": 9,
-          "rank_diff": -1
+          "rank_diff": 0
         },
         {
           "app_id": "1172620",
@@ -1222,8 +1237,8 @@
           "is_free": false,
           "is_discounted": true,
           "discount_pct": 65,
-          "rank": 10,
-          "rank_diff": 2
+          "rank": 11,
+          "rank_diff": -1
         },
         {
           "app_id": "1593500",
@@ -1232,70 +1247,7 @@
           "is_discounted": true,
           "discount_pct": 60,
           "rank": 12,
-          "rank_diff": -1
-        },
-        {
-          "app_id": "4126040",
-          "name": "Aniimo",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 13,
-          "rank_diff": 2
-        },
-        {
-          "app_id": "4356430",
-          "name": "NBA 2K27",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 55,
-          "rank": 14,
-          "rank_diff": -1
-        },
-        {
-          "app_id": "4435490",
-          "name": "Call of Duty®: Modern Warfare® 4",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 15,
-          "rank": 15,
-          "rank_diff": 2
-        },
-        {
-          "app_id": "570",
-          "name": "Dota 2",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 16,
-          "rank_diff": 2
-        },
-        {
-          "app_id": "2124490",
-          "name": "SILENT HILL 2",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 72,
-          "rank": 17,
-          "rank_diff": -3
-        },
-        {
-          "app_id": "2215430",
-          "name": "Ghost of Tsushima DIRECTOR'S CUT",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 50,
-          "rank": 18,
-          "rank_diff": 10
-        },
-        {
-          "app_id": "2807960",
-          "name": "Battlefield™ 6",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 67,
-          "rank": 19,
-          "rank_diff": 2
+          "rank_diff": 0
         },
         {
           "app_id": "4262460",
@@ -1303,8 +1255,26 @@
           "is_free": true,
           "is_discounted": false,
           "discount_pct": 0,
-          "rank": 20,
-          "rank_diff": -4
+          "rank": 13,
+          "rank_diff": 7
+        },
+        {
+          "app_id": "570",
+          "name": "Dota 2",
+          "is_free": true,
+          "is_discounted": false,
+          "discount_pct": 0,
+          "rank": 14,
+          "rank_diff": 2
+        },
+        {
+          "app_id": "2807960",
+          "name": "Battlefield™ 6",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 67,
+          "rank": 15,
+          "rank_diff": 4
         },
         {
           "app_id": "990080",
@@ -1312,17 +1282,17 @@
           "is_free": false,
           "is_discounted": true,
           "discount_pct": 90,
-          "rank": 21,
-          "rank_diff": -2
+          "rank": 16,
+          "rank_diff": 5
         },
         {
-          "app_id": "2909400",
-          "name": "FINAL FANTASY VII REBIRTH",
+          "app_id": "4356430",
+          "name": "NBA 2K27",
           "is_free": false,
           "is_discounted": true,
-          "discount_pct": 85,
-          "rank": 22,
-          "rank_diff": 2
+          "discount_pct": 55,
+          "rank": 17,
+          "rank_diff": -3
         },
         {
           "app_id": "268910",
@@ -1330,98 +1300,8 @@
           "is_free": false,
           "is_discounted": true,
           "discount_pct": 30,
-          "rank": 23,
-          "rank_diff": -3
-        },
-        {
-          "app_id": "1817070",
-          "name": "Marvel’s Spider-Man Remastered",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 60,
-          "rank": 24,
-          "rank_diff": 3
-        },
-        {
-          "app_id": "2483190",
-          "name": "Forza Horizon 6",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 25,
-          "rank": 25,
-          "rank_diff": -3
-        },
-        {
-          "app_id": "2531310",
-          "name": "The Last of Us™ Part II Remastered",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 33,
-          "rank": 26,
-          "rank_diff": 0
-        },
-        {
-          "app_id": "2322010",
-          "name": "God of War Ragnarök",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 33,
-          "rank": 27,
-          "rank_diff": 0
-        },
-        {
-          "app_id": "2767030",
-          "name": "Marvel Rivals",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 28,
-          "rank_diff": -3
-        },
-        {
-          "app_id": "1888930",
-          "name": "The Last of Us™ Part I",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 50,
-          "rank": 29,
-          "rank_diff": 0
-        },
-        {
-          "app_id": "3768760",
-          "name": "007 First Light",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 50,
-          "rank": 30,
-          "rank_diff": -7
-        },
-        {
-          "app_id": "1222140",
-          "name": "Detroit: Become Human",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 90,
-          "rank": 31,
-          "rank_diff": -5
-        },
-        {
-          "app_id": "1222680",
-          "name": "Need for Speed™ Heat",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 95,
-          "rank": 32,
-          "rank_diff": 0
-        },
-        {
-          "app_id": "1259420",
-          "name": "Days Gone",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 67,
-          "rank": 33,
-          "rank_diff": 0
+          "rank": 18,
+          "rank_diff": 5
         },
         {
           "app_id": "1426210",
@@ -1429,20 +1309,38 @@
           "is_free": false,
           "is_discounted": true,
           "discount_pct": 80,
-          "rank": 34,
-          "rank_diff": 0
+          "rank": 19,
+          "rank_diff": 15
+        },
+        {
+          "app_id": "4435490",
+          "name": "Call of Duty®: Modern Warfare® 4",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 15,
+          "rank": 20,
+          "rank_diff": -5
+        },
+        {
+          "app_id": "2531310",
+          "name": "The Last of Us™ Part II Remastered",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 33,
+          "rank": 21,
+          "rank_diff": 5
         }
       ],
       "all_ranks": [
         {
           "rank": 1,
-          "name": "Cyberpunk 2077",
-          "rank_diff": 0
+          "name": "Red Dead Redemption 2",
+          "rank_diff": 1
         },
         {
           "rank": 2,
-          "name": "Red Dead Redemption 2",
-          "rank_diff": 0
+          "name": "Cyberpunk 2077",
+          "rank_diff": -1
         },
         {
           "rank": 3,
@@ -1456,160 +1354,95 @@
         },
         {
           "rank": 5,
-          "name": "Cyberpunk 2077: Phantom Liberty",
-          "rank_diff": 0
+          "name": "Grand Theft Auto V Enhanced",
+          "rank_diff": 1
         },
         {
           "rank": 6,
-          "name": "Grand Theft Auto V Enhanced",
-          "rank_diff": 0
+          "name": "AION 2",
+          "rank_diff": 1
         },
         {
           "rank": 7,
-          "name": "AION 2",
-          "rank_diff": 0
+          "name": "Cyberpunk 2077: Phantom Liberty",
+          "rank_diff": -2
         },
         {
           "rank": 8,
           "name": "Baldur's Gate 3",
-          "rank_diff": 1
+          "rank_diff": 0
         },
         {
           "rank": 9,
           "name": "SILENT HILL f",
-          "rank_diff": -1
+          "rank_diff": 0
         },
         {
           "rank": 10,
-          "name": "Sea of Thieves: 2026 Edition",
-          "rank_diff": 2
+          "name": "Dead by Daylight",
+          "rank_diff": 1
         },
         {
           "rank": 11,
-          "name": "Dead by Daylight",
+          "name": "Sea of Thieves: 2026 Edition",
           "rank_diff": -1
         },
         {
           "rank": 12,
           "name": "God of War",
-          "rank_diff": -1
+          "rank_diff": 0
         },
         {
           "rank": 13,
-          "name": "Aniimo",
-          "rank_diff": 2
+          "name": "ROB RUN",
+          "rank_diff": 7
         },
         {
           "rank": 14,
-          "name": "NBA 2K27",
-          "rank_diff": -1
-        },
-        {
-          "rank": 15,
-          "name": "Call of Duty®: Modern Warfare® 4",
-          "rank_diff": 2
-        },
-        {
-          "rank": 16,
           "name": "Dota 2",
           "rank_diff": 2
         },
         {
+          "rank": 15,
+          "name": "Battlefield™ 6",
+          "rank_diff": 4
+        },
+        {
+          "rank": 16,
+          "name": "Hogwarts Legacy",
+          "rank_diff": 5
+        },
+        {
           "rank": 17,
-          "name": "SILENT HILL 2",
+          "name": "NBA 2K27",
           "rank_diff": -3
         },
         {
           "rank": 18,
-          "name": "Ghost of Tsushima DIRECTOR'S CUT",
-          "rank_diff": 10
+          "name": "Cuphead",
+          "rank_diff": 5
         },
         {
           "rank": 19,
-          "name": "Battlefield™ 6",
-          "rank_diff": 2
+          "name": "It Takes Two",
+          "rank_diff": 15
         },
         {
           "rank": 20,
-          "name": "ROB RUN",
-          "rank_diff": -4
-        },
-        {
-          "rank": 21,
-          "name": "Hogwarts Legacy",
-          "rank_diff": -2
-        },
-        {
-          "rank": 22,
-          "name": "FINAL FANTASY VII REBIRTH",
-          "rank_diff": 2
-        },
-        {
-          "rank": 23,
-          "name": "Cuphead",
-          "rank_diff": -3
-        },
-        {
-          "rank": 24,
-          "name": "Marvel’s Spider-Man Remastered",
-          "rank_diff": 3
-        },
-        {
-          "rank": 25,
-          "name": "Forza Horizon 6",
-          "rank_diff": -3
-        },
-        {
-          "rank": 26,
-          "name": "The Last of Us™ Part II Remastered",
-          "rank_diff": 0
-        },
-        {
-          "rank": 27,
-          "name": "God of War Ragnarök",
-          "rank_diff": 0
-        },
-        {
-          "rank": 28,
-          "name": "Marvel Rivals",
-          "rank_diff": -3
-        },
-        {
-          "rank": 29,
-          "name": "The Last of Us™ Part I",
-          "rank_diff": 0
-        },
-        {
-          "rank": 30,
-          "name": "007 First Light",
-          "rank_diff": -7
-        },
-        {
-          "rank": 31,
-          "name": "Detroit: Become Human",
+          "name": "Call of Duty®: Modern Warfare® 4",
           "rank_diff": -5
         },
         {
-          "rank": 32,
-          "name": "Need for Speed™ Heat",
-          "rank_diff": 0
-        },
-        {
-          "rank": 33,
-          "name": "Days Gone",
-          "rank_diff": 0
-        },
-        {
-          "rank": 34,
-          "name": "It Takes Two",
-          "rank_diff": 0
+          "rank": 21,
+          "name": "The Last of Us™ Part II Remastered",
+          "rank_diff": 5
         }
       ]
     },
     "jp": {
       "name": "일본",
-      "crimson_desert_rank": 58,
-      "rank_diff": 16,
+      "crimson_desert_rank": 47,
+      "rank_diff": 11,
       "rivals": [
         {
           "app_id": "1172470",
@@ -1648,13 +1481,22 @@
           "rank_diff": 0
         },
         {
+          "app_id": "2947440",
+          "name": "SILENT HILL f",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 72,
+          "rank": 6,
+          "rank_diff": 2
+        },
+        {
           "app_id": "5527800",
           "name": "No Asteroids",
           "is_free": false,
           "is_discounted": true,
           "discount_pct": 20,
-          "rank": 6,
-          "rank_diff": 5
+          "rank": 7,
+          "rank_diff": -1
         },
         {
           "app_id": "2052410",
@@ -1662,15 +1504,6 @@
           "is_free": false,
           "is_discounted": true,
           "discount_pct": 50,
-          "rank": 7,
-          "rank_diff": 2
-        },
-        {
-          "app_id": "2947440",
-          "name": "SILENT HILL f",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 72,
           "rank": 8,
           "rank_diff": -1
         },
@@ -1681,7 +1514,7 @@
           "is_discounted": false,
           "discount_pct": 0,
           "rank": 9,
-          "rank_diff": -3
+          "rank_diff": 0
         },
         {
           "app_id": "2288340",
@@ -1690,7 +1523,7 @@
           "is_discounted": true,
           "discount_pct": 20,
           "rank": 10,
-          "rank_diff": 4
+          "rank_diff": 0
         },
         {
           "app_id": "3240220",
@@ -1698,8 +1531,8 @@
           "is_free": false,
           "is_discounted": true,
           "discount_pct": 56,
-          "rank": 12,
-          "rank_diff": 3
+          "rank": 11,
+          "rank_diff": 1
         },
         {
           "app_id": "438100",
@@ -1708,7 +1541,7 @@
           "is_discounted": false,
           "discount_pct": 0,
           "rank": 13,
-          "rank_diff": 7
+          "rank_diff": 0
         },
         {
           "app_id": "2909400",
@@ -1717,7 +1550,7 @@
           "is_discounted": true,
           "discount_pct": 85,
           "rank": 14,
-          "rank_diff": 2
+          "rank_diff": 0
         },
         {
           "app_id": "2717220",
@@ -1726,7 +1559,7 @@
           "is_discounted": false,
           "discount_pct": 0,
           "rank": 15,
-          "rank_diff": 2
+          "rank_diff": 0
         },
         {
           "app_id": "2138330",
@@ -1735,7 +1568,7 @@
           "is_discounted": true,
           "discount_pct": 40,
           "rank": 16,
-          "rank_diff": -6
+          "rank_diff": 0
         },
         {
           "app_id": "4025700",
@@ -1744,7 +1577,7 @@
           "is_discounted": false,
           "discount_pct": 0,
           "rank": 17,
-          "rank_diff": 1
+          "rank_diff": 0
         },
         {
           "app_id": "1462040",
@@ -1753,25 +1586,7 @@
           "is_discounted": true,
           "discount_pct": 82,
           "rank": 18,
-          "rank_diff": 4
-        },
-        {
-          "app_id": "4282500",
-          "name": "hololive Dreams",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 19,
-          "rank_diff": 6
-        },
-        {
-          "app_id": "2483190",
-          "name": "Forza Horizon 6",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 25,
-          "rank": 20,
-          "rank_diff": 8
+          "rank_diff": 0
         },
         {
           "app_id": "4435490",
@@ -1779,35 +1594,17 @@
           "is_free": false,
           "is_discounted": true,
           "discount_pct": 15,
-          "rank": 21,
-          "rank_diff": 5
+          "rank": 19,
+          "rank_diff": 2
         },
         {
-          "app_id": "3101040",
-          "name": "Magical Girl Witch Trials",
+          "app_id": "2483190",
+          "name": "Forza Horizon 6",
           "is_free": false,
           "is_discounted": true,
-          "discount_pct": 20,
+          "discount_pct": 25,
           "rank": 22,
-          "rank_diff": 7
-        },
-        {
-          "app_id": "1607250",
-          "name": "MY HERO ULTRA RUMBLE",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 23,
-          "rank_diff": 14
-        },
-        {
-          "app_id": "4656000",
-          "name": "BOMBANANA!",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 40,
-          "rank": 24,
-          "rank_diff": 25
+          "rank_diff": -2
         },
         {
           "app_id": "4126040",
@@ -1815,17 +1612,26 @@
           "is_free": true,
           "is_discounted": false,
           "discount_pct": 0,
-          "rank": 26,
-          "rank_diff": -18
+          "rank": 23,
+          "rank_diff": 3
         },
         {
-          "app_id": "2764370",
-          "name": "Starward",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 27,
-          "rank_diff": -3
+          "app_id": "3101040",
+          "name": "Magical Girl Witch Trials",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 20,
+          "rank": 24,
+          "rank_diff": -2
+        },
+        {
+          "app_id": "294100",
+          "name": "RimWorld",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 20,
+          "rank": 25,
+          "rank_diff": 8
         },
         {
           "app_id": "2357570",
@@ -1833,8 +1639,26 @@
           "is_free": true,
           "is_discounted": false,
           "discount_pct": 0,
+          "rank": 27,
+          "rank_diff": 2
+        },
+        {
+          "app_id": "1607250",
+          "name": "MY HERO ULTRA RUMBLE",
+          "is_free": true,
+          "is_discounted": false,
+          "discount_pct": 0,
+          "rank": 28,
+          "rank_diff": -5
+        },
+        {
+          "app_id": "4282500",
+          "name": "hololive Dreams",
+          "is_free": true,
+          "is_discounted": false,
+          "discount_pct": 0,
           "rank": 29,
-          "rank_diff": 4
+          "rank_diff": -10
         },
         {
           "app_id": "1665460",
@@ -1843,34 +1667,52 @@
           "is_discounted": false,
           "discount_pct": 0,
           "rank": 30,
-          "rank_diff": -17
+          "rank_diff": 0
         },
         {
-          "app_id": "294100",
-          "name": "RimWorld",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 20,
-          "rank": 33,
-          "rank_diff": 31
-        },
-        {
-          "app_id": "4356430",
-          "name": "NBA 2K27",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 55,
-          "rank": 34,
+          "app_id": "2764370",
+          "name": "Starward",
+          "is_free": true,
+          "is_discounted": false,
+          "discount_pct": 0,
+          "rank": 31,
           "rank_diff": -4
         },
         {
-          "app_id": "1621690",
-          "name": "Core Keeper",
+          "app_id": "1174180",
+          "name": "Red Dead Redemption 2",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 75,
+          "rank": 32,
+          "rank_diff": 5
+        },
+        {
+          "app_id": "4656000",
+          "name": "BOMBANANA!",
           "is_free": false,
           "is_discounted": true,
           "discount_pct": 40,
-          "rank": 35,
+          "rank": 33,
+          "rank_diff": -9
+        },
+        {
+          "app_id": "3489700",
+          "name": "Stellar Blade™",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 33,
+          "rank": 34,
           "rank_diff": 9
+        },
+        {
+          "app_id": "3280350",
+          "name": "DEATH STRANDING 2: ON THE BEACH",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 33,
+          "rank": 35,
+          "rank_diff": 3
         },
         {
           "app_id": "1808500",
@@ -1879,25 +1721,7 @@
           "is_discounted": true,
           "discount_pct": 50,
           "rank": 36,
-          "rank_diff": -1
-        },
-        {
-          "app_id": "1174180",
-          "name": "Red Dead Redemption 2",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 75,
-          "rank": 37,
-          "rank_diff": -5
-        },
-        {
-          "app_id": "3280350",
-          "name": "DEATH STRANDING 2: ON THE BEACH",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 33,
-          "rank": 38,
-          "rank_diff": 1
+          "rank_diff": 0
         },
         {
           "app_id": "2215430",
@@ -1905,35 +1729,17 @@
           "is_free": false,
           "is_discounted": true,
           "discount_pct": 50,
-          "rank": 39,
-          "rank_diff": 6
+          "rank": 37,
+          "rank_diff": 2
         },
         {
-          "app_id": "3489700",
-          "name": "Stellar Blade™",
+          "app_id": "4356430",
+          "name": "NBA 2K27",
           "is_free": false,
           "is_discounted": true,
-          "discount_pct": 33,
-          "rank": 43,
-          "rank_diff": -1
-        },
-        {
-          "app_id": "2426960",
-          "name": "Summoners War",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 44,
-          "rank_diff": 6
-        },
-        {
-          "app_id": "374320",
-          "name": "DARK SOULS™ III",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 50,
-          "rank": 45,
-          "rank_diff": 8
+          "discount_pct": 55,
+          "rank": 40,
+          "rank_diff": -6
         },
         {
           "app_id": "2893570",
@@ -1941,53 +1747,8 @@
           "is_free": false,
           "is_discounted": true,
           "discount_pct": 35,
-          "rank": 48,
-          "rank_diff": 11
-        },
-        {
-          "app_id": "2161700",
-          "name": "Persona 3 Reload",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 65,
-          "rank": 49,
-          "rank_diff": 24
-        },
-        {
-          "app_id": "4253570",
-          "name": "Reshine",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 20,
-          "rank": 50,
-          "rank_diff": -23
-        },
-        {
-          "app_id": "1973530",
-          "name": "Limbus Company",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 51,
-          "rank_diff": -20
-        },
-        {
-          "app_id": "4732690",
-          "name": "Arknights: Endfield",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 52,
-          "rank_diff": -11
-        },
-        {
-          "app_id": "2455640",
-          "name": "Romancing SaGa 2: Revenge of the Seven",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 60,
-          "rank": 55,
-          "rank_diff": 0
+          "rank": 42,
+          "rank_diff": 6
         },
         {
           "app_id": "518790",
@@ -1995,17 +1756,26 @@
           "is_free": true,
           "is_discounted": false,
           "discount_pct": 85,
-          "rank": 56,
-          "rank_diff": 0
+          "rank": 43,
+          "rank_diff": 13
         },
         {
-          "app_id": "2499860",
-          "name": "DRAGON QUEST VII Reimagined",
+          "app_id": "374320",
+          "name": "DARK SOULS™ III",
           "is_free": false,
           "is_discounted": true,
-          "discount_pct": 35,
-          "rank": 57,
-          "rank_diff": 0
+          "discount_pct": 50,
+          "rank": 44,
+          "rank_diff": 1
+        },
+        {
+          "app_id": "1621690",
+          "name": "Core Keeper",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 40,
+          "rank": 45,
+          "rank_diff": -10
         }
       ],
       "all_ranks": [
@@ -2036,270 +1806,215 @@
         },
         {
           "rank": 6,
-          "name": "No Asteroids",
-          "rank_diff": 5
-        },
-        {
-          "rank": 7,
-          "name": "WITCH ON THE HOLY NIGHT",
+          "name": "SILENT HILL f",
           "rank_diff": 2
         },
         {
+          "rank": 7,
+          "name": "No Asteroids",
+          "rank_diff": -1
+        },
+        {
           "rank": 8,
-          "name": "SILENT HILL f",
+          "name": "WITCH ON THE HOLY NIGHT",
           "rank_diff": -1
         },
         {
           "rank": 9,
           "name": "Yu-Gi-Oh! Master Duel",
-          "rank_diff": -3
+          "rank_diff": 0
         },
         {
           "rank": 10,
           "name": "ACE COMBAT 8: WINGS OF THEVE",
-          "rank_diff": 4
+          "rank_diff": 0
         },
         {
           "rank": 11,
-          "name": "Dead by Daylight",
+          "name": "Grand Theft Auto V Enhanced",
           "rank_diff": 1
         },
         {
           "rank": 12,
-          "name": "Grand Theft Auto V Enhanced",
-          "rank_diff": 3
+          "name": "Dead by Daylight",
+          "rank_diff": -1
         },
         {
           "rank": 13,
           "name": "VRChat",
-          "rank_diff": 7
+          "rank_diff": 0
         },
         {
           "rank": 14,
           "name": "FINAL FANTASY VII REBIRTH",
-          "rank_diff": 2
+          "rank_diff": 0
         },
         {
           "rank": 15,
           "name": "Mahjong Soul",
-          "rank_diff": 2
+          "rank_diff": 0
         },
         {
           "rank": 16,
           "name": "Cyberpunk 2077: Phantom Liberty",
-          "rank_diff": -6
+          "rank_diff": 0
         },
         {
           "rank": 17,
           "name": "Heartopia",
-          "rank_diff": 1
+          "rank_diff": 0
         },
         {
           "rank": 18,
           "name": "FINAL FANTASY VII REMAKE INTERGRADE",
-          "rank_diff": 4
+          "rank_diff": 0
         },
         {
           "rank": 19,
-          "name": "hololive Dreams",
-          "rank_diff": 6
+          "name": "Call of Duty®: Modern Warfare® 4",
+          "rank_diff": 2
         },
         {
           "rank": 20,
-          "name": "Forza Horizon 6",
-          "rank_diff": 8
+          "name": "Escape from Tarkov",
+          "rank_diff": 12
         },
         {
           "rank": 21,
-          "name": "Call of Duty®: Modern Warfare® 4",
-          "rank_diff": 5
+          "name": "NOBUNAGA'S AMBITION: Hishou",
+          "rank_diff": 4
         },
         {
           "rank": 22,
-          "name": "Magical Girl Witch Trials",
-          "rank_diff": 7
-        },
-        {
-          "rank": 23,
-          "name": "MY HERO ULTRA RUMBLE",
-          "rank_diff": 14
-        },
-        {
-          "rank": 24,
-          "name": "BOMBANANA!",
-          "rank_diff": 25
-        },
-        {
-          "rank": 25,
-          "name": "NOBUNAGA'S AMBITION: Hishou",
+          "name": "Forza Horizon 6",
           "rank_diff": -2
         },
         {
-          "rank": 26,
+          "rank": 23,
           "name": "Aniimo",
-          "rank_diff": -18
+          "rank_diff": 3
         },
         {
-          "rank": 27,
-          "name": "Starward",
-          "rank_diff": -3
+          "rank": 24,
+          "name": "Magical Girl Witch Trials",
+          "rank_diff": -2
         },
         {
-          "rank": 28,
-          "name": "Slay the Spire 2",
+          "rank": 25,
+          "name": "RimWorld",
           "rank_diff": 8
         },
         {
-          "rank": 29,
+          "rank": 26,
+          "name": "Slay the Spire 2",
+          "rank_diff": 2
+        },
+        {
+          "rank": 27,
           "name": "Overwatch®",
-          "rank_diff": 4
+          "rank_diff": 2
+        },
+        {
+          "rank": 28,
+          "name": "MY HERO ULTRA RUMBLE",
+          "rank_diff": -5
+        },
+        {
+          "rank": 29,
+          "name": "hololive Dreams",
+          "rank_diff": -10
         },
         {
           "rank": 30,
           "name": "eFootball™",
-          "rank_diff": -17
+          "rank_diff": 0
         },
         {
           "rank": 31,
-          "name": "Japanese Ramen Simulator",
-          "rank_diff": 29
-        },
-        {
-          "rank": 32,
-          "name": "Escape from Tarkov",
-          "rank_diff": 2
-        },
-        {
-          "rank": 33,
-          "name": "RimWorld",
-          "rank_diff": 31
-        },
-        {
-          "rank": 34,
-          "name": "NBA 2K27",
+          "name": "Starward",
           "rank_diff": -4
         },
         {
-          "rank": 35,
-          "name": "Core Keeper",
+          "rank": 32,
+          "name": "Red Dead Redemption 2",
+          "rank_diff": 5
+        },
+        {
+          "rank": 33,
+          "name": "BOMBANANA!",
+          "rank_diff": -9
+        },
+        {
+          "rank": 34,
+          "name": "Stellar Blade™",
           "rank_diff": 9
+        },
+        {
+          "rank": 35,
+          "name": "DEATH STRANDING 2: ON THE BEACH",
+          "rank_diff": 3
         },
         {
           "rank": 36,
           "name": "ARC Raiders",
-          "rank_diff": -1
+          "rank_diff": 0
         },
         {
           "rank": 37,
-          "name": "Red Dead Redemption 2",
-          "rank_diff": -5
+          "name": "Ghost of Tsushima DIRECTOR'S CUT",
+          "rank_diff": 2
         },
         {
           "rank": 38,
-          "name": "DEATH STRANDING 2: ON THE BEACH",
-          "rank_diff": 1
+          "name": "FINAL FANTASY RESONANCE",
+          "rank_diff": 9
         },
         {
           "rank": 39,
-          "name": "Ghost of Tsushima DIRECTOR'S CUT",
-          "rank_diff": 6
+          "name": "Japanese Ramen Simulator",
+          "rank_diff": -8
         },
         {
           "rank": 40,
-          "name": "Street Fighter™ 6",
-          "rank_diff": 18
-        },
-        {
-          "rank": 41,
-          "name": "Psycho-Sleuth",
-          "rank_diff": 20
-        },
-        {
-          "rank": 42,
-          "name": "Moon Sweepers",
-          "rank_diff": 0
-        },
-        {
-          "rank": 43,
-          "name": "Stellar Blade™",
-          "rank_diff": -1
-        },
-        {
-          "rank": 44,
-          "name": "Summoners War",
-          "rank_diff": 6
-        },
-        {
-          "rank": 45,
-          "name": "DARK SOULS™ III",
-          "rank_diff": 8
-        },
-        {
-          "rank": 46,
-          "name": "Attack on Titan 3 / A.O.T. 3",
+          "name": "NBA 2K27",
           "rank_diff": -6
         },
         {
-          "rank": 47,
-          "name": "FINAL FANTASY RESONANCE",
-          "rank_diff": 18
+          "rank": 41,
+          "name": "Street Fighter™ 6",
+          "rank_diff": -1
         },
         {
-          "rank": 48,
+          "rank": 42,
           "name": "DRAGON QUEST I &amp; II HD-2D Remake",
-          "rank_diff": 11
+          "rank_diff": 6
         },
         {
-          "rank": 49,
-          "name": "Persona 3 Reload",
-          "rank_diff": 24
-        },
-        {
-          "rank": 50,
-          "name": "Reshine",
-          "rank_diff": -23
-        },
-        {
-          "rank": 51,
-          "name": "Limbus Company",
-          "rank_diff": -20
-        },
-        {
-          "rank": 52,
-          "name": "Arknights: Endfield",
-          "rank_diff": -11
-        },
-        {
-          "rank": 53,
-          "name": "Arkheron",
-          "rank_diff": 16
-        },
-        {
-          "rank": 54,
-          "name": "Dead by Daylight: Terrifier",
-          "rank_diff": -2
-        },
-        {
-          "rank": 55,
-          "name": "Romancing SaGa 2: Revenge of the Seven",
-          "rank_diff": 0
-        },
-        {
-          "rank": 56,
+          "rank": 43,
           "name": "theHunter: Call of the Wild™",
-          "rank_diff": 0
+          "rank_diff": 13
         },
         {
-          "rank": 57,
-          "name": "DRAGON QUEST VII Reimagined",
-          "rank_diff": 0
+          "rank": 44,
+          "name": "DARK SOULS™ III",
+          "rank_diff": 1
+        },
+        {
+          "rank": 45,
+          "name": "Core Keeper",
+          "rank_diff": -10
+        },
+        {
+          "rank": 46,
+          "name": "Psycho-Sleuth",
+          "rank_diff": -5
         }
       ]
     },
     "kr": {
       "name": "한국",
       "crimson_desert_rank": 4,
-      "rank_diff": 1,
+      "rank_diff": 0,
       "rivals": [
         {
           "app_id": "578080",
@@ -2349,8 +2064,8 @@
     },
     "cn": {
       "name": "중국",
-      "crimson_desert_rank": 28,
-      "rank_diff": -1,
+      "crimson_desert_rank": 26,
+      "rank_diff": 2,
       "rivals": [
         {
           "app_id": "1172470",
@@ -2362,22 +2077,13 @@
           "rank_diff": 0
         },
         {
-          "app_id": "4356430",
-          "name": "NBA 2K27",
+          "app_id": "1174180",
+          "name": "Red Dead Redemption 2",
           "is_free": false,
           "is_discounted": true,
-          "discount_pct": 55,
+          "discount_pct": 75,
           "rank": 2,
           "rank_diff": 3
-        },
-        {
-          "app_id": "1091500",
-          "name": "Cyberpunk 2077",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 70,
-          "rank": 3,
-          "rank_diff": -1
         },
         {
           "app_id": "578080",
@@ -2385,17 +2091,26 @@
           "is_free": true,
           "is_discounted": false,
           "discount_pct": 0,
+          "rank": 3,
+          "rank_diff": 1
+        },
+        {
+          "app_id": "1091500",
+          "name": "Cyberpunk 2077",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 70,
           "rank": 4,
           "rank_diff": -1
         },
         {
-          "app_id": "1174180",
-          "name": "Red Dead Redemption 2",
+          "app_id": "4356430",
+          "name": "NBA 2K27",
           "is_free": false,
           "is_discounted": true,
-          "discount_pct": 75,
+          "discount_pct": 55,
           "rank": 5,
-          "rank_diff": -1
+          "rank_diff": -3
         },
         {
           "app_id": "1426210",
@@ -2425,22 +2140,22 @@
           "rank_diff": 0
         },
         {
-          "app_id": "2483190",
-          "name": "Forza Horizon 6",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 25,
-          "rank": 10,
-          "rank_diff": 1
-        },
-        {
           "app_id": "1086940",
           "name": "Baldur's Gate 3",
           "is_free": false,
           "is_discounted": true,
           "discount_pct": 30,
+          "rank": 10,
+          "rank_diff": 1
+        },
+        {
+          "app_id": "2483190",
+          "name": "Forza Horizon 6",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 25,
           "rank": 11,
-          "rank_diff": -2
+          "rank_diff": -1
         },
         {
           "app_id": "1551360",
@@ -2449,7 +2164,7 @@
           "is_discounted": true,
           "discount_pct": 60,
           "rank": 12,
-          "rank_diff": 5
+          "rank_diff": 0
         },
         {
           "app_id": "2001120",
@@ -2458,7 +2173,7 @@
           "is_discounted": true,
           "discount_pct": 40,
           "rank": 13,
-          "rank_diff": -1
+          "rank_diff": 0
         },
         {
           "app_id": "730",
@@ -2467,7 +2182,7 @@
           "is_discounted": false,
           "discount_pct": 0,
           "rank": 14,
-          "rank_diff": 2
+          "rank_diff": 0
         },
         {
           "app_id": "2507950",
@@ -2475,8 +2190,8 @@
           "is_free": true,
           "is_discounted": false,
           "discount_pct": 0,
-          "rank": 16,
-          "rank_diff": -3
+          "rank": 15,
+          "rank_diff": 1
         },
         {
           "app_id": "2138330",
@@ -2484,8 +2199,8 @@
           "is_free": false,
           "is_discounted": true,
           "discount_pct": 40,
-          "rank": 17,
-          "rank_diff": -2
+          "rank": 16,
+          "rank_diff": 1
         },
         {
           "app_id": "2947440",
@@ -2493,8 +2208,8 @@
           "is_free": false,
           "is_discounted": true,
           "discount_pct": 72,
-          "rank": 18,
-          "rank_diff": -4
+          "rank": 17,
+          "rank_diff": 1
         },
         {
           "app_id": "4435490",
@@ -2502,8 +2217,8 @@
           "is_free": false,
           "is_discounted": true,
           "discount_pct": 15,
-          "rank": 19,
-          "rank_diff": -1
+          "rank": 18,
+          "rank_diff": 1
         },
         {
           "app_id": "230410",
@@ -2511,8 +2226,8 @@
           "is_free": true,
           "is_discounted": false,
           "discount_pct": 0,
-          "rank": 20,
-          "rank_diff": 0
+          "rank": 19,
+          "rank_diff": 1
         },
         {
           "app_id": "1771300",
@@ -2520,8 +2235,8 @@
           "is_free": false,
           "is_discounted": true,
           "discount_pct": 67,
-          "rank": 21,
-          "rank_diff": -2
+          "rank": 20,
+          "rank_diff": 1
         },
         {
           "app_id": "2807960",
@@ -2529,7 +2244,7 @@
           "is_free": false,
           "is_discounted": true,
           "discount_pct": 67,
-          "rank": 22,
+          "rank": 23,
           "rank_diff": -1
         },
         {
@@ -2539,7 +2254,7 @@
           "is_discounted": true,
           "discount_pct": 10,
           "rank": 24,
-          "rank_diff": -2
+          "rank_diff": 0
         },
         {
           "app_id": "570",
@@ -2548,24 +2263,6 @@
           "is_discounted": false,
           "discount_pct": 0,
           "rank": 25,
-          "rank_diff": 0
-        },
-        {
-          "app_id": "990080",
-          "name": "Hogwarts Legacy",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 90,
-          "rank": 26,
-          "rank_diff": -2
-        },
-        {
-          "app_id": "641990",
-          "name": "The Escapists 2",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 90,
-          "rank": 27,
           "rank_diff": 0
         }
       ],
@@ -2577,23 +2274,23 @@
         },
         {
           "rank": 2,
-          "name": "NBA 2K27",
+          "name": "Red Dead Redemption 2",
           "rank_diff": 3
         },
         {
           "rank": 3,
+          "name": "PUBG: BATTLEGROUNDS",
+          "rank_diff": 1
+        },
+        {
+          "rank": 4,
           "name": "Cyberpunk 2077",
           "rank_diff": -1
         },
         {
-          "rank": 4,
-          "name": "PUBG: BATTLEGROUNDS",
-          "rank_diff": -1
-        },
-        {
           "rank": 5,
-          "name": "Red Dead Redemption 2",
-          "rank_diff": -1
+          "name": "NBA 2K27",
+          "rank_diff": -3
         },
         {
           "rank": 6,
@@ -2613,105 +2310,177 @@
         {
           "rank": 9,
           "name": "Phantom Blade Zero",
-          "rank_diff": 1
+          "rank_diff": 0
         },
         {
           "rank": 10,
-          "name": "Forza Horizon 6",
+          "name": "Baldur's Gate 3",
           "rank_diff": 1
         },
         {
           "rank": 11,
-          "name": "Baldur's Gate 3",
-          "rank_diff": -2
+          "name": "Forza Horizon 6",
+          "rank_diff": -1
         },
         {
           "rank": 12,
           "name": "Forza Horizon 5",
-          "rank_diff": 5
+          "rank_diff": 0
         },
         {
           "rank": 13,
           "name": "Split Fiction",
-          "rank_diff": -1
+          "rank_diff": 0
         },
         {
           "rank": 14,
           "name": "Counter-Strike 2",
-          "rank_diff": 2
-        },
-        {
-          "rank": 15,
-          "name": "Worst Class Ever",
-          "rank_diff": 11
-        },
-        {
-          "rank": 16,
-          "name": "Delta Force",
-          "rank_diff": -3
-        },
-        {
-          "rank": 17,
-          "name": "Cyberpunk 2077: Phantom Liberty",
-          "rank_diff": -2
-        },
-        {
-          "rank": 18,
-          "name": "SILENT HILL f",
-          "rank_diff": -4
-        },
-        {
-          "rank": 19,
-          "name": "Call of Duty®: Modern Warfare® 4",
-          "rank_diff": -1
-        },
-        {
-          "rank": 20,
-          "name": "Warframe",
           "rank_diff": 0
         },
         {
-          "rank": 21,
+          "rank": 15,
+          "name": "Delta Force",
+          "rank_diff": 1
+        },
+        {
+          "rank": 16,
+          "name": "Cyberpunk 2077: Phantom Liberty",
+          "rank_diff": 1
+        },
+        {
+          "rank": 17,
+          "name": "SILENT HILL f",
+          "rank_diff": 1
+        },
+        {
+          "rank": 18,
+          "name": "Call of Duty®: Modern Warfare® 4",
+          "rank_diff": 1
+        },
+        {
+          "rank": 19,
+          "name": "Warframe",
+          "rank_diff": 1
+        },
+        {
+          "rank": 20,
           "name": "Kingdom Come: Deliverance II",
-          "rank_diff": -2
+          "rank_diff": 1
+        },
+        {
+          "rank": 21,
+          "name": "Worst Class Ever",
+          "rank_diff": -6
         },
         {
           "rank": 22,
+          "name": "Dead by Daylight",
+          "rank_diff": 1
+        },
+        {
+          "rank": 23,
           "name": "Battlefield™ 6",
           "rank_diff": -1
         },
         {
-          "rank": 23,
-          "name": "Dead by Daylight",
-          "rank_diff": 0
-        },
-        {
           "rank": 24,
           "name": "Warhammer 40,000: Dawn of War IV",
-          "rank_diff": -2
+          "rank_diff": 0
         },
         {
           "rank": 25,
           "name": "Dota 2",
-          "rank_diff": 0
-        },
-        {
-          "rank": 26,
-          "name": "Hogwarts Legacy",
-          "rank_diff": -2
-        },
-        {
-          "rank": 27,
-          "name": "The Escapists 2",
           "rank_diff": 0
         }
       ]
     },
     "ru": {
       "name": "러시아",
-      "crimson_desert_rank": 10,
-      "rank_diff": 3,
-      "rivals": [],
+      "crimson_desert_rank": 11,
+      "rank_diff": -1,
+      "rivals": [
+        {
+          "app_id": "570",
+          "name": "Dota 2",
+          "is_free": true,
+          "is_discounted": false,
+          "discount_pct": 0,
+          "rank": 1,
+          "rank_diff": 0
+        },
+        {
+          "app_id": "730",
+          "name": "Counter-Strike 2",
+          "is_free": true,
+          "is_discounted": false,
+          "discount_pct": 0,
+          "rank": 2,
+          "rank_diff": 0
+        },
+        {
+          "app_id": "668580",
+          "name": "Atomic Heart",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 80,
+          "rank": 3,
+          "rank_diff": 0
+        },
+        {
+          "app_id": "4262460",
+          "name": "ROB RUN",
+          "is_free": true,
+          "is_discounted": false,
+          "discount_pct": 0,
+          "rank": 4,
+          "rank_diff": 1
+        },
+        {
+          "app_id": "2183900",
+          "name": "Warhammer 40,000: Space Marine 2",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 75,
+          "rank": 5,
+          "rank_diff": -1
+        },
+        {
+          "app_id": "1222140",
+          "name": "Detroit: Become Human",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 90,
+          "rank": 6,
+          "rank_diff": 0
+        },
+        {
+          "app_id": "1808500",
+          "name": "ARC Raiders",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 50,
+          "rank": 7,
+          "rank_diff": 0
+        },
+        {
+          "app_id": "1086940",
+          "name": "Baldur's Gate 3",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 30,
+          "rank": 9,
+          "rank_diff": 0
+        },
+        {
+          "app_id": "294100",
+          "name": "RimWorld",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 20,
+          "rank": 10,
+          "rank_diff": 0
+        }
+      ],
       "all_ranks": [
         {
           "rank": 1,
@@ -2730,23 +2499,23 @@
         },
         {
           "rank": 4,
-          "name": "Warhammer 40,000: Space Marine 2",
+          "name": "ROB RUN",
           "rank_diff": 1
         },
         {
           "rank": 5,
-          "name": "ROB RUN",
+          "name": "Warhammer 40,000: Space Marine 2",
           "rank_diff": -1
         },
         {
           "rank": 6,
           "name": "Detroit: Become Human",
-          "rank_diff": 1
+          "rank_diff": 0
         },
         {
           "rank": 7,
           "name": "ARC Raiders",
-          "rank_diff": 2
+          "rank_diff": 0
         },
         {
           "rank": 8,
@@ -2756,2034 +2525,46 @@
         {
           "rank": 9,
           "name": "Baldur's Gate 3",
-          "rank_diff": 2
+          "rank_diff": 0
+        },
+        {
+          "rank": 10,
+          "name": "RimWorld",
+          "rank_diff": 0
         }
       ]
     },
     "au": {
       "name": "호주",
-      "crimson_desert_rank": 14,
-      "rank_diff": 3,
-      "rivals": [],
-      "all_ranks": [
-        {
-          "rank": 1,
-          "name": "Warhammer 40,000: Dawn of War IV",
-          "rank_diff": 1
-        },
-        {
-          "rank": 2,
-          "name": "Cyberpunk 2077",
-          "rank_diff": -1
-        },
-        {
-          "rank": 3,
-          "name": "Counter-Strike 2",
-          "rank_diff": 3
-        },
-        {
-          "rank": 4,
-          "name": "EA SPORTS FC™ 27",
-          "rank_diff": -1
-        },
-        {
-          "rank": 5,
-          "name": "Red Dead Redemption 2",
-          "rank_diff": 0
-        },
-        {
-          "rank": 6,
-          "name": "Cyberpunk 2077: Phantom Liberty",
-          "rank_diff": -2
-        },
-        {
-          "rank": 7,
-          "name": "Grand Theft Auto V Enhanced",
-          "rank_diff": 6
-        },
-        {
-          "rank": 8,
-          "name": "007 First Light",
-          "rank_diff": 0
-        },
-        {
-          "rank": 9,
-          "name": "Marvel Rivals",
-          "rank_diff": -2
-        },
-        {
-          "rank": 10,
-          "name": "Apex Legends™",
-          "rank_diff": -1
-        },
-        {
-          "rank": 11,
-          "name": "Call of Duty®: Modern Warfare® 4",
-          "rank_diff": 1
-        },
-        {
-          "rank": 12,
-          "name": "SILENT HILL f",
-          "rank_diff": -2
-        },
-        {
-          "rank": 13,
-          "name": "Baldur's Gate 3",
-          "rank_diff": 1
-        }
-      ]
-    },
-    "es": {
-      "name": "스페인",
-      "crimson_desert_rank": 21,
-      "rank_diff": 12,
-      "rivals": [],
-      "all_ranks": [
-        {
-          "rank": 1,
-          "name": "Cyberpunk 2077",
-          "rank_diff": 0
-        },
-        {
-          "rank": 2,
-          "name": "EA SPORTS FC™ 27",
-          "rank_diff": 0
-        },
-        {
-          "rank": 3,
-          "name": "Red Dead Redemption 2",
-          "rank_diff": 0
-        },
-        {
-          "rank": 4,
-          "name": "Cyberpunk 2077: Phantom Liberty",
-          "rank_diff": 0
-        },
-        {
-          "rank": 5,
-          "name": "Counter-Strike 2",
-          "rank_diff": 0
-        },
-        {
-          "rank": 6,
-          "name": "SILENT HILL f",
-          "rank_diff": 0
-        },
-        {
-          "rank": 7,
-          "name": "Warhammer 40,000: Dawn of War IV",
-          "rank_diff": 0
-        },
-        {
-          "rank": 8,
-          "name": "Baldur's Gate 3",
-          "rank_diff": 1
-        },
-        {
-          "rank": 9,
-          "name": "NBA 2K27",
-          "rank_diff": -1
-        },
-        {
-          "rank": 10,
-          "name": "007 First Light",
-          "rank_diff": 4
-        },
-        {
-          "rank": 11,
-          "name": "Kingdom Come: Deliverance II",
-          "rank_diff": 4
-        },
-        {
-          "rank": 12,
-          "name": "Grand Theft Auto V Enhanced",
-          "rank_diff": 0
-        },
-        {
-          "rank": 13,
-          "name": "AION 2",
-          "rank_diff": -3
-        },
-        {
-          "rank": 14,
-          "name": "FINAL FANTASY VII REBIRTH",
-          "rank_diff": -1
-        },
-        {
-          "rank": 15,
-          "name": "ROB RUN",
-          "rank_diff": -4
-        },
-        {
-          "rank": 16,
-          "name": "PUBG: BATTLEGROUNDS",
-          "rank_diff": 3
-        },
-        {
-          "rank": 17,
-          "name": "Call of Duty®: Modern Warfare® 4",
-          "rank_diff": 6
-        },
-        {
-          "rank": 18,
-          "name": "Dead by Daylight",
-          "rank_diff": -1
-        },
-        {
-          "rank": 19,
-          "name": "Aniimo",
-          "rank_diff": -3
-        },
-        {
-          "rank": 20,
-          "name": "Forza Horizon 6",
-          "rank_diff": 4
-        }
-      ]
-    },
-    "it": {
-      "name": "이탈리아",
-      "crimson_desert_rank": 11,
-      "rank_diff": 6,
-      "rivals": [],
-      "all_ranks": [
-        {
-          "rank": 1,
-          "name": "Cyberpunk 2077",
-          "rank_diff": 0
-        },
-        {
-          "rank": 2,
-          "name": "EA SPORTS FC™ 27",
-          "rank_diff": 0
-        },
-        {
-          "rank": 3,
-          "name": "Red Dead Redemption 2",
-          "rank_diff": 1
-        },
-        {
-          "rank": 4,
-          "name": "Cyberpunk 2077: Phantom Liberty",
-          "rank_diff": -1
-        },
-        {
-          "rank": 5,
-          "name": "AION 2",
-          "rank_diff": 2
-        },
-        {
-          "rank": 6,
-          "name": "Call of Duty®: Modern Warfare® 4",
-          "rank_diff": 2
-        },
-        {
-          "rank": 7,
-          "name": "Warhammer 40,000: Dawn of War IV",
-          "rank_diff": -1
-        },
-        {
-          "rank": 8,
-          "name": "Baldur's Gate 3",
-          "rank_diff": -3
-        },
-        {
-          "rank": 9,
-          "name": "Grand Theft Auto V Enhanced",
-          "rank_diff": 4
-        },
-        {
-          "rank": 10,
-          "name": "007 First Light",
-          "rank_diff": 4
-        }
-      ]
-    },
-    "pl": {
-      "name": "폴란드",
-      "crimson_desert_rank": 21,
-      "rank_diff": 9,
-      "rivals": [],
-      "all_ranks": [
-        {
-          "rank": 1,
-          "name": "Cyberpunk 2077",
-          "rank_diff": 0
-        },
-        {
-          "rank": 2,
-          "name": "Counter-Strike 2",
-          "rank_diff": 0
-        },
-        {
-          "rank": 3,
-          "name": "EA SPORTS FC™ 27",
-          "rank_diff": 0
-        },
-        {
-          "rank": 4,
-          "name": "Red Dead Redemption 2",
-          "rank_diff": 1
-        },
-        {
-          "rank": 5,
-          "name": "Cyberpunk 2077: Phantom Liberty",
-          "rank_diff": -1
-        },
-        {
-          "rank": 6,
-          "name": "Warhammer 40,000: Dawn of War IV",
-          "rank_diff": 0
-        },
-        {
-          "rank": 7,
-          "name": "Grand Theft Auto V Enhanced",
-          "rank_diff": 0
-        },
-        {
-          "rank": 8,
-          "name": "Forza Horizon 6",
-          "rank_diff": 7
-        },
-        {
-          "rank": 9,
-          "name": "007 First Light",
-          "rank_diff": 4
-        },
-        {
-          "rank": 10,
-          "name": "Kingdom Come: Deliverance II",
-          "rank_diff": 2
-        },
-        {
-          "rank": 11,
-          "name": "Baldur's Gate 3",
-          "rank_diff": 0
-        },
-        {
-          "rank": 12,
-          "name": "Euro Truck Simulator 2",
-          "rank_diff": 6
-        },
-        {
-          "rank": 13,
-          "name": "Call of Duty®: Modern Warfare® 4",
-          "rank_diff": 6
-        },
-        {
-          "rank": 14,
-          "name": "ROB RUN",
-          "rank_diff": -5
-        },
-        {
-          "rank": 15,
-          "name": "Detroit: Become Human",
-          "rank_diff": -5
-        },
-        {
-          "rank": 16,
-          "name": "SILENT HILL f",
-          "rank_diff": -8
-        },
-        {
-          "rank": 17,
-          "name": "Dead by Daylight",
-          "rank_diff": 0
-        },
-        {
-          "rank": 18,
-          "name": "The Witcher 3: Wild Hunt — Remastered",
-          "rank_diff": -4
-        },
-        {
-          "rank": 19,
-          "name": "AION 2",
-          "rank_diff": -3
-        },
-        {
-          "rank": 20,
-          "name": "Ghost of Tsushima DIRECTOR'S CUT",
-          "rank_diff": 1
-        }
-      ]
-    },
-    "tr": {
-      "name": "터키",
-      "crimson_desert_rank": 35,
-      "rank_diff": -10,
-      "rivals": [],
-      "all_ranks": [
-        {
-          "rank": 1,
-          "name": "EA SPORTS FC™ 27",
-          "rank_diff": 0
-        },
-        {
-          "rank": 2,
-          "name": "Counter-Strike 2",
-          "rank_diff": 0
-        },
-        {
-          "rank": 3,
-          "name": "Red Dead Redemption 2",
-          "rank_diff": 1
-        },
-        {
-          "rank": 4,
-          "name": "AION 2",
-          "rank_diff": 1
-        },
-        {
-          "rank": 5,
-          "name": "Cyberpunk 2077",
-          "rank_diff": -2
-        },
-        {
-          "rank": 6,
-          "name": "Football Manager 27",
-          "rank_diff": 4
-        },
-        {
-          "rank": 7,
-          "name": "Grand Theft Auto V Enhanced",
-          "rank_diff": 2
-        },
-        {
-          "rank": 8,
-          "name": "007 First Light",
-          "rank_diff": 0
-        },
-        {
-          "rank": 9,
-          "name": "ROB RUN",
-          "rank_diff": -2
-        },
-        {
-          "rank": 10,
-          "name": "Euro Truck Simulator 2",
-          "rank_diff": 3
-        },
-        {
-          "rank": 11,
-          "name": "Forza Horizon 6",
-          "rank_diff": 1
-        },
-        {
-          "rank": 12,
-          "name": "Call of Duty®: Modern Warfare® 4",
-          "rank_diff": -1
-        },
-        {
-          "rank": 13,
-          "name": "Cyberpunk 2077: Phantom Liberty",
-          "rank_diff": -7
-        },
-        {
-          "rank": 14,
-          "name": "Kingdom Come: Deliverance II",
-          "rank_diff": 2
-        },
-        {
-          "rank": 15,
-          "name": "Dota 2",
-          "rank_diff": 2
-        },
-        {
-          "rank": 16,
-          "name": "SILENT HILL f",
-          "rank_diff": -2
-        },
-        {
-          "rank": 17,
-          "name": "Baldur's Gate 3",
-          "rank_diff": -2
-        },
-        {
-          "rank": 18,
-          "name": "Detroit: Become Human",
-          "rank_diff": 1
-        },
-        {
-          "rank": 19,
-          "name": "Euro Truck Simulator 2 - Coaches",
-          "rank_diff": 0
-        },
-        {
-          "rank": 20,
-          "name": "Dead by Daylight",
-          "rank_diff": 1
-        },
-        {
-          "rank": 21,
-          "name": "It Takes Two",
-          "rank_diff": 0
-        },
-        {
-          "rank": 22,
-          "name": "ARC Raiders",
-          "rank_diff": 0
-        },
-        {
-          "rank": 23,
-          "name": "The Blood of Dawnwalker",
-          "rank_diff": 0
-        },
-        {
-          "rank": 24,
-          "name": "Warhammer 40,000: Space Marine 2",
-          "rank_diff": 0
-        },
-        {
-          "rank": 25,
-          "name": "The Last of Us™ Part I",
-          "rank_diff": -2
-        },
-        {
-          "rank": 26,
-          "name": "Apex Legends™",
-          "rank_diff": -8
-        },
-        {
-          "rank": 27,
-          "name": "Squad",
-          "rank_diff": 0
-        },
-        {
-          "rank": 28,
-          "name": "Ghost of Tsushima DIRECTOR'S CUT",
-          "rank_diff": 0
-        },
-        {
-          "rank": 29,
-          "name": "PUBG: BATTLEGROUNDS",
-          "rank_diff": 0
-        },
-        {
-          "rank": 30,
-          "name": "Forza Horizon 5",
-          "rank_diff": 0
-        },
-        {
-          "rank": 31,
-          "name": "Battlefield™ 6",
-          "rank_diff": 0
-        },
-        {
-          "rank": 32,
-          "name": "Battlefield™ 1",
-          "rank_diff": 0
-        },
-        {
-          "rank": 33,
-          "name": "Warhammer 40,000: Dawn of War IV",
-          "rank_diff": 0
-        },
-        {
-          "rank": 34,
-          "name": "Ready or Not",
-          "rank_diff": 0
-        }
-      ]
-    },
-    "nl": {
-      "name": "네덜란드",
-      "crimson_desert_rank": 14,
-      "rank_diff": 12,
-      "rivals": [],
-      "all_ranks": [
-        {
-          "rank": 1,
-          "name": "Cyberpunk 2077",
-          "rank_diff": 0
-        },
-        {
-          "rank": 2,
-          "name": "EA SPORTS FC™ 27",
-          "rank_diff": 0
-        },
-        {
-          "rank": 3,
-          "name": "Red Dead Redemption 2",
-          "rank_diff": 1
-        },
-        {
-          "rank": 4,
-          "name": "Cyberpunk 2077: Phantom Liberty",
-          "rank_diff": -1
-        },
-        {
-          "rank": 5,
-          "name": "Aniimo",
-          "rank_diff": 0
-        },
-        {
-          "rank": 6,
-          "name": "Warhammer 40,000: Dawn of War IV",
-          "rank_diff": 1
-        },
-        {
-          "rank": 7,
-          "name": "Call of Duty®: Modern Warfare® 4",
-          "rank_diff": 2
-        },
-        {
-          "rank": 8,
-          "name": "007 First Light",
-          "rank_diff": 0
-        },
-        {
-          "rank": 9,
-          "name": "Grand Theft Auto V Enhanced",
-          "rank_diff": 2
-        },
-        {
-          "rank": 10,
-          "name": "Counter-Strike 2",
-          "rank_diff": -4
-        },
-        {
-          "rank": 11,
-          "name": "Baldur's Gate 3",
-          "rank_diff": 2
-        },
-        {
-          "rank": 12,
-          "name": "Forza Horizon 6",
-          "rank_diff": 0
-        },
-        {
-          "rank": 13,
-          "name": "Euro Truck Simulator 2",
-          "rank_diff": 2
-        }
-      ]
-    },
-    "se": {
-      "name": "스웨덴",
       "crimson_desert_rank": 13,
-      "rank_diff": -1,
-      "rivals": [],
-      "all_ranks": [
-        {
-          "rank": 1,
-          "name": "Counter-Strike 2",
-          "rank_diff": 0
-        },
-        {
-          "rank": 2,
-          "name": "Cyberpunk 2077",
-          "rank_diff": 0
-        },
-        {
-          "rank": 3,
-          "name": "EA SPORTS FC™ 27",
-          "rank_diff": 0
-        },
-        {
-          "rank": 4,
-          "name": "Red Dead Redemption 2",
-          "rank_diff": 1
-        },
-        {
-          "rank": 5,
-          "name": "Warhammer 40,000: Dawn of War IV",
-          "rank_diff": 1
-        },
-        {
-          "rank": 6,
-          "name": "Cyberpunk 2077: Phantom Liberty",
-          "rank_diff": -2
-        },
-        {
-          "rank": 7,
-          "name": "007 First Light",
-          "rank_diff": 0
-        },
-        {
-          "rank": 8,
-          "name": "ROB RUN",
-          "rank_diff": 1
-        },
-        {
-          "rank": 9,
-          "name": "The Sims™ 4",
-          "rank_diff": 0
-        },
-        {
-          "rank": 10,
-          "name": "Call of Duty®: Modern Warfare® 4",
-          "rank_diff": 1
-        },
-        {
-          "rank": 11,
-          "name": "The Blood of Dawnwalker",
-          "rank_diff": 0
-        },
-        {
-          "rank": 12,
-          "name": "Apex Legends™",
-          "rank_diff": -4
-        }
-      ]
-    },
-    "no": {
-      "name": "노르웨이",
-      "crimson_desert_rank": 17,
-      "rank_diff": 25,
-      "rivals": [],
-      "all_ranks": [
-        {
-          "rank": 1,
-          "name": "EA SPORTS FC™ 27",
-          "rank_diff": 1
-        },
-        {
-          "rank": 2,
-          "name": "Counter-Strike 2",
-          "rank_diff": -1
-        },
-        {
-          "rank": 3,
-          "name": "Cyberpunk 2077",
-          "rank_diff": 0
-        },
-        {
-          "rank": 4,
-          "name": "Red Dead Redemption 2",
-          "rank_diff": 0
-        },
-        {
-          "rank": 5,
-          "name": "Warhammer 40,000: Dawn of War IV",
-          "rank_diff": 0
-        },
-        {
-          "rank": 6,
-          "name": "007 First Light",
-          "rank_diff": 2
-        },
-        {
-          "rank": 7,
-          "name": "Aniimo",
-          "rank_diff": 4
-        },
-        {
-          "rank": 8,
-          "name": "Apex Legends™",
-          "rank_diff": -2
-        },
-        {
-          "rank": 9,
-          "name": "Cyberpunk 2077: Phantom Liberty",
-          "rank_diff": -2
-        },
-        {
-          "rank": 10,
-          "name": "Football Manager 27",
-          "rank_diff": -1
-        },
-        {
-          "rank": 11,
-          "name": "Call of Duty®: Modern Warfare® 4",
-          "rank_diff": 4
-        },
-        {
-          "rank": 12,
-          "name": "Grand Theft Auto V Enhanced",
-          "rank_diff": 1
-        },
-        {
-          "rank": 13,
-          "name": "AION 2",
-          "rank_diff": 1
-        },
-        {
-          "rank": 14,
-          "name": "ROB RUN",
-          "rank_diff": -4
-        },
-        {
-          "rank": 15,
-          "name": "Forza Horizon 6",
-          "rank_diff": 17
-        },
-        {
-          "rank": 16,
-          "name": "No Asteroids",
-          "rank_diff": 5
-        }
-      ]
-    },
-    "dk": {
-      "name": "덴마크",
-      "crimson_desert_rank": 43,
-      "rank_diff": -22,
-      "rivals": [],
-      "all_ranks": [
-        {
-          "rank": 1,
-          "name": "EA SPORTS FC™ 27",
-          "rank_diff": 1
-        },
-        {
-          "rank": 2,
-          "name": "Counter-Strike 2",
-          "rank_diff": -1
-        },
-        {
-          "rank": 3,
-          "name": "Cyberpunk 2077",
-          "rank_diff": 0
-        },
-        {
-          "rank": 4,
-          "name": "Warhammer 40,000: Dawn of War IV",
-          "rank_diff": 5
-        },
-        {
-          "rank": 5,
-          "name": "007 First Light",
-          "rank_diff": 3
-        },
-        {
-          "rank": 6,
-          "name": "Red Dead Redemption 2",
-          "rank_diff": -1
-        },
-        {
-          "rank": 7,
-          "name": "ROB RUN",
-          "rank_diff": 0
-        },
-        {
-          "rank": 8,
-          "name": "Cyberpunk 2077: Phantom Liberty",
-          "rank_diff": -2
-        },
-        {
-          "rank": 9,
-          "name": "Football Manager 27",
-          "rank_diff": 1
-        },
-        {
-          "rank": 10,
-          "name": "Call of Duty®: Modern Warfare® 4",
-          "rank_diff": 4
-        },
-        {
-          "rank": 11,
-          "name": "Grand Theft Auto V Enhanced",
-          "rank_diff": 4
-        },
-        {
-          "rank": 12,
-          "name": "No Asteroids",
-          "rank_diff": -1
-        },
-        {
-          "rank": 13,
-          "name": "Baldur's Gate 3",
-          "rank_diff": -1
-        },
-        {
-          "rank": 14,
-          "name": "Forza Horizon 6",
-          "rank_diff": 0
-        },
-        {
-          "rank": 15,
-          "name": "Apex Legends™",
-          "rank_diff": -2
-        },
-        {
-          "rank": 16,
-          "name": "Steam Frame",
-          "rank_diff": -12
-        },
-        {
-          "rank": 17,
-          "name": "Planet Zoo 2",
-          "rank_diff": 0
-        },
-        {
-          "rank": 18,
-          "name": "Aniimo",
-          "rank_diff": -2
-        },
-        {
-          "rank": 19,
-          "name": "The Blood of Dawnwalker",
-          "rank_diff": -1
-        },
-        {
-          "rank": 20,
-          "name": "NBA 2K27",
-          "rank_diff": -1
-        },
-        {
-          "rank": 21,
-          "name": "Warframe",
-          "rank_diff": 0
-        },
-        {
-          "rank": 22,
-          "name": "STAR WARS Zero Company™",
-          "rank_diff": 0
-        },
-        {
-          "rank": 23,
-          "name": "Crusader Kings III",
-          "rank_diff": 0
-        },
-        {
-          "rank": 24,
-          "name": "Euro Truck Simulator 2",
-          "rank_diff": 0
-        },
-        {
-          "rank": 25,
-          "name": "STAR WARS: Galactic Racer™",
-          "rank_diff": 0
-        },
-        {
-          "rank": 26,
-          "name": "Warhammer 40,000: Space Marine 2",
-          "rank_diff": 0
-        },
-        {
-          "rank": 27,
-          "name": "SILENT HILL f",
-          "rank_diff": -10
-        },
-        {
-          "rank": 28,
-          "name": "WARDOGS",
-          "rank_diff": 0
-        },
-        {
-          "rank": 29,
-          "name": "War Thunder",
-          "rank_diff": 0
-        },
-        {
-          "rank": 30,
-          "name": "Le Mans Ultimate",
-          "rank_diff": 0
-        },
-        {
-          "rank": 31,
-          "name": "Kingdom Come: Deliverance II",
-          "rank_diff": 0
-        },
-        {
-          "rank": 32,
-          "name": "Moon Sweepers",
-          "rank_diff": 0
-        },
-        {
-          "rank": 33,
-          "name": "The Sims™ 4",
-          "rank_diff": 0
-        },
-        {
-          "rank": 34,
-          "name": "Infinity Nikki",
-          "rank_diff": 0
-        },
-        {
-          "rank": 35,
-          "name": "Ready or Not",
-          "rank_diff": 0
-        },
-        {
-          "rank": 36,
-          "name": "Total War: WARHAMMER III",
-          "rank_diff": 0
-        },
-        {
-          "rank": 37,
-          "name": "Ghost of Tsushima DIRECTOR'S CUT",
-          "rank_diff": 0
-        },
-        {
-          "rank": 38,
-          "name": "SHRED A BILLION",
-          "rank_diff": 0
-        },
-        {
-          "rank": 39,
-          "name": "Dressmaker",
-          "rank_diff": 0
-        },
-        {
-          "rank": 40,
-          "name": "Dota 2",
-          "rank_diff": 0
-        },
-        {
-          "rank": 41,
-          "name": "Rust",
-          "rank_diff": 0
-        },
-        {
-          "rank": 42,
-          "name": "Battlefield™ 6",
-          "rank_diff": 0
-        }
-      ]
-    },
-    "fi": {
-      "name": "핀란드",
-      "crimson_desert_rank": 15,
-      "rank_diff": 10,
-      "rivals": [],
-      "all_ranks": [
-        {
-          "rank": 1,
-          "name": "Counter-Strike 2",
-          "rank_diff": 0
-        },
-        {
-          "rank": 2,
-          "name": "Cyberpunk 2077",
-          "rank_diff": 0
-        },
-        {
-          "rank": 3,
-          "name": "Red Dead Redemption 2",
-          "rank_diff": 1
-        },
-        {
-          "rank": 4,
-          "name": "Cyberpunk 2077: Phantom Liberty",
-          "rank_diff": -1
-        },
-        {
-          "rank": 5,
-          "name": "Warhammer 40,000: Dawn of War IV",
-          "rank_diff": 0
-        },
-        {
-          "rank": 6,
-          "name": "007 First Light",
-          "rank_diff": 1
-        },
-        {
-          "rank": 7,
-          "name": "EA SPORTS FC™ 27",
-          "rank_diff": -1
-        },
-        {
-          "rank": 8,
-          "name": "Steam Frame",
-          "rank_diff": 0
-        },
-        {
-          "rank": 9,
-          "name": "Baldur's Gate 3",
-          "rank_diff": 0
-        },
-        {
-          "rank": 10,
-          "name": "SILENT HILL f",
-          "rank_diff": -2
-        },
-        {
-          "rank": 11,
-          "name": "Grand Theft Auto V Enhanced",
-          "rank_diff": -1
-        },
-        {
-          "rank": 12,
-          "name": "Kingdom Come: Deliverance II",
-          "rank_diff": -1
-        },
-        {
-          "rank": 13,
-          "name": "Call of Duty®: Modern Warfare® 4",
-          "rank_diff": 0
-        },
-        {
-          "rank": 14,
-          "name": "Apex Legends™",
-          "rank_diff": -2
-        }
-      ]
-    },
-    "at": {
-      "name": "오스트리아",
-      "crimson_desert_rank": 13,
-      "rank_diff": -1,
-      "rivals": [],
-      "all_ranks": [
-        {
-          "rank": 1,
-          "name": "EA SPORTS FC™ 27",
-          "rank_diff": 1
-        },
-        {
-          "rank": 2,
-          "name": "Cyberpunk 2077",
-          "rank_diff": -1
-        },
-        {
-          "rank": 3,
-          "name": "Warhammer 40,000: Dawn of War IV",
-          "rank_diff": 2
-        },
-        {
-          "rank": 4,
-          "name": "Counter-Strike 2",
-          "rank_diff": -1
-        },
-        {
-          "rank": 5,
-          "name": "AION 2",
-          "rank_diff": -1
-        },
-        {
-          "rank": 6,
-          "name": "Red Dead Redemption 2",
-          "rank_diff": 1
-        },
-        {
-          "rank": 7,
-          "name": "Apex Legends™",
-          "rank_diff": 4
-        },
-        {
-          "rank": 8,
-          "name": "007 First Light",
-          "rank_diff": 1
-        },
-        {
-          "rank": 9,
-          "name": "Aniimo",
-          "rank_diff": -1
-        },
-        {
-          "rank": 10,
-          "name": "Cyberpunk 2077: Phantom Liberty",
-          "rank_diff": -4
-        },
-        {
-          "rank": 11,
-          "name": "Call of Duty®: Modern Warfare® 4",
-          "rank_diff": 0
-        },
-        {
-          "rank": 12,
-          "name": "Forza Horizon 6",
-          "rank_diff": 0
-        }
-      ]
-    },
-    "ch": {
-      "name": "스위스",
-      "crimson_desert_rank": 26,
-      "rank_diff": -8,
-      "rivals": [],
-      "all_ranks": [
-        {
-          "rank": 1,
-          "name": "AION 2",
-          "rank_diff": 5
-        },
-        {
-          "rank": 2,
-          "name": "Cyberpunk 2077",
-          "rank_diff": -1
-        },
-        {
-          "rank": 3,
-          "name": "EA SPORTS FC™ 27",
-          "rank_diff": -1
-        },
-        {
-          "rank": 4,
-          "name": "Counter-Strike 2",
-          "rank_diff": -1
-        },
-        {
-          "rank": 5,
-          "name": "Aniimo",
-          "rank_diff": 0
-        },
-        {
-          "rank": 6,
-          "name": "Warhammer 40,000: Dawn of War IV",
-          "rank_diff": 5
-        },
-        {
-          "rank": 7,
-          "name": "Red Dead Redemption 2",
-          "rank_diff": 0
-        },
-        {
-          "rank": 8,
-          "name": "Grand Theft Auto V Enhanced",
-          "rank_diff": -4
-        },
-        {
-          "rank": 9,
-          "name": "007 First Light",
-          "rank_diff": 1
-        },
-        {
-          "rank": 10,
-          "name": "Apex Legends™",
-          "rank_diff": -1
-        },
-        {
-          "rank": 11,
-          "name": "Cyberpunk 2077: Phantom Liberty",
-          "rank_diff": -3
-        },
-        {
-          "rank": 12,
-          "name": "Call of Duty®: Modern Warfare® 4",
-          "rank_diff": 0
-        },
-        {
-          "rank": 13,
-          "name": "Forza Horizon 6",
-          "rank_diff": 0
-        },
-        {
-          "rank": 14,
-          "name": "Microsoft Flight Simulator 2024",
-          "rank_diff": 2
-        },
-        {
-          "rank": 15,
-          "name": "ROB RUN",
-          "rank_diff": -2
-        },
-        {
-          "rank": 16,
-          "name": "No Asteroids",
-          "rank_diff": 0
-        },
-        {
-          "rank": 17,
-          "name": "War Thunder",
-          "rank_diff": -2
-        },
-        {
-          "rank": 18,
-          "name": "Path of Exile 2",
-          "rank_diff": 0
-        },
-        {
-          "rank": 19,
-          "name": "Where Winds Meet",
-          "rank_diff": -5
-        },
-        {
-          "rank": 20,
-          "name": "Le Mans Ultimate",
-          "rank_diff": 0
-        },
-        {
-          "rank": 21,
-          "name": "Baldur's Gate 3",
-          "rank_diff": -4
-        },
-        {
-          "rank": 22,
-          "name": "STAR WARS: Galactic Racer™",
-          "rank_diff": 0
-        },
-        {
-          "rank": 23,
-          "name": "STAR WARS Zero Company™",
-          "rank_diff": 0
-        },
-        {
-          "rank": 24,
-          "name": "Crusader Kings III",
-          "rank_diff": 0
-        },
-        {
-          "rank": 25,
-          "name": "Kingdom Come: Deliverance II",
-          "rank_diff": 0
-        }
-      ]
-    },
-    "cz": {
-      "name": "체코",
-      "crimson_desert_rank": 39,
-      "rank_diff": -21,
+      "rank_diff": 1,
       "rivals": [
-        {
-          "app_id": "1222670",
-          "name": "The Sims™ 4",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 10,
-          "rank_diff": 0
-        }
-      ],
-      "all_ranks": [
-        {
-          "rank": 1,
-          "name": "Cyberpunk 2077",
-          "rank_diff": 0
-        },
-        {
-          "rank": 2,
-          "name": "Counter-Strike 2",
-          "rank_diff": 0
-        },
-        {
-          "rank": 3,
-          "name": "Red Dead Redemption 2",
-          "rank_diff": 0
-        },
-        {
-          "rank": 4,
-          "name": "Kingdom Come: Deliverance II",
-          "rank_diff": 1
-        },
-        {
-          "rank": 5,
-          "name": "Grand Theft Auto V Enhanced",
-          "rank_diff": 2
-        },
-        {
-          "rank": 6,
-          "name": "Cyberpunk 2077: Phantom Liberty",
-          "rank_diff": -2
-        },
-        {
-          "rank": 7,
-          "name": "Warhammer 40,000: Dawn of War IV",
-          "rank_diff": 1
-        },
-        {
-          "rank": 8,
-          "name": "EA SPORTS FC™ 27",
-          "rank_diff": -2
-        },
-        {
-          "rank": 9,
-          "name": "Forza Horizon 6",
-          "rank_diff": 0
-        },
-        {
-          "rank": 10,
-          "name": "The Sims™ 4",
-          "rank_diff": 0
-        },
-        {
-          "rank": 11,
-          "name": "Euro Truck Simulator 2",
-          "rank_diff": 1
-        },
-        {
-          "rank": 12,
-          "name": "007 First Light",
-          "rank_diff": -3
-        },
-        {
-          "rank": 13,
-          "name": "Dota 2",
-          "rank_diff": -3
-        },
-        {
-          "rank": 14,
-          "name": "Baldur's Gate 3",
-          "rank_diff": -1
-        },
-        {
-          "rank": 15,
-          "name": "The Blood of Dawnwalker",
-          "rank_diff": -1
-        },
-        {
-          "rank": 16,
-          "name": "Call of Duty®: Modern Warfare® 4",
-          "rank_diff": 0
-        },
-        {
-          "rank": 17,
-          "name": "No Asteroids",
-          "rank_diff": 0
-        },
-        {
-          "rank": 18,
-          "name": "SnowRunner",
-          "rank_diff": 0
-        },
-        {
-          "rank": 19,
-          "name": "ROB RUN",
-          "rank_diff": 0
-        },
-        {
-          "rank": 20,
-          "name": "AION 2",
-          "rank_diff": -5
-        },
-        {
-          "rank": 21,
-          "name": "SILENT HILL f",
-          "rank_diff": 0
-        },
-        {
-          "rank": 22,
-          "name": "Steam Frame",
-          "rank_diff": 0
-        },
-        {
-          "rank": 23,
-          "name": "Apex Legends™",
-          "rank_diff": 0
-        },
-        {
-          "rank": 24,
-          "name": "War Thunder",
-          "rank_diff": 0
-        },
-        {
-          "rank": 25,
-          "name": "Detroit: Become Human",
-          "rank_diff": -9
-        },
-        {
-          "rank": 26,
-          "name": "Hogwarts Legacy",
-          "rank_diff": 0
-        },
-        {
-          "rank": 27,
-          "name": "Ghost of Tsushima DIRECTOR'S CUT",
-          "rank_diff": 0
-        },
-        {
-          "rank": 28,
-          "name": "Dead by Daylight",
-          "rank_diff": 0
-        },
-        {
-          "rank": 29,
-          "name": "Split Fiction",
-          "rank_diff": 0
-        },
-        {
-          "rank": 30,
-          "name": "The Witcher 3: Wild Hunt — Remastered",
-          "rank_diff": -19
-        },
-        {
-          "rank": 31,
-          "name": "Stellaris",
-          "rank_diff": 0
-        },
-        {
-          "rank": 32,
-          "name": "theHunter: Call of the Wild™",
-          "rank_diff": 0
-        },
-        {
-          "rank": 33,
-          "name": "Shakes and Fidget",
-          "rank_diff": 0
-        },
-        {
-          "rank": 34,
-          "name": "Call of Duty®: WWII",
-          "rank_diff": 0
-        },
-        {
-          "rank": 35,
-          "name": "Warhammer 40,000: Space Marine 2",
-          "rank_diff": 0
-        },
-        {
-          "rank": 36,
-          "name": "Workers &amp; Resources: Soviet Republic",
-          "rank_diff": 0
-        },
-        {
-          "rank": 37,
-          "name": "F1® 25",
-          "rank_diff": 0
-        },
-        {
-          "rank": 38,
-          "name": "Forza Horizon 5",
-          "rank_diff": 0
-        }
-      ]
-    },
-    "sg": {
-      "name": "싱가포르",
-      "crimson_desert_rank": 16,
-      "rank_diff": 15,
-      "rivals": [],
-      "all_ranks": [
-        {
-          "rank": 1,
-          "name": "AION 2",
-          "rank_diff": 0
-        },
-        {
-          "rank": 2,
-          "name": "Cyberpunk 2077",
-          "rank_diff": 0
-        },
-        {
-          "rank": 3,
-          "name": "Warhammer 40,000: Dawn of War IV",
-          "rank_diff": 6
-        },
-        {
-          "rank": 4,
-          "name": "EA SPORTS FC™ 27",
-          "rank_diff": 1
-        },
-        {
-          "rank": 5,
-          "name": "Dota 2",
-          "rank_diff": 6
-        },
-        {
-          "rank": 6,
-          "name": "Where Winds Meet",
-          "rank_diff": -2
-        },
-        {
-          "rank": 7,
-          "name": "Aniimo",
-          "rank_diff": -4
-        },
-        {
-          "rank": 8,
-          "name": "Apex Legends™",
-          "rank_diff": -2
-        },
-        {
-          "rank": 9,
-          "name": "Cyberpunk 2077: Phantom Liberty",
-          "rank_diff": -2
-        },
-        {
-          "rank": 10,
-          "name": "Red Dead Redemption 2",
-          "rank_diff": 0
-        },
-        {
-          "rank": 11,
-          "name": "Grand Theft Auto V Enhanced",
-          "rank_diff": 3
-        },
-        {
-          "rank": 12,
-          "name": "Escape from Tarkov",
-          "rank_diff": 1
-        },
-        {
-          "rank": 13,
-          "name": "007 First Light",
-          "rank_diff": -1
-        },
-        {
-          "rank": 14,
-          "name": "Call of Duty®: Modern Warfare® 4",
-          "rank_diff": 2
-        },
-        {
-          "rank": 15,
-          "name": "Counter-Strike 2",
-          "rank_diff": -7
-        }
-      ]
-    },
-    "be": {
-      "name": "벨기에",
-      "crimson_desert_rank": 13,
-      "rank_diff": 9,
-      "rivals": [
-        {
-          "app_id": "1091500",
-          "name": "Cyberpunk 2077",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 70,
-          "rank": 1,
-          "rank_diff": 0
-        },
-        {
-          "app_id": "2138330",
-          "name": "Cyberpunk 2077: Phantom Liberty",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 40,
-          "rank": 5,
-          "rank_diff": -2
-        }
-      ],
-      "all_ranks": [
-        {
-          "rank": 1,
-          "name": "Cyberpunk 2077",
-          "rank_diff": 0
-        },
-        {
-          "rank": 2,
-          "name": "Aniimo",
-          "rank_diff": 0
-        },
-        {
-          "rank": 3,
-          "name": "Warhammer 40,000: Dawn of War IV",
-          "rank_diff": 1
-        },
-        {
-          "rank": 4,
-          "name": "Red Dead Redemption 2",
-          "rank_diff": 1
-        },
-        {
-          "rank": 5,
-          "name": "Cyberpunk 2077: Phantom Liberty",
-          "rank_diff": -2
-        },
-        {
-          "rank": 6,
-          "name": "Call of Duty®: Modern Warfare® 4",
-          "rank_diff": 3
-        },
-        {
-          "rank": 7,
-          "name": "EA SPORTS FC™ 27",
-          "rank_diff": 3
-        },
-        {
-          "rank": 8,
-          "name": "Grand Theft Auto V Enhanced",
-          "rank_diff": -1
-        },
-        {
-          "rank": 9,
-          "name": "007 First Light",
-          "rank_diff": 2
-        },
-        {
-          "rank": 10,
-          "name": "Baldur's Gate 3",
-          "rank_diff": -2
-        },
-        {
-          "rank": 11,
-          "name": "ROB RUN",
-          "rank_diff": -5
-        },
-        {
-          "rank": 12,
-          "name": "Football Manager 27",
-          "rank_diff": 5
-        }
-      ]
-    },
-    "hk": {
-      "name": "홍콩",
-      "crimson_desert_rank": 45,
-      "rank_diff": -18,
-      "rivals": [
-        {
-          "app_id": "990080",
-          "name": "Hogwarts Legacy",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 90,
-          "rank": 27,
-          "rank_diff": -1
-        },
-        {
-          "app_id": "3489700",
-          "name": "Stellar Blade™",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 33,
-          "rank": 28,
-          "rank_diff": 0
-        },
-        {
-          "app_id": "4126040",
-          "name": "Aniimo",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 29,
-          "rank_diff": -12
-        },
-        {
-          "app_id": "4435490",
-          "name": "Call of Duty®: Modern Warfare® 4",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 15,
-          "rank": 30,
-          "rank_diff": -8
-        },
-        {
-          "app_id": "1086940",
-          "name": "Baldur's Gate 3",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 30,
-          "rank": 31,
-          "rank_diff": -13
-        },
-        {
-          "app_id": "1238810",
-          "name": "Battlefield™ V",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 95,
-          "rank": 33,
-          "rank_diff": 0
-        },
-        {
-          "app_id": "3280350",
-          "name": "DEATH STRANDING 2: ON THE BEACH",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 33,
-          "rank": 34,
-          "rank_diff": 0
-        },
-        {
-          "app_id": "1144200",
-          "name": "Ready or Not",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 50,
-          "rank": 35,
-          "rank_diff": 0
-        },
-        {
-          "app_id": "1551360",
-          "name": "Forza Horizon 5",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 60,
-          "rank": 36,
-          "rank_diff": 0
-        },
-        {
-          "app_id": "1973530",
-          "name": "Limbus Company",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 37,
-          "rank_diff": -12
-        },
-        {
-          "app_id": "2507950",
-          "name": "Delta Force",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 38,
-          "rank_diff": 0
-        },
-        {
-          "app_id": "1771300",
-          "name": "Kingdom Come: Deliverance II",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 67,
-          "rank": 39,
-          "rank_diff": 0
-        },
-        {
-          "app_id": "1222140",
-          "name": "Detroit: Become Human",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 90,
-          "rank": 40,
-          "rank_diff": 0
-        },
-        {
-          "app_id": "2767030",
-          "name": "Marvel Rivals",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 42,
-          "rank_diff": 0
-        },
-        {
-          "app_id": "2909400",
-          "name": "FINAL FANTASY VII REBIRTH",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 85,
-          "rank": 43,
-          "rank_diff": 0
-        }
-      ],
-      "all_ranks": [
-        {
-          "rank": 1,
-          "name": "Apex Legends™",
-          "rank_diff": 0
-        },
-        {
-          "rank": 2,
-          "name": "EA SPORTS FC™ 27",
-          "rank_diff": 0
-        },
-        {
-          "rank": 3,
-          "name": "NBA 2K27",
-          "rank_diff": 2
-        },
-        {
-          "rank": 4,
-          "name": "PUBG: BATTLEGROUNDS",
-          "rank_diff": -1
-        },
-        {
-          "rank": 5,
-          "name": "Cyberpunk 2077",
-          "rank_diff": -1
-        },
-        {
-          "rank": 6,
-          "name": "Grand Theft Auto V Enhanced",
-          "rank_diff": 0
-        },
-        {
-          "rank": 7,
-          "name": "Counter-Strike 2",
-          "rank_diff": 0
-        },
-        {
-          "rank": 8,
-          "name": "Red Dead Redemption 2",
-          "rank_diff": 2
-        },
-        {
-          "rank": 9,
-          "name": "Where Winds Meet",
-          "rank_diff": 3
-        },
-        {
-          "rank": 10,
-          "name": "It Takes Two",
-          "rank_diff": 3
-        },
-        {
-          "rank": 11,
-          "name": "Phantom Blade Zero",
-          "rank_diff": 0
-        },
-        {
-          "rank": 12,
-          "name": "Warhammer 40,000: Dawn of War IV",
-          "rank_diff": 12
-        },
-        {
-          "rank": 13,
-          "name": "Cyberpunk 2077: Phantom Liberty",
-          "rank_diff": -4
-        },
-        {
-          "rank": 14,
-          "name": "Dota 2",
-          "rank_diff": 5
-        },
-        {
-          "rank": 15,
-          "name": "Forza Horizon 6",
-          "rank_diff": -1
-        },
-        {
-          "rank": 16,
-          "name": "007 First Light",
-          "rank_diff": 5
-        },
-        {
-          "rank": 17,
-          "name": "Yu-Gi-Oh! Master Duel",
-          "rank_diff": 3
-        },
-        {
-          "rank": 18,
-          "name": "eFootball™",
-          "rank_diff": -10
-        },
-        {
-          "rank": 19,
-          "name": "Warframe",
-          "rank_diff": -4
-        },
-        {
-          "rank": 20,
-          "name": "Worst Class Ever",
-          "rank_diff": 0
-        },
-        {
-          "rank": 21,
-          "name": "SILENT HILL f",
-          "rank_diff": -5
-        },
-        {
-          "rank": 22,
-          "name": "雀魂麻將(MahjongSoul)",
-          "rank_diff": 0
-        },
-        {
-          "rank": 23,
-          "name": "NBA 2K27 Hall of Fame Pass: Season 3",
-          "rank_diff": 0
-        },
-        {
-          "rank": 24,
-          "name": "Hearts of Iron IV",
-          "rank_diff": 0
-        },
-        {
-          "rank": 25,
-          "name": "Dead by Daylight",
-          "rank_diff": 0
-        },
-        {
-          "rank": 26,
-          "name": "Warhammer 40,000: Space Marine 2",
-          "rank_diff": 0
-        },
-        {
-          "rank": 27,
-          "name": "Hogwarts Legacy",
-          "rank_diff": -1
-        },
-        {
-          "rank": 28,
-          "name": "Stellar Blade™",
-          "rank_diff": 0
-        },
-        {
-          "rank": 29,
-          "name": "Aniimo",
-          "rank_diff": -12
-        },
-        {
-          "rank": 30,
-          "name": "Call of Duty®: Modern Warfare® 4",
-          "rank_diff": -8
-        },
-        {
-          "rank": 31,
-          "name": "Baldur's Gate 3",
-          "rank_diff": -13
-        },
-        {
-          "rank": 32,
-          "name": "Wallpaper Engine",
-          "rank_diff": 0
-        },
-        {
-          "rank": 33,
-          "name": "Battlefield™ V",
-          "rank_diff": 0
-        },
-        {
-          "rank": 34,
-          "name": "DEATH STRANDING 2: ON THE BEACH",
-          "rank_diff": 0
-        },
-        {
-          "rank": 35,
-          "name": "Ready or Not",
-          "rank_diff": 0
-        },
-        {
-          "rank": 36,
-          "name": "Forza Horizon 5",
-          "rank_diff": 0
-        },
-        {
-          "rank": 37,
-          "name": "Limbus Company",
-          "rank_diff": -12
-        },
-        {
-          "rank": 38,
-          "name": "Delta Force",
-          "rank_diff": 0
-        },
-        {
-          "rank": 39,
-          "name": "Kingdom Come: Deliverance II",
-          "rank_diff": 0
-        },
-        {
-          "rank": 40,
-          "name": "Detroit: Become Human",
-          "rank_diff": 0
-        },
-        {
-          "rank": 41,
-          "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
-          "rank_diff": 0
-        },
-        {
-          "rank": 42,
-          "name": "Marvel Rivals",
-          "rank_diff": 0
-        },
-        {
-          "rank": 43,
-          "name": "FINAL FANTASY VII REBIRTH",
-          "rank_diff": 0
-        },
-        {
-          "rank": 44,
-          "name": "NBA 2K27 MyCAREER Bonus Offer: Season 3",
-          "rank_diff": 0
-        }
-      ]
-    },
-    "nz": {
-      "name": "뉴질랜드",
-      "crimson_desert_rank": 17,
-      "rank_diff": -3,
-      "rivals": [
-        {
-          "app_id": "2707930",
-          "name": "Palia",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 1,
-          "rank_diff": 0
-        },
-        {
-          "app_id": "1091500",
-          "name": "Cyberpunk 2077",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 70,
-          "rank": 2,
-          "rank_diff": -1
-        },
         {
           "app_id": "2272360",
           "name": "Warhammer 40,000: Dawn of War IV",
           "is_free": false,
           "is_discounted": true,
           "discount_pct": 10,
+          "rank": 1,
+          "rank_diff": 0
+        },
+        {
+          "app_id": "1091500",
+          "name": "Cyberpunk 2077",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 70,
+          "rank": 2,
+          "rank_diff": 0
+        },
+        {
+          "app_id": "4080220",
+          "name": "EA SPORTS FC™ 27",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 50,
           "rank": 3,
-          "rank_diff": -1
+          "rank_diff": 1
         },
         {
           "app_id": "730",
@@ -4791,8 +2572,8 @@
           "is_free": true,
           "is_discounted": false,
           "discount_pct": 0,
-          "rank": 5,
-          "rank_diff": 0
+          "rank": 4,
+          "rank_diff": -1
         },
         {
           "app_id": "1174180",
@@ -4800,8 +2581,8 @@
           "is_free": false,
           "is_discounted": true,
           "discount_pct": 75,
-          "rank": 6,
-          "rank_diff": -3
+          "rank": 5,
+          "rank_diff": 0
         },
         {
           "app_id": "2138330",
@@ -4809,34 +2590,25 @@
           "is_free": false,
           "is_discounted": true,
           "discount_pct": 40,
-          "rank": 7,
-          "rank_diff": -3
-        },
-        {
-          "app_id": "1086940",
-          "name": "Baldur's Gate 3",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 30,
-          "rank": 8,
+          "rank": 6,
           "rank_diff": 0
         },
         {
-          "app_id": "2767030",
-          "name": "Marvel Rivals",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 9,
-          "rank_diff": 2
-        },
-        {
-          "app_id": "3751260",
-          "name": "The Blood of Dawnwalker",
+          "app_id": "4435490",
+          "name": "Call of Duty®: Modern Warfare® 4",
           "is_free": false,
           "is_discounted": true,
-          "discount_pct": 20,
-          "rank": 10,
+          "discount_pct": 15,
+          "rank": 7,
+          "rank_diff": 4
+        },
+        {
+          "app_id": "3768760",
+          "name": "007 First Light",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 50,
+          "rank": 8,
           "rank_diff": 0
         },
         {
@@ -4845,75 +2617,98 @@
           "is_free": false,
           "is_discounted": true,
           "discount_pct": 56,
-          "rank": 11,
-          "rank_diff": 1
-        },
-        {
-          "app_id": "4435490",
-          "name": "Call of Duty®: Modern Warfare® 4",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 15,
-          "rank": 12,
-          "rank_diff": -3
-        },
-        {
-          "app_id": "4126040",
-          "name": "Aniimo",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 13,
-          "rank_diff": -6
-        },
-        {
-          "app_id": "230410",
-          "name": "Warframe",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 14,
-          "rank_diff": -4
-        },
-        {
-          "app_id": "4080220",
-          "name": "EA SPORTS FC™ 27",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 50,
-          "rank": 15,
-          "rank_diff": 0
-        },
-        {
-          "app_id": "2183900",
-          "name": "Warhammer 40,000: Space Marine 2",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 75,
-          "rank": 16,
-          "rank_diff": 0
+          "rank": 9,
+          "rank_diff": -2
         }
       ],
       "all_ranks": [
         {
           "rank": 1,
-          "name": "Palia",
+          "name": "Warhammer 40,000: Dawn of War IV",
           "rank_diff": 0
         },
         {
           "rank": 2,
           "name": "Cyberpunk 2077",
-          "rank_diff": -1
+          "rank_diff": 0
         },
         {
           "rank": 3,
-          "name": "Warhammer 40,000: Dawn of War IV",
-          "rank_diff": -1
+          "name": "EA SPORTS FC™ 27",
+          "rank_diff": 1
         },
         {
           "rank": 4,
-          "name": "Onimusha: Way of the Sword",
-          "rank_diff": 2
+          "name": "Counter-Strike 2",
+          "rank_diff": -1
+        },
+        {
+          "rank": 5,
+          "name": "Red Dead Redemption 2",
+          "rank_diff": 0
+        },
+        {
+          "rank": 6,
+          "name": "Cyberpunk 2077: Phantom Liberty",
+          "rank_diff": 0
+        },
+        {
+          "rank": 7,
+          "name": "Call of Duty®: Modern Warfare® 4",
+          "rank_diff": 4
+        },
+        {
+          "rank": 8,
+          "name": "007 First Light",
+          "rank_diff": 0
+        },
+        {
+          "rank": 9,
+          "name": "Grand Theft Auto V Enhanced",
+          "rank_diff": -2
+        },
+        {
+          "rank": 10,
+          "name": "Apex Legends™",
+          "rank_diff": 0
+        },
+        {
+          "rank": 11,
+          "name": "MapleStory",
+          "rank_diff": 0
+        },
+        {
+          "rank": 12,
+          "name": "Marvel Rivals",
+          "rank_diff": -3
+        }
+      ]
+    },
+    "es": {
+      "name": "스페인",
+      "crimson_desert_rank": 19,
+      "rank_diff": 2,
+      "rivals": [],
+      "all_ranks": [
+        {
+          "rank": 1,
+          "name": "Cyberpunk 2077",
+          "rank_diff": 0
+        },
+        {
+          "rank": 2,
+          "name": "EA SPORTS FC™ 27",
+          "rank_diff": 0
+        },
+        {
+          "rank": 3,
+          "name": "Red Dead Redemption 2",
+          "rank_diff": 0
+        },
+        {
+          "rank": 4,
+          "name": "Cyberpunk 2077: Phantom Liberty",
+          "rank_diff": 0
         },
         {
           "rank": 5,
@@ -4922,28 +2717,28 @@
         },
         {
           "rank": 6,
-          "name": "Red Dead Redemption 2",
-          "rank_diff": -3
+          "name": "Warhammer 40,000: Dawn of War IV",
+          "rank_diff": 1
         },
         {
           "rank": 7,
-          "name": "Cyberpunk 2077: Phantom Liberty",
-          "rank_diff": -3
+          "name": "Baldur's Gate 3",
+          "rank_diff": 1
         },
         {
           "rank": 8,
-          "name": "Baldur's Gate 3",
-          "rank_diff": 0
+          "name": "Kingdom Come: Deliverance II",
+          "rank_diff": 3
         },
         {
           "rank": 9,
-          "name": "Marvel Rivals",
-          "rank_diff": 2
+          "name": "SILENT HILL f",
+          "rank_diff": -3
         },
         {
           "rank": 10,
-          "name": "The Blood of Dawnwalker",
-          "rank_diff": 0
+          "name": "ROB RUN",
+          "rank_diff": 5
         },
         {
           "rank": 11,
@@ -4952,28 +2747,1713 @@
         },
         {
           "rank": 12,
-          "name": "Call of Duty®: Modern Warfare® 4",
-          "rank_diff": -3
+          "name": "AION 2",
+          "rank_diff": 1
         },
         {
           "rank": 13,
-          "name": "Aniimo",
-          "rank_diff": -6
+          "name": "FINAL FANTASY VII REBIRTH",
+          "rank_diff": 1
         },
         {
           "rank": 14,
-          "name": "Warframe",
-          "rank_diff": -4
+          "name": "Call of Duty®: Modern Warfare® 4",
+          "rank_diff": 3
         },
         {
           "rank": 15,
+          "name": "Forza Horizon 6",
+          "rank_diff": 5
+        },
+        {
+          "rank": 16,
+          "name": "007 First Light",
+          "rank_diff": -6
+        },
+        {
+          "rank": 17,
+          "name": "NBA 2K27",
+          "rank_diff": -8
+        },
+        {
+          "rank": 18,
+          "name": "Dead by Daylight",
+          "rank_diff": 0
+        }
+      ]
+    },
+    "it": {
+      "name": "이탈리아",
+      "crimson_desert_rank": 12,
+      "rank_diff": -1,
+      "rivals": [],
+      "all_ranks": [
+        {
+          "rank": 1,
+          "name": "Cyberpunk 2077",
+          "rank_diff": 0
+        },
+        {
+          "rank": 2,
           "name": "EA SPORTS FC™ 27",
           "rank_diff": 0
         },
         {
-          "rank": 16,
-          "name": "Warhammer 40,000: Space Marine 2",
+          "rank": 3,
+          "name": "Red Dead Redemption 2",
           "rank_diff": 0
+        },
+        {
+          "rank": 4,
+          "name": "Cyberpunk 2077: Phantom Liberty",
+          "rank_diff": 0
+        },
+        {
+          "rank": 5,
+          "name": "AION 2",
+          "rank_diff": 0
+        },
+        {
+          "rank": 6,
+          "name": "Baldur's Gate 3",
+          "rank_diff": 2
+        },
+        {
+          "rank": 7,
+          "name": "Warhammer 40,000: Dawn of War IV",
+          "rank_diff": 0
+        },
+        {
+          "rank": 8,
+          "name": "Grand Theft Auto V Enhanced",
+          "rank_diff": 1
+        },
+        {
+          "rank": 9,
+          "name": "Call of Duty®: Modern Warfare® 4",
+          "rank_diff": -3
+        },
+        {
+          "rank": 10,
+          "name": "007 First Light",
+          "rank_diff": 0
+        },
+        {
+          "rank": 11,
+          "name": "Counter-Strike 2",
+          "rank_diff": 0
+        }
+      ]
+    },
+    "pl": {
+      "name": "폴란드",
+      "crimson_desert_rank": 24,
+      "rank_diff": -3,
+      "rivals": [
+        {
+          "app_id": "1222140",
+          "name": "Detroit: Become Human",
+          "is_free": false,
+          "is_discounted": true,
+          "discount_pct": 90,
+          "rank": 11,
+          "rank_diff": 4
+        }
+      ],
+      "all_ranks": [
+        {
+          "rank": 1,
+          "name": "Counter-Strike 2",
+          "rank_diff": 1
+        },
+        {
+          "rank": 2,
+          "name": "Cyberpunk 2077",
+          "rank_diff": -1
+        },
+        {
+          "rank": 3,
+          "name": "EA SPORTS FC™ 27",
+          "rank_diff": 0
+        },
+        {
+          "rank": 4,
+          "name": "Red Dead Redemption 2",
+          "rank_diff": 0
+        },
+        {
+          "rank": 5,
+          "name": "Warhammer 40,000: Dawn of War IV",
+          "rank_diff": 1
+        },
+        {
+          "rank": 6,
+          "name": "Cyberpunk 2077: Phantom Liberty",
+          "rank_diff": -1
+        },
+        {
+          "rank": 7,
+          "name": "Grand Theft Auto V Enhanced",
+          "rank_diff": 0
+        },
+        {
+          "rank": 8,
+          "name": "ROB RUN",
+          "rank_diff": 6
+        },
+        {
+          "rank": 9,
+          "name": "Forza Horizon 6",
+          "rank_diff": -1
+        },
+        {
+          "rank": 10,
+          "name": "Call of Duty®: Modern Warfare® 4",
+          "rank_diff": 3
+        },
+        {
+          "rank": 11,
+          "name": "Detroit: Become Human",
+          "rank_diff": 4
+        },
+        {
+          "rank": 12,
+          "name": "Euro Truck Simulator 2",
+          "rank_diff": 0
+        },
+        {
+          "rank": 13,
+          "name": "AION 2",
+          "rank_diff": 6
+        },
+        {
+          "rank": 14,
+          "name": "Kingdom Come: Deliverance II",
+          "rank_diff": -4
+        },
+        {
+          "rank": 15,
+          "name": "007 First Light",
+          "rank_diff": -6
+        },
+        {
+          "rank": 16,
+          "name": "Dead by Daylight",
+          "rank_diff": 1
+        },
+        {
+          "rank": 17,
+          "name": "Baldur's Gate 3",
+          "rank_diff": -6
+        },
+        {
+          "rank": 18,
+          "name": "SILENT HILL f",
+          "rank_diff": -2
+        },
+        {
+          "rank": 19,
+          "name": "Battlefield™ 6",
+          "rank_diff": 0
+        },
+        {
+          "rank": 20,
+          "name": "Steam Frame",
+          "rank_diff": 0
+        },
+        {
+          "rank": 21,
+          "name": "Dota 2",
+          "rank_diff": 0
+        },
+        {
+          "rank": 22,
+          "name": "Hogwarts Legacy",
+          "rank_diff": 0
+        },
+        {
+          "rank": 23,
+          "name": "The Witcher 3: Wild Hunt — Remastered",
+          "rank_diff": -5
+        }
+      ]
+    },
+    "tr": {
+      "name": "터키",
+      "crimson_desert_rank": 51,
+      "rank_diff": -16,
+      "rivals": [],
+      "all_ranks": [
+        {
+          "rank": 1,
+          "name": "EA SPORTS FC™ 27",
+          "rank_diff": 0
+        },
+        {
+          "rank": 2,
+          "name": "Counter-Strike 2",
+          "rank_diff": 0
+        },
+        {
+          "rank": 3,
+          "name": "Red Dead Redemption 2",
+          "rank_diff": 0
+        },
+        {
+          "rank": 4,
+          "name": "AION 2",
+          "rank_diff": 0
+        },
+        {
+          "rank": 5,
+          "name": "Cyberpunk 2077",
+          "rank_diff": 0
+        },
+        {
+          "rank": 6,
+          "name": "Football Manager 27",
+          "rank_diff": 0
+        },
+        {
+          "rank": 7,
+          "name": "ROB RUN",
+          "rank_diff": 2
+        },
+        {
+          "rank": 8,
+          "name": "Grand Theft Auto V Enhanced",
+          "rank_diff": -1
+        },
+        {
+          "rank": 9,
+          "name": "Euro Truck Simulator 2",
+          "rank_diff": 1
+        },
+        {
+          "rank": 10,
+          "name": "007 First Light",
+          "rank_diff": -2
+        },
+        {
+          "rank": 11,
+          "name": "Call of Duty®: Modern Warfare® 4",
+          "rank_diff": 1
+        },
+        {
+          "rank": 12,
+          "name": "Forza Horizon 6",
+          "rank_diff": -1
+        },
+        {
+          "rank": 13,
+          "name": "Kingdom Come: Deliverance II",
+          "rank_diff": 1
+        },
+        {
+          "rank": 14,
+          "name": "Cyberpunk 2077: Phantom Liberty",
+          "rank_diff": -1
+        },
+        {
+          "rank": 15,
+          "name": "Baldur's Gate 3",
+          "rank_diff": 2
+        },
+        {
+          "rank": 16,
+          "name": "Dota 2",
+          "rank_diff": -1
+        },
+        {
+          "rank": 17,
+          "name": "Detroit: Become Human",
+          "rank_diff": 1
+        },
+        {
+          "rank": 18,
+          "name": "Euro Truck Simulator 2 - Coaches",
+          "rank_diff": 1
+        },
+        {
+          "rank": 19,
+          "name": "It Takes Two",
+          "rank_diff": 2
+        },
+        {
+          "rank": 20,
+          "name": "Ghost of Tsushima DIRECTOR'S CUT",
+          "rank_diff": 8
+        },
+        {
+          "rank": 21,
+          "name": "SILENT HILL f",
+          "rank_diff": -5
+        },
+        {
+          "rank": 22,
+          "name": "The Last of Us™ Part I",
+          "rank_diff": 3
+        },
+        {
+          "rank": 23,
+          "name": "ARC Raiders",
+          "rank_diff": -1
+        },
+        {
+          "rank": 24,
+          "name": "Apex Legends™",
+          "rank_diff": 2
+        },
+        {
+          "rank": 25,
+          "name": "Black Desert",
+          "rank_diff": 0
+        },
+        {
+          "rank": 26,
+          "name": "Dead by Daylight",
+          "rank_diff": -6
+        },
+        {
+          "rank": 27,
+          "name": "Warhammer 40,000: Space Marine 2",
+          "rank_diff": -3
+        },
+        {
+          "rank": 28,
+          "name": "Battlefield™ 6",
+          "rank_diff": 3
+        },
+        {
+          "rank": 29,
+          "name": "eFootball™",
+          "rank_diff": 0
+        },
+        {
+          "rank": 30,
+          "name": "The Blood of Dawnwalker",
+          "rank_diff": -7
+        },
+        {
+          "rank": 31,
+          "name": "Squad",
+          "rank_diff": -4
+        },
+        {
+          "rank": 32,
+          "name": "Warhammer 40,000: Dawn of War IV",
+          "rank_diff": 1
+        },
+        {
+          "rank": 33,
+          "name": "Battlefield™ 1",
+          "rank_diff": -1
+        },
+        {
+          "rank": 34,
+          "name": "Forza Horizon 5",
+          "rank_diff": -4
+        },
+        {
+          "rank": 35,
+          "name": "The Last of Us™ Part II Remastered",
+          "rank_diff": 0
+        },
+        {
+          "rank": 36,
+          "name": "UNCHARTED™: Legacy of Thieves Collection",
+          "rank_diff": 0
+        },
+        {
+          "rank": 37,
+          "name": "Ready or Not",
+          "rank_diff": -3
+        },
+        {
+          "rank": 38,
+          "name": "NBA 2K27",
+          "rank_diff": 0
+        },
+        {
+          "rank": 39,
+          "name": "Zula Türkiye",
+          "rank_diff": 0
+        },
+        {
+          "rank": 40,
+          "name": "PUBG: BATTLEGROUNDS",
+          "rank_diff": -11
+        },
+        {
+          "rank": 41,
+          "name": "Bodycam",
+          "rank_diff": 0
+        },
+        {
+          "rank": 42,
+          "name": "Age of Empires IV: Anniversary Edition",
+          "rank_diff": 0
+        },
+        {
+          "rank": 43,
+          "name": "God of War",
+          "rank_diff": 0
+        },
+        {
+          "rank": 44,
+          "name": "Assetto Corsa",
+          "rank_diff": 0
+        },
+        {
+          "rank": 45,
+          "name": "God of War Ragnarök",
+          "rank_diff": 0
+        },
+        {
+          "rank": 46,
+          "name": "The Sims™ 4",
+          "rank_diff": 0
+        },
+        {
+          "rank": 47,
+          "name": "Split Fiction",
+          "rank_diff": 0
+        },
+        {
+          "rank": 48,
+          "name": "A Way Out",
+          "rank_diff": 0
+        },
+        {
+          "rank": 49,
+          "name": "Need for Speed™ Heat",
+          "rank_diff": 0
+        },
+        {
+          "rank": 50,
+          "name": "Hogwarts Legacy",
+          "rank_diff": 0
+        }
+      ]
+    },
+    "nl": {
+      "name": "네덜란드",
+      "crimson_desert_rank": 19,
+      "rank_diff": -5,
+      "rivals": [],
+      "all_ranks": [
+        {
+          "rank": 1,
+          "name": "EA SPORTS FC™ 27",
+          "rank_diff": 1
+        },
+        {
+          "rank": 2,
+          "name": "Cyberpunk 2077",
+          "rank_diff": -1
+        },
+        {
+          "rank": 3,
+          "name": "Red Dead Redemption 2",
+          "rank_diff": 0
+        },
+        {
+          "rank": 4,
+          "name": "Steam Frame",
+          "rank_diff": 0
+        },
+        {
+          "rank": 5,
+          "name": "Counter-Strike 2",
+          "rank_diff": 5
+        },
+        {
+          "rank": 6,
+          "name": "Warhammer 40,000: Dawn of War IV",
+          "rank_diff": 0
+        },
+        {
+          "rank": 7,
+          "name": "Call of Duty®: Modern Warfare® 4",
+          "rank_diff": 0
+        },
+        {
+          "rank": 8,
+          "name": "Cyberpunk 2077: Phantom Liberty",
+          "rank_diff": -4
+        },
+        {
+          "rank": 9,
+          "name": "007 First Light",
+          "rank_diff": -1
+        },
+        {
+          "rank": 10,
+          "name": "Grand Theft Auto V Enhanced",
+          "rank_diff": -1
+        },
+        {
+          "rank": 11,
+          "name": "Baldur's Gate 3",
+          "rank_diff": 0
+        },
+        {
+          "rank": 12,
+          "name": "The Sims™ 4",
+          "rank_diff": 0
+        },
+        {
+          "rank": 13,
+          "name": "Aniimo",
+          "rank_diff": -8
+        },
+        {
+          "rank": 14,
+          "name": "Euro Truck Simulator 2",
+          "rank_diff": -1
+        },
+        {
+          "rank": 15,
+          "name": "ROB RUN",
+          "rank_diff": 0
+        },
+        {
+          "rank": 16,
+          "name": "Forza Horizon 6",
+          "rank_diff": -4
+        },
+        {
+          "rank": 17,
+          "name": "Kingdom Come: Deliverance II",
+          "rank_diff": 0
+        },
+        {
+          "rank": 18,
+          "name": "Apex Legends™",
+          "rank_diff": 0
+        }
+      ]
+    },
+    "se": {
+      "name": "스웨덴",
+      "crimson_desert_rank": 16,
+      "rank_diff": -3,
+      "rivals": [],
+      "all_ranks": [
+        {
+          "rank": 1,
+          "name": "Counter-Strike 2",
+          "rank_diff": 0
+        },
+        {
+          "rank": 2,
+          "name": "Cyberpunk 2077",
+          "rank_diff": 0
+        },
+        {
+          "rank": 3,
+          "name": "EA SPORTS FC™ 27",
+          "rank_diff": 0
+        },
+        {
+          "rank": 4,
+          "name": "Red Dead Redemption 2",
+          "rank_diff": 0
+        },
+        {
+          "rank": 5,
+          "name": "Warhammer 40,000: Dawn of War IV",
+          "rank_diff": 0
+        },
+        {
+          "rank": 6,
+          "name": "ROB RUN",
+          "rank_diff": 2
+        },
+        {
+          "rank": 7,
+          "name": "007 First Light",
+          "rank_diff": 0
+        },
+        {
+          "rank": 8,
+          "name": "Cyberpunk 2077: Phantom Liberty",
+          "rank_diff": -2
+        },
+        {
+          "rank": 9,
+          "name": "Apex Legends™",
+          "rank_diff": 3
+        },
+        {
+          "rank": 10,
+          "name": "Call of Duty®: Modern Warfare® 4",
+          "rank_diff": 0
+        },
+        {
+          "rank": 11,
+          "name": "Forza Horizon 6",
+          "rank_diff": 0
+        },
+        {
+          "rank": 12,
+          "name": "Grand Theft Auto V Enhanced",
+          "rank_diff": 0
+        },
+        {
+          "rank": 13,
+          "name": "AION 2",
+          "rank_diff": 0
+        },
+        {
+          "rank": 14,
+          "name": "Baldur's Gate 3",
+          "rank_diff": 0
+        },
+        {
+          "rank": 15,
+          "name": "The Blood of Dawnwalker",
+          "rank_diff": -4
+        }
+      ]
+    },
+    "no": {
+      "name": "노르웨이",
+      "crimson_desert_rank": 14,
+      "rank_diff": 3,
+      "rivals": [],
+      "all_ranks": [
+        {
+          "rank": 1,
+          "name": "Counter-Strike 2",
+          "rank_diff": 1
+        },
+        {
+          "rank": 2,
+          "name": "EA SPORTS FC™ 27",
+          "rank_diff": -1
+        },
+        {
+          "rank": 3,
+          "name": "Cyberpunk 2077",
+          "rank_diff": 0
+        },
+        {
+          "rank": 4,
+          "name": "Red Dead Redemption 2",
+          "rank_diff": 0
+        },
+        {
+          "rank": 5,
+          "name": "Apex Legends™",
+          "rank_diff": 3
+        },
+        {
+          "rank": 6,
+          "name": "007 First Light",
+          "rank_diff": 0
+        },
+        {
+          "rank": 7,
+          "name": "Football Manager 27",
+          "rank_diff": 3
+        },
+        {
+          "rank": 8,
+          "name": "Grand Theft Auto V Enhanced",
+          "rank_diff": 4
+        },
+        {
+          "rank": 9,
+          "name": "Warhammer 40,000: Dawn of War IV",
+          "rank_diff": -4
+        },
+        {
+          "rank": 10,
+          "name": "Cyberpunk 2077: Phantom Liberty",
+          "rank_diff": -1
+        },
+        {
+          "rank": 11,
+          "name": "AION 2",
+          "rank_diff": 2
+        },
+        {
+          "rank": 12,
+          "name": "No Asteroids",
+          "rank_diff": 4
+        },
+        {
+          "rank": 13,
+          "name": "ROB RUN",
+          "rank_diff": 1
+        }
+      ]
+    },
+    "dk": {
+      "name": "덴마크",
+      "crimson_desert_rank": 33,
+      "rank_diff": 10,
+      "rivals": [],
+      "all_ranks": [
+        {
+          "rank": 1,
+          "name": "Counter-Strike 2",
+          "rank_diff": 1
+        },
+        {
+          "rank": 2,
+          "name": "EA SPORTS FC™ 27",
+          "rank_diff": -1
+        },
+        {
+          "rank": 3,
+          "name": "Cyberpunk 2077",
+          "rank_diff": 0
+        },
+        {
+          "rank": 4,
+          "name": "ROB RUN",
+          "rank_diff": 3
+        },
+        {
+          "rank": 5,
+          "name": "Warhammer 40,000: Dawn of War IV",
+          "rank_diff": -1
+        },
+        {
+          "rank": 6,
+          "name": "Red Dead Redemption 2",
+          "rank_diff": 0
+        },
+        {
+          "rank": 7,
+          "name": "007 First Light",
+          "rank_diff": -2
+        },
+        {
+          "rank": 8,
+          "name": "Cyberpunk 2077: Phantom Liberty",
+          "rank_diff": 0
+        },
+        {
+          "rank": 9,
+          "name": "Call of Duty®: Modern Warfare® 4",
+          "rank_diff": 1
+        },
+        {
+          "rank": 10,
+          "name": "No Asteroids",
+          "rank_diff": 2
+        },
+        {
+          "rank": 11,
+          "name": "Warframe",
+          "rank_diff": 10
+        },
+        {
+          "rank": 12,
+          "name": "Grand Theft Auto V Enhanced",
+          "rank_diff": -1
+        },
+        {
+          "rank": 13,
+          "name": "Football Manager 27",
+          "rank_diff": -4
+        },
+        {
+          "rank": 14,
+          "name": "Baldur's Gate 3",
+          "rank_diff": -1
+        },
+        {
+          "rank": 15,
+          "name": "Path of Exile 2",
+          "rank_diff": 0
+        },
+        {
+          "rank": 16,
+          "name": "Apex Legends™",
+          "rank_diff": -1
+        },
+        {
+          "rank": 17,
+          "name": "Euro Truck Simulator 2",
+          "rank_diff": 7
+        },
+        {
+          "rank": 18,
+          "name": "AION 2",
+          "rank_diff": 0
+        },
+        {
+          "rank": 19,
+          "name": "Steam Frame",
+          "rank_diff": -3
+        },
+        {
+          "rank": 20,
+          "name": "PC Store Together",
+          "rank_diff": 0
+        },
+        {
+          "rank": 21,
+          "name": "Bodycam",
+          "rank_diff": 0
+        },
+        {
+          "rank": 22,
+          "name": "Warhammer 40,000: Space Marine 2",
+          "rank_diff": 4
+        },
+        {
+          "rank": 23,
+          "name": "Kingdom Come: Deliverance II",
+          "rank_diff": 8
+        },
+        {
+          "rank": 24,
+          "name": "Aniimo",
+          "rank_diff": -6
+        },
+        {
+          "rank": 25,
+          "name": "Moon Sweepers",
+          "rank_diff": 7
+        },
+        {
+          "rank": 26,
+          "name": "The Blood of Dawnwalker",
+          "rank_diff": -7
+        },
+        {
+          "rank": 27,
+          "name": "Dead by Daylight",
+          "rank_diff": 0
+        },
+        {
+          "rank": 28,
+          "name": "SILENT HILL f",
+          "rank_diff": -1
+        },
+        {
+          "rank": 29,
+          "name": "Forza Horizon 6",
+          "rank_diff": -15
+        },
+        {
+          "rank": 30,
+          "name": "SHRED A BILLION",
+          "rank_diff": 8
+        },
+        {
+          "rank": 31,
+          "name": "War Thunder",
+          "rank_diff": -2
+        },
+        {
+          "rank": 32,
+          "name": "Planet Zoo 2",
+          "rank_diff": -15
+        }
+      ]
+    },
+    "fi": {
+      "name": "핀란드",
+      "crimson_desert_rank": 16,
+      "rank_diff": -1,
+      "rivals": [
+        {
+          "app_id": "518790",
+          "name": "theHunter: Call of the Wild™",
+          "is_free": true,
+          "is_discounted": false,
+          "discount_pct": 85,
+          "rank": 14,
+          "rank_diff": 0
+        }
+      ],
+      "all_ranks": [
+        {
+          "rank": 1,
+          "name": "Counter-Strike 2",
+          "rank_diff": 0
+        },
+        {
+          "rank": 2,
+          "name": "Cyberpunk 2077",
+          "rank_diff": 0
+        },
+        {
+          "rank": 3,
+          "name": "Red Dead Redemption 2",
+          "rank_diff": 0
+        },
+        {
+          "rank": 4,
+          "name": "Cyberpunk 2077: Phantom Liberty",
+          "rank_diff": 0
+        },
+        {
+          "rank": 5,
+          "name": "Warhammer 40,000: Dawn of War IV",
+          "rank_diff": 0
+        },
+        {
+          "rank": 6,
+          "name": "EA SPORTS FC™ 27",
+          "rank_diff": 1
+        },
+        {
+          "rank": 7,
+          "name": "007 First Light",
+          "rank_diff": -1
+        },
+        {
+          "rank": 8,
+          "name": "Kingdom Come: Deliverance II",
+          "rank_diff": 4
+        },
+        {
+          "rank": 9,
+          "name": "Call of Duty®: Modern Warfare® 4",
+          "rank_diff": 4
+        },
+        {
+          "rank": 10,
+          "name": "Baldur's Gate 3",
+          "rank_diff": -1
+        },
+        {
+          "rank": 11,
+          "name": "Grand Theft Auto V Enhanced",
+          "rank_diff": 0
+        },
+        {
+          "rank": 12,
+          "name": "SILENT HILL f",
+          "rank_diff": -2
+        },
+        {
+          "rank": 13,
+          "name": "Forza Horizon 6",
+          "rank_diff": 0
+        },
+        {
+          "rank": 14,
+          "name": "theHunter: Call of the Wild™",
+          "rank_diff": 0
+        },
+        {
+          "rank": 15,
+          "name": "AION 2",
+          "rank_diff": 0
+        }
+      ]
+    },
+    "at": {
+      "name": "오스트리아",
+      "crimson_desert_rank": 16,
+      "rank_diff": -3,
+      "rivals": [],
+      "all_ranks": [
+        {
+          "rank": 1,
+          "name": "Counter-Strike 2",
+          "rank_diff": 3
+        },
+        {
+          "rank": 2,
+          "name": "Warhammer 40,000: Dawn of War IV",
+          "rank_diff": 1
+        },
+        {
+          "rank": 3,
+          "name": "EA SPORTS FC™ 27",
+          "rank_diff": -2
+        },
+        {
+          "rank": 4,
+          "name": "Cyberpunk 2077",
+          "rank_diff": -2
+        },
+        {
+          "rank": 5,
+          "name": "AION 2",
+          "rank_diff": 0
+        },
+        {
+          "rank": 6,
+          "name": "Red Dead Redemption 2",
+          "rank_diff": 0
+        },
+        {
+          "rank": 7,
+          "name": "Apex Legends™",
+          "rank_diff": 0
+        },
+        {
+          "rank": 8,
+          "name": "007 First Light",
+          "rank_diff": 0
+        },
+        {
+          "rank": 9,
+          "name": "Cyberpunk 2077: Phantom Liberty",
+          "rank_diff": 1
+        },
+        {
+          "rank": 10,
+          "name": "No Asteroids",
+          "rank_diff": 0
+        },
+        {
+          "rank": 11,
+          "name": "Call of Duty®: Modern Warfare® 4",
+          "rank_diff": 0
+        },
+        {
+          "rank": 12,
+          "name": "Forza Horizon 6",
+          "rank_diff": 0
+        },
+        {
+          "rank": 13,
+          "name": "Grand Theft Auto V Enhanced",
+          "rank_diff": 0
+        },
+        {
+          "rank": 14,
+          "name": "Aniimo",
+          "rank_diff": -5
+        },
+        {
+          "rank": 15,
+          "name": "Baldur's Gate 3",
+          "rank_diff": 0
+        }
+      ]
+    },
+    "ch": {
+      "name": "스위스",
+      "crimson_desert_rank": 17,
+      "rank_diff": 9,
+      "rivals": [],
+      "all_ranks": [
+        {
+          "rank": 1,
+          "name": "AION 2",
+          "rank_diff": 0
+        },
+        {
+          "rank": 2,
+          "name": "EA SPORTS FC™ 27",
+          "rank_diff": 1
+        },
+        {
+          "rank": 3,
+          "name": "Cyberpunk 2077",
+          "rank_diff": -1
+        },
+        {
+          "rank": 4,
+          "name": "Counter-Strike 2",
+          "rank_diff": 0
+        },
+        {
+          "rank": 5,
+          "name": "Warhammer 40,000: Dawn of War IV",
+          "rank_diff": 1
+        },
+        {
+          "rank": 6,
+          "name": "Red Dead Redemption 2",
+          "rank_diff": 1
+        },
+        {
+          "rank": 7,
+          "name": "007 First Light",
+          "rank_diff": 2
+        },
+        {
+          "rank": 8,
+          "name": "Cyberpunk 2077: Phantom Liberty",
+          "rank_diff": 3
+        },
+        {
+          "rank": 9,
+          "name": "Forza Horizon 6",
+          "rank_diff": 4
+        },
+        {
+          "rank": 10,
+          "name": "Grand Theft Auto V Enhanced",
+          "rank_diff": -2
+        },
+        {
+          "rank": 11,
+          "name": "Aniimo",
+          "rank_diff": -6
+        },
+        {
+          "rank": 12,
+          "name": "Microsoft Flight Simulator 2024",
+          "rank_diff": 2
+        },
+        {
+          "rank": 13,
+          "name": "ROB RUN",
+          "rank_diff": 2
+        },
+        {
+          "rank": 14,
+          "name": "Call of Duty®: Modern Warfare® 4",
+          "rank_diff": -2
+        },
+        {
+          "rank": 15,
+          "name": "Where Winds Meet",
+          "rank_diff": 4
+        },
+        {
+          "rank": 16,
+          "name": "War Thunder",
+          "rank_diff": 1
+        }
+      ]
+    },
+    "cz": {
+      "name": "체코",
+      "crimson_desert_rank": 19,
+      "rank_diff": 20,
+      "rivals": [],
+      "all_ranks": [
+        {
+          "rank": 1,
+          "name": "Counter-Strike 2",
+          "rank_diff": 1
+        },
+        {
+          "rank": 2,
+          "name": "Cyberpunk 2077",
+          "rank_diff": -1
+        },
+        {
+          "rank": 3,
+          "name": "Red Dead Redemption 2",
+          "rank_diff": 0
+        },
+        {
+          "rank": 4,
+          "name": "Kingdom Come: Deliverance II",
+          "rank_diff": 0
+        },
+        {
+          "rank": 5,
+          "name": "EA SPORTS FC™ 27",
+          "rank_diff": 3
+        },
+        {
+          "rank": 6,
+          "name": "Steam Frame",
+          "rank_diff": 16
+        },
+        {
+          "rank": 7,
+          "name": "Warhammer 40,000: Dawn of War IV",
+          "rank_diff": 0
+        },
+        {
+          "rank": 8,
+          "name": "Cyberpunk 2077: Phantom Liberty",
+          "rank_diff": -2
+        },
+        {
+          "rank": 9,
+          "name": "Euro Truck Simulator 2",
+          "rank_diff": 2
+        },
+        {
+          "rank": 10,
+          "name": "Grand Theft Auto V Enhanced",
+          "rank_diff": -5
+        },
+        {
+          "rank": 11,
+          "name": "Dota 2",
+          "rank_diff": 2
+        },
+        {
+          "rank": 12,
+          "name": "No Asteroids",
+          "rank_diff": 5
+        },
+        {
+          "rank": 13,
+          "name": "The Sims™ 4",
+          "rank_diff": -3
+        },
+        {
+          "rank": 14,
+          "name": "Call of Duty®: Modern Warfare® 4",
+          "rank_diff": 2
+        },
+        {
+          "rank": 15,
+          "name": "Baldur's Gate 3",
+          "rank_diff": -1
+        },
+        {
+          "rank": 16,
+          "name": "Forza Horizon 6",
+          "rank_diff": -7
+        },
+        {
+          "rank": 17,
+          "name": "Dead by Daylight",
+          "rank_diff": 11
+        },
+        {
+          "rank": 18,
+          "name": "007 First Light",
+          "rank_diff": -6
+        }
+      ]
+    },
+    "sg": {
+      "name": "싱가포르",
+      "crimson_desert_rank": 19,
+      "rank_diff": -3,
+      "rivals": [],
+      "all_ranks": [
+        {
+          "rank": 1,
+          "name": "AION 2",
+          "rank_diff": 0
+        },
+        {
+          "rank": 2,
+          "name": "Cyberpunk 2077",
+          "rank_diff": 0
+        },
+        {
+          "rank": 3,
+          "name": "Warhammer 40,000: Dawn of War IV",
+          "rank_diff": 0
+        },
+        {
+          "rank": 4,
+          "name": "EA SPORTS FC™ 27",
+          "rank_diff": 0
+        },
+        {
+          "rank": 5,
+          "name": "Where Winds Meet",
+          "rank_diff": 1
+        },
+        {
+          "rank": 6,
+          "name": "Aniimo",
+          "rank_diff": 1
+        },
+        {
+          "rank": 7,
+          "name": "Dota 2",
+          "rank_diff": -2
+        },
+        {
+          "rank": 8,
+          "name": "Apex Legends™",
+          "rank_diff": 0
+        },
+        {
+          "rank": 9,
+          "name": "Escape from Tarkov",
+          "rank_diff": 3
+        },
+        {
+          "rank": 10,
+          "name": "Cyberpunk 2077: Phantom Liberty",
+          "rank_diff": -1
+        },
+        {
+          "rank": 11,
+          "name": "Red Dead Redemption 2",
+          "rank_diff": -1
+        },
+        {
+          "rank": 12,
+          "name": "007 First Light",
+          "rank_diff": 1
+        },
+        {
+          "rank": 13,
+          "name": "Grand Theft Auto V Enhanced",
+          "rank_diff": -2
+        },
+        {
+          "rank": 14,
+          "name": "Counter-Strike 2",
+          "rank_diff": 1
+        },
+        {
+          "rank": 15,
+          "name": "Baldur's Gate 3",
+          "rank_diff": 0
+        },
+        {
+          "rank": 16,
+          "name": "Call of Duty®: Modern Warfare® 4",
+          "rank_diff": -2
+        },
+        {
+          "rank": 17,
+          "name": "ACE COMBAT 8: WINGS OF THEVE",
+          "rank_diff": 0
+        },
+        {
+          "rank": 18,
+          "name": "FINAL FANTASY VII REBIRTH",
+          "rank_diff": 0
+        }
+      ]
+    },
+    "be": {
+      "name": "벨기에",
+      "crimson_desert_rank": 17,
+      "rank_diff": -4,
+      "rivals": [],
+      "all_ranks": [
+        {
+          "rank": 1,
+          "name": "Cyberpunk 2077",
+          "rank_diff": 0
+        },
+        {
+          "rank": 2,
+          "name": "Warhammer 40,000: Dawn of War IV",
+          "rank_diff": 1
+        },
+        {
+          "rank": 3,
+          "name": "Red Dead Redemption 2",
+          "rank_diff": 1
+        },
+        {
+          "rank": 4,
+          "name": "Call of Duty®: Modern Warfare® 4",
+          "rank_diff": 2
+        },
+        {
+          "rank": 5,
+          "name": "ROB RUN",
+          "rank_diff": 6
+        },
+        {
+          "rank": 6,
+          "name": "Cyberpunk 2077: Phantom Liberty",
+          "rank_diff": -1
+        },
+        {
+          "rank": 7,
+          "name": "Steam Frame",
+          "rank_diff": 0
+        },
+        {
+          "rank": 8,
+          "name": "Grand Theft Auto V Enhanced",
+          "rank_diff": 0
+        },
+        {
+          "rank": 9,
+          "name": "Baldur's Gate 3",
+          "rank_diff": 1
+        },
+        {
+          "rank": 10,
+          "name": "007 First Light",
+          "rank_diff": -1
+        },
+        {
+          "rank": 11,
+          "name": "EA SPORTS FC™ 27",
+          "rank_diff": -4
+        },
+        {
+          "rank": 12,
+          "name": "Aniimo",
+          "rank_diff": -10
+        },
+        {
+          "rank": 13,
+          "name": "Total War: WARHAMMER III",
+          "rank_diff": 0
+        },
+        {
+          "rank": 14,
+          "name": "Forza Horizon 6",
+          "rank_diff": 0
+        },
+        {
+          "rank": 15,
+          "name": "Microsoft Flight Simulator 2024",
+          "rank_diff": 0
+        },
+        {
+          "rank": 16,
+          "name": "Football Manager 27",
+          "rank_diff": -4
+        }
+      ]
+    },
+    "hk": {
+      "name": "홍콩",
+      "crimson_desert_rank": 36,
+      "rank_diff": 9,
+      "rivals": [],
+      "all_ranks": [
+        {
+          "rank": 1,
+          "name": "Apex Legends™",
+          "rank_diff": 0
+        },
+        {
+          "rank": 2,
+          "name": "EA SPORTS FC™ 27",
+          "rank_diff": 0
+        },
+        {
+          "rank": 3,
+          "name": "PUBG: BATTLEGROUNDS",
+          "rank_diff": 1
+        },
+        {
+          "rank": 4,
+          "name": "Cyberpunk 2077",
+          "rank_diff": 1
+        },
+        {
+          "rank": 5,
+          "name": "NBA 2K27",
+          "rank_diff": -2
+        },
+        {
+          "rank": 6,
+          "name": "Grand Theft Auto V Enhanced",
+          "rank_diff": 0
+        },
+        {
+          "rank": 7,
+          "name": "Counter-Strike 2",
+          "rank_diff": 0
+        },
+        {
+          "rank": 8,
+          "name": "Red Dead Redemption 2",
+          "rank_diff": 0
+        },
+        {
+          "rank": 9,
+          "name": "Where Winds Meet",
+          "rank_diff": 0
+        },
+        {
+          "rank": 10,
+          "name": "Warhammer 40,000: Dawn of War IV",
+          "rank_diff": 2
+        },
+        {
+          "rank": 11,
+          "name": "Phantom Blade Zero",
+          "rank_diff": 0
+        },
+        {
+          "rank": 12,
+          "name": "Cyberpunk 2077: Phantom Liberty",
+          "rank_diff": 1
+        },
+        {
+          "rank": 13,
+          "name": "Forza Horizon 6",
+          "rank_diff": 2
+        },
+        {
+          "rank": 14,
+          "name": "It Takes Two",
+          "rank_diff": -4
+        },
+        {
+          "rank": 15,
+          "name": "Dota 2",
+          "rank_diff": -1
+        },
+        {
+          "rank": 16,
+          "name": "007 First Light",
+          "rank_diff": 0
+        },
+        {
+          "rank": 17,
+          "name": "eFootball™",
+          "rank_diff": 1
+        },
+        {
+          "rank": 18,
+          "name": "雀魂麻將(MahjongSoul)",
+          "rank_diff": 4
+        },
+        {
+          "rank": 19,
+          "name": "Hearts of Iron IV",
+          "rank_diff": 5
+        },
+        {
+          "rank": 20,
+          "name": "Yu-Gi-Oh! Master Duel",
+          "rank_diff": -3
+        },
+        {
+          "rank": 21,
+          "name": "SILENT HILL f",
+          "rank_diff": 0
+        },
+        {
+          "rank": 22,
+          "name": "Warframe",
+          "rank_diff": -3
+        },
+        {
+          "rank": 23,
+          "name": "Dead by Daylight",
+          "rank_diff": 2
+        },
+        {
+          "rank": 24,
+          "name": "Aniimo",
+          "rank_diff": 5
+        },
+        {
+          "rank": 25,
+          "name": "Warhammer 40,000: Space Marine 2",
+          "rank_diff": 1
+        },
+        {
+          "rank": 26,
+          "name": "Limbus Company",
+          "rank_diff": 11
+        },
+        {
+          "rank": 27,
+          "name": "Baldur's Gate 3",
+          "rank_diff": 4
+        },
+        {
+          "rank": 28,
+          "name": "Heartopia",
+          "rank_diff": 0
+        },
+        {
+          "rank": 29,
+          "name": "Call of Duty®: Modern Warfare® 4",
+          "rank_diff": 1
+        },
+        {
+          "rank": 30,
+          "name": "Wallpaper Engine",
+          "rank_diff": 2
+        },
+        {
+          "rank": 31,
+          "name": "Hogwarts Legacy",
+          "rank_diff": -4
+        },
+        {
+          "rank": 32,
+          "name": "Worst Class Ever",
+          "rank_diff": -12
+        },
+        {
+          "rank": 33,
+          "name": "Ready or Not",
+          "rank_diff": 2
+        },
+        {
+          "rank": 34,
+          "name": "Stellar Blade™",
+          "rank_diff": -6
+        },
+        {
+          "rank": 35,
+          "name": "Battlefield™ V",
+          "rank_diff": -2
+        }
+      ]
+    },
+    "nz": {
+      "name": "뉴질랜드",
+      "crimson_desert_rank": 13,
+      "rank_diff": 4,
+      "rivals": [],
+      "all_ranks": [
+        {
+          "rank": 1,
+          "name": "Cyberpunk 2077",
+          "rank_diff": 1
+        },
+        {
+          "rank": 2,
+          "name": "Warhammer 40,000: Dawn of War IV",
+          "rank_diff": 1
+        },
+        {
+          "rank": 3,
+          "name": "Onimusha: Way of the Sword",
+          "rank_diff": 1
+        },
+        {
+          "rank": 4,
+          "name": "Red Dead Redemption 2",
+          "rank_diff": 2
+        },
+        {
+          "rank": 5,
+          "name": "Cyberpunk 2077: Phantom Liberty",
+          "rank_diff": 2
+        },
+        {
+          "rank": 6,
+          "name": "Counter-Strike 2",
+          "rank_diff": -1
+        },
+        {
+          "rank": 7,
+          "name": "Baldur's Gate 3",
+          "rank_diff": 1
+        },
+        {
+          "rank": 8,
+          "name": "Grand Theft Auto V Enhanced",
+          "rank_diff": 3
+        },
+        {
+          "rank": 9,
+          "name": "007 First Light",
+          "rank_diff": 0
+        },
+        {
+          "rank": 10,
+          "name": "EVE Online",
+          "rank_diff": 0
+        },
+        {
+          "rank": 11,
+          "name": "Warframe",
+          "rank_diff": 3
+        },
+        {
+          "rank": 12,
+          "name": "Marvel Rivals",
+          "rank_diff": -3
         }
       ]
     },
@@ -4981,170 +4461,7 @@
       "name": "대만",
       "crimson_desert_rank": 19,
       "rank_diff": 0,
-      "rivals": [
-        {
-          "app_id": "1172470",
-          "name": "Apex Legends™",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 1,
-          "rank_diff": 0
-        },
-        {
-          "app_id": "3564740",
-          "name": "Where Winds Meet",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 2,
-          "rank_diff": 0
-        },
-        {
-          "app_id": "3240220",
-          "name": "Grand Theft Auto V Enhanced",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 56,
-          "rank": 3,
-          "rank_diff": 3
-        },
-        {
-          "app_id": "1091500",
-          "name": "Cyberpunk 2077",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 70,
-          "rank": 4,
-          "rank_diff": 0
-        },
-        {
-          "app_id": "4025700",
-          "name": "Heartopia",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 5,
-          "rank_diff": 0
-        },
-        {
-          "app_id": "4356430",
-          "name": "NBA 2K27",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 55,
-          "rank": 6,
-          "rank_diff": 1
-        },
-        {
-          "app_id": "1174180",
-          "name": "Red Dead Redemption 2",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 75,
-          "rank": 7,
-          "rank_diff": 1
-        },
-        {
-          "app_id": "578080",
-          "name": "PUBG: BATTLEGROUNDS",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 8,
-          "rank_diff": 3
-        },
-        {
-          "app_id": "2483190",
-          "name": "Forza Horizon 6",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 25,
-          "rank": 9,
-          "rank_diff": 3
-        },
-        {
-          "app_id": "2947440",
-          "name": "SILENT HILL f",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 72,
-          "rank": 10,
-          "rank_diff": 0
-        },
-        {
-          "app_id": "4126040",
-          "name": "Aniimo",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 11,
-          "rank_diff": -8
-        },
-        {
-          "app_id": "730",
-          "name": "Counter-Strike 2",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 12,
-          "rank_diff": 1
-        },
-        {
-          "app_id": "2272360",
-          "name": "Warhammer 40,000: Dawn of War IV",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 10,
-          "rank": 13,
-          "rank_diff": 2
-        },
-        {
-          "app_id": "2138330",
-          "name": "Cyberpunk 2077: Phantom Liberty",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 40,
-          "rank": 14,
-          "rank_diff": -5
-        },
-        {
-          "app_id": "4435490",
-          "name": "Call of Duty®: Modern Warfare® 4",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 15,
-          "rank": 15,
-          "rank_diff": -1
-        },
-        {
-          "app_id": "1329410",
-          "name": "雀魂麻將(MahjongSoul)",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 16,
-          "rank_diff": 1
-        },
-        {
-          "app_id": "3768760",
-          "name": "007 First Light",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 50,
-          "rank": 17,
-          "rank_diff": -1
-        },
-        {
-          "app_id": "3489700",
-          "name": "Stellar Blade™",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 33,
-          "rank": 18,
-          "rank_diff": 0
-        }
-      ],
+      "rivals": [],
       "all_ranks": [
         {
           "rank": 1,
@@ -5158,38 +4475,38 @@
         },
         {
           "rank": 3,
-          "name": "Grand Theft Auto V Enhanced",
-          "rank_diff": 3
+          "name": "Heartopia",
+          "rank_diff": 2
         },
         {
           "rank": 4,
-          "name": "Cyberpunk 2077",
-          "rank_diff": 0
+          "name": "Grand Theft Auto V Enhanced",
+          "rank_diff": -1
         },
         {
           "rank": 5,
-          "name": "Heartopia",
-          "rank_diff": 0
+          "name": "Cyberpunk 2077",
+          "rank_diff": -1
         },
         {
           "rank": 6,
           "name": "NBA 2K27",
-          "rank_diff": 1
+          "rank_diff": 0
         },
         {
           "rank": 7,
           "name": "Red Dead Redemption 2",
-          "rank_diff": 1
+          "rank_diff": 0
         },
         {
           "rank": 8,
-          "name": "PUBG: BATTLEGROUNDS",
-          "rank_diff": 3
+          "name": "Forza Horizon 6",
+          "rank_diff": 1
         },
         {
           "rank": 9,
-          "name": "Forza Horizon 6",
-          "rank_diff": 3
+          "name": "PUBG: BATTLEGROUNDS",
+          "rank_diff": -1
         },
         {
           "rank": 10,
@@ -5198,403 +4515,121 @@
         },
         {
           "rank": 11,
-          "name": "Aniimo",
-          "rank_diff": -8
-        },
-        {
-          "rank": 12,
           "name": "Counter-Strike 2",
           "rank_diff": 1
         },
         {
-          "rank": 13,
+          "rank": 12,
           "name": "Warhammer 40,000: Dawn of War IV",
+          "rank_diff": 1
+        },
+        {
+          "rank": 13,
+          "name": "Call of Duty®: Modern Warfare® 4",
           "rank_diff": 2
         },
         {
           "rank": 14,
-          "name": "Cyberpunk 2077: Phantom Liberty",
-          "rank_diff": -5
+          "name": "Aniimo",
+          "rank_diff": -3
         },
         {
           "rank": 15,
-          "name": "Call of Duty®: Modern Warfare® 4",
+          "name": "Cyberpunk 2077: Phantom Liberty",
           "rank_diff": -1
         },
         {
           "rank": 16,
           "name": "雀魂麻將(MahjongSoul)",
-          "rank_diff": 1
+          "rank_diff": 0
         },
         {
           "rank": 17,
-          "name": "007 First Light",
-          "rank_diff": -1
+          "name": "Stellar Blade™",
+          "rank_diff": 1
         },
         {
           "rank": 18,
-          "name": "Stellar Blade™",
-          "rank_diff": 0
+          "name": "007 First Light",
+          "rank_diff": -1
         }
       ]
     },
     "th": {
       "name": "태국",
-      "crimson_desert_rank": 28,
-      "rank_diff": -5,
-      "rivals": [
-        {
-          "app_id": "1091500",
-          "name": "Cyberpunk 2077",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 70,
-          "rank": 1,
-          "rank_diff": 0
-        },
-        {
-          "app_id": "1174180",
-          "name": "Red Dead Redemption 2",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 75,
-          "rank": 2,
-          "rank_diff": 1
-        },
-        {
-          "app_id": "4080220",
-          "name": "EA SPORTS FC™ 27",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 50,
-          "rank": 3,
-          "rank_diff": -1
-        },
-        {
-          "app_id": "570",
-          "name": "Dota 2",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 4,
-          "rank_diff": 4
-        },
-        {
-          "app_id": "578080",
-          "name": "PUBG: BATTLEGROUNDS",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 5,
-          "rank_diff": -1
-        },
-        {
-          "app_id": "3393110",
-          "name": "AION 2",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 6,
-          "rank_diff": 3
-        },
-        {
-          "app_id": "3240220",
-          "name": "Grand Theft Auto V Enhanced",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 56,
-          "rank": 8,
-          "rank_diff": 4
-        },
-        {
-          "app_id": "4025700",
-          "name": "Heartopia",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 9,
-          "rank_diff": 5
-        },
-        {
-          "app_id": "1172470",
-          "name": "Apex Legends™",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 10,
-          "rank_diff": 3
-        },
-        {
-          "app_id": "3564740",
-          "name": "Where Winds Meet",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 11,
-          "rank_diff": -5
-        },
-        {
-          "app_id": "4126040",
-          "name": "Aniimo",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 12,
-          "rank_diff": -7
-        },
-        {
-          "app_id": "2272360",
-          "name": "Warhammer 40,000: Dawn of War IV",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 10,
-          "rank": 13,
-          "rank_diff": -2
-        },
-        {
-          "app_id": "2138330",
-          "name": "Cyberpunk 2077: Phantom Liberty",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 40,
-          "rank": 14,
-          "rank_diff": -7
-        },
-        {
-          "app_id": "2909400",
-          "name": "FINAL FANTASY VII REBIRTH",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 85,
-          "rank": 15,
-          "rank_diff": 3
-        },
-        {
-          "app_id": "2215430",
-          "name": "Ghost of Tsushima DIRECTOR'S CUT",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 50,
-          "rank": 16,
-          "rank_diff": 4
-        },
-        {
-          "app_id": "2947440",
-          "name": "SILENT HILL f",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 72,
-          "rank": 17,
-          "rank_diff": -1
-        },
-        {
-          "app_id": "3768760",
-          "name": "007 First Light",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 50,
-          "rank": 18,
-          "rank_diff": -3
-        },
-        {
-          "app_id": "1086940",
-          "name": "Baldur's Gate 3",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 30,
-          "rank": 20,
-          "rank_diff": 2
-        },
-        {
-          "app_id": "4435490",
-          "name": "Call of Duty®: Modern Warfare® 4",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 15,
-          "rank": 21,
-          "rank_diff": 0
-        },
-        {
-          "app_id": "990080",
-          "name": "Hogwarts Legacy",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 90,
-          "rank": 22,
-          "rank_diff": -1
-        },
-        {
-          "app_id": "1462040",
-          "name": "FINAL FANTASY VII REMAKE INTERGRADE",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 82,
-          "rank": 23,
-          "rank_diff": 0
-        },
-        {
-          "app_id": "730",
-          "name": "Counter-Strike 2",
-          "is_free": true,
-          "is_discounted": false,
-          "discount_pct": 0,
-          "rank": 24,
-          "rank_diff": -7
-        },
-        {
-          "app_id": "2183900",
-          "name": "Warhammer 40,000: Space Marine 2",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 75,
-          "rank": 25,
-          "rank_diff": 0
-        },
-        {
-          "app_id": "2483190",
-          "name": "Forza Horizon 6",
-          "is_free": false,
-          "is_discounted": true,
-          "discount_pct": 25,
-          "rank": 26,
-          "rank_diff": -7
-        }
-      ],
+      "crimson_desert_rank": 15,
+      "rank_diff": 13,
+      "rivals": [],
       "all_ranks": [
         {
           "rank": 1,
-          "name": "Cyberpunk 2077",
-          "rank_diff": 0
-        },
-        {
-          "rank": 2,
           "name": "Red Dead Redemption 2",
           "rank_diff": 1
         },
         {
-          "rank": 3,
-          "name": "EA SPORTS FC™ 27",
+          "rank": 2,
+          "name": "Cyberpunk 2077",
           "rank_diff": -1
         },
         {
+          "rank": 3,
+          "name": "EA SPORTS FC™ 27",
+          "rank_diff": 0
+        },
+        {
           "rank": 4,
-          "name": "Dota 2",
-          "rank_diff": 4
+          "name": "PUBG: BATTLEGROUNDS",
+          "rank_diff": 1
         },
         {
           "rank": 5,
-          "name": "PUBG: BATTLEGROUNDS",
+          "name": "Dota 2",
           "rank_diff": -1
         },
         {
           "rank": 6,
           "name": "AION 2",
-          "rank_diff": 3
+          "rank_diff": 0
         },
         {
           "rank": 7,
-          "name": "Dead by Daylight",
-          "rank_diff": 3
+          "name": "Heartopia",
+          "rank_diff": 2
         },
         {
           "rank": 8,
-          "name": "Grand Theft Auto V Enhanced",
-          "rank_diff": 4
+          "name": "Dead by Daylight",
+          "rank_diff": -1
         },
         {
           "rank": 9,
-          "name": "Heartopia",
-          "rank_diff": 5
+          "name": "Grand Theft Auto V Enhanced",
+          "rank_diff": -1
         },
         {
           "rank": 10,
           "name": "Apex Legends™",
-          "rank_diff": 3
+          "rank_diff": 0
         },
         {
           "rank": 11,
-          "name": "Where Winds Meet",
-          "rank_diff": -5
-        },
-        {
-          "rank": 12,
-          "name": "Aniimo",
-          "rank_diff": -7
-        },
-        {
-          "rank": 13,
           "name": "Warhammer 40,000: Dawn of War IV",
-          "rank_diff": -2
-        },
-        {
-          "rank": 14,
-          "name": "Cyberpunk 2077: Phantom Liberty",
-          "rank_diff": -7
-        },
-        {
-          "rank": 15,
-          "name": "FINAL FANTASY VII REBIRTH",
-          "rank_diff": 3
-        },
-        {
-          "rank": 16,
-          "name": "Ghost of Tsushima DIRECTOR'S CUT",
-          "rank_diff": 4
-        },
-        {
-          "rank": 17,
-          "name": "SILENT HILL f",
-          "rank_diff": -1
-        },
-        {
-          "rank": 18,
-          "name": "007 First Light",
-          "rank_diff": -3
-        },
-        {
-          "rank": 19,
-          "name": "Phantom Blade Zero",
-          "rank_diff": 0
-        },
-        {
-          "rank": 20,
-          "name": "Baldur's Gate 3",
           "rank_diff": 2
         },
         {
-          "rank": 21,
-          "name": "Call of Duty®: Modern Warfare® 4",
-          "rank_diff": 0
+          "rank": 12,
+          "name": "Cyberpunk 2077: Phantom Liberty",
+          "rank_diff": 2
         },
         {
-          "rank": 22,
-          "name": "Hogwarts Legacy",
-          "rank_diff": -1
+          "rank": 13,
+          "name": "FINAL FANTASY VII REBIRTH",
+          "rank_diff": 2
         },
         {
-          "rank": 23,
-          "name": "FINAL FANTASY VII REMAKE INTERGRADE",
-          "rank_diff": 0
-        },
-        {
-          "rank": 24,
-          "name": "Counter-Strike 2",
-          "rank_diff": -7
-        },
-        {
-          "rank": 25,
-          "name": "Warhammer 40,000: Space Marine 2",
-          "rank_diff": 0
-        },
-        {
-          "rank": 26,
-          "name": "Forza Horizon 6",
-          "rank_diff": -7
-        },
-        {
-          "rank": 27,
-          "name": "Football Manager 27",
-          "rank_diff": 0
+          "rank": 14,
+          "name": "Ghost of Tsushima DIRECTOR'S CUT",
+          "rank_diff": 2
         }
       ]
     }
