@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-11-29T10:49:47.541115+09:00",
-  "crimson_desert_rank": 18,
-  "rank_diff": -1,
+  "generated_at": "2026-11-29T18:47:43.294248+09:00",
+  "crimson_desert_rank": 15,
+  "rank_diff": 3,
   "rivals": [
-    {
-      "app_id": "1091500",
-      "name": "Cyberpunk 2077",
-      "rank": 1,
-      "rank_diff": 0,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 70
-    },
     {
       "app_id": "1172470",
       "name": "Apex Legends™",
-      "rank": 2,
-      "rank_diff": 0,
+      "rank": 1,
+      "rank_diff": 1,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
+    },
+    {
+      "app_id": "1091500",
+      "name": "Cyberpunk 2077",
+      "rank": 2,
+      "rank_diff": -1,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 70
     },
     {
       "app_id": "730",
@@ -31,13 +31,13 @@
       "discount_pct": 0
     },
     {
-      "app_id": "4080220",
-      "name": "EA SPORTS FC™ 27",
+      "app_id": "2272360",
+      "name": "Warhammer 40,000: Dawn of War IV",
       "rank": 4,
-      "rank_diff": 0,
+      "rank_diff": 2,
       "is_free": false,
       "is_discounted": true,
-      "discount_pct": 50
+      "discount_pct": 10
     },
     {
       "app_id": "1174180",
@@ -49,46 +49,19 @@
       "discount_pct": 75
     },
     {
-      "app_id": "2272360",
-      "name": "Warhammer 40,000: Dawn of War IV",
+      "app_id": "4080220",
+      "name": "EA SPORTS FC™ 27",
       "rank": 6,
-      "rank_diff": 0,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 10
-    },
-    {
-      "app_id": "3393110",
-      "name": "AION 2",
-      "rank": 7,
-      "rank_diff": 4,
-      "is_free": true,
-      "is_discounted": false,
-      "discount_pct": 0
-    },
-    {
-      "app_id": "4435490",
-      "name": "Call of Duty®: Modern Warfare® 4",
-      "rank": 8,
-      "rank_diff": 1,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 15
-    },
-    {
-      "app_id": "2138330",
-      "name": "Cyberpunk 2077: Phantom Liberty",
-      "rank": 9,
       "rank_diff": -2,
       "is_free": false,
       "is_discounted": true,
-      "discount_pct": 40
+      "discount_pct": 50
     },
     {
       "app_id": "3240220",
       "name": "Grand Theft Auto V Enhanced",
-      "rank": 10,
-      "rank_diff": 0,
+      "rank": 7,
+      "rank_diff": 3,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 56
@@ -96,11 +69,38 @@
     {
       "app_id": "570",
       "name": "Dota 2",
-      "rank": 11,
-      "rank_diff": -3,
+      "rank": 8,
+      "rank_diff": 3,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
+    },
+    {
+      "app_id": "3393110",
+      "name": "AION 2",
+      "rank": 9,
+      "rank_diff": -2,
+      "is_free": true,
+      "is_discounted": false,
+      "discount_pct": 0
+    },
+    {
+      "app_id": "4435490",
+      "name": "Call of Duty®: Modern Warfare® 4",
+      "rank": 10,
+      "rank_diff": -2,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 15
+    },
+    {
+      "app_id": "2138330",
+      "name": "Cyberpunk 2077: Phantom Liberty",
+      "rank": 11,
+      "rank_diff": -2,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 40
     },
     {
       "app_id": "1086940",
@@ -121,31 +121,13 @@
       "discount_pct": 50
     },
     {
-      "app_id": "2767030",
-      "name": "Marvel Rivals",
+      "app_id": "578080",
+      "name": "PUBG: BATTLEGROUNDS",
       "rank": 14,
-      "rank_diff": 1,
-      "is_free": true,
-      "is_discounted": false,
-      "discount_pct": 0
-    },
-    {
-      "app_id": "4262460",
-      "name": "ROB RUN",
-      "rank": 15,
       "rank_diff": 0,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
-    },
-    {
-      "app_id": "2947440",
-      "name": "SILENT HILL f",
-      "rank": 16,
-      "rank_diff": -2,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 72
     }
   ]
 }
