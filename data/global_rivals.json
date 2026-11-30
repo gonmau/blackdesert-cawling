@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30T19:58:39.369387+09:00",
-  "crimson_desert_rank": 19,
-  "rank_diff": -3,
+  "generated_at": "2026-12-01T08:58:09.476122+09:00",
+  "crimson_desert_rank": 38,
+  "rank_diff": -19,
   "rivals": [
     {
       "app_id": "2272360",
@@ -16,7 +16,7 @@
       "app_id": "1172470",
       "name": "Apex Legends™",
       "rank": 2,
-      "rank_diff": 1,
+      "rank_diff": 0,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
@@ -25,7 +25,7 @@
       "app_id": "1091500",
       "name": "Cyberpunk 2077",
       "rank": 3,
-      "rank_diff": -1,
+      "rank_diff": 0,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 70
@@ -49,19 +49,10 @@
       "discount_pct": 75
     },
     {
-      "app_id": "570",
-      "name": "Dota 2",
-      "rank": 6,
-      "rank_diff": 5,
-      "is_free": true,
-      "is_discounted": false,
-      "discount_pct": 0
-    },
-    {
       "app_id": "4080220",
       "name": "EA SPORTS FC™ 27",
-      "rank": 7,
-      "rank_diff": -1,
+      "rank": 6,
+      "rank_diff": 1,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 50
@@ -69,53 +60,62 @@
     {
       "app_id": "3393110",
       "name": "AION 2",
-      "rank": 8,
-      "rank_diff": -1,
+      "rank": 7,
+      "rank_diff": 1,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
     },
     {
-      "app_id": "3240220",
-      "name": "Grand Theft Auto V Enhanced",
-      "rank": 9,
-      "rank_diff": 1,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 56
-    },
-    {
-      "app_id": "1086940",
-      "name": "Baldur's Gate 3",
-      "rank": 10,
-      "rank_diff": 2,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 30
+      "app_id": "570",
+      "name": "Dota 2",
+      "rank": 8,
+      "rank_diff": -2,
+      "is_free": true,
+      "is_discounted": false,
+      "discount_pct": 0
     },
     {
       "app_id": "4435490",
       "name": "Call of Duty®: Modern Warfare® 4",
-      "rank": 11,
-      "rank_diff": -3,
+      "rank": 9,
+      "rank_diff": 2,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 15
     },
     {
+      "app_id": "3240220",
+      "name": "Grand Theft Auto V Enhanced",
+      "rank": 11,
+      "rank_diff": -2,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 56
+    },
+    {
       "app_id": "2138330",
       "name": "Cyberpunk 2077: Phantom Liberty",
       "rank": 12,
-      "rank_diff": -3,
+      "rank_diff": 0,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 40
     },
     {
-      "app_id": "578080",
-      "name": "PUBG: BATTLEGROUNDS",
+      "app_id": "4262460",
+      "name": "ROB RUN",
       "rank": 13,
-      "rank_diff": 0,
+      "rank_diff": 3,
+      "is_free": true,
+      "is_discounted": false,
+      "discount_pct": 0
+    },
+    {
+      "app_id": "2767030",
+      "name": "Marvel Rivals",
+      "rank": 14,
+      "rank_diff": 1,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
@@ -123,35 +123,35 @@
     {
       "app_id": "3768760",
       "name": "007 First Light",
-      "rank": 14,
-      "rank_diff": 1,
+      "rank": 16,
+      "rank_diff": -2,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 50
     },
     {
-      "app_id": "2767030",
-      "name": "Marvel Rivals",
-      "rank": 15,
+      "app_id": "230410",
+      "name": "Warframe",
+      "rank": 18,
       "rank_diff": -1,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
     },
     {
-      "app_id": "4262460",
-      "name": "ROB RUN",
-      "rank": 16,
-      "rank_diff": -3,
-      "is_free": true,
-      "is_discounted": false,
-      "discount_pct": 0
+      "app_id": "2947440",
+      "name": "SILENT HILL f",
+      "rank": 19,
+      "rank_diff": 0,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 72
     },
     {
-      "app_id": "230410",
-      "name": "Warframe",
-      "rank": 17,
-      "rank_diff": 0,
+      "app_id": "578080",
+      "name": "PUBG: BATTLEGROUNDS",
+      "rank": 20,
+      "rank_diff": -7,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
@@ -159,11 +159,128 @@
     {
       "app_id": "2483190",
       "name": "Forza Horizon 6",
-      "rank": 18,
-      "rank_diff": 0,
+      "rank": 21,
+      "rank_diff": -3,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 25
+    },
+    {
+      "app_id": "2215430",
+      "name": "Ghost of Tsushima DIRECTOR'S CUT",
+      "rank": 23,
+      "rank_diff": 0,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 50
+    },
+    {
+      "app_id": "1426210",
+      "name": "It Takes Two",
+      "rank": 24,
+      "rank_diff": 0,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 80
+    },
+    {
+      "app_id": "4356430",
+      "name": "NBA 2K27",
+      "rank": 25,
+      "rank_diff": 0,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 55
+    },
+    {
+      "app_id": "2183900",
+      "name": "Warhammer 40,000: Space Marine 2",
+      "rank": 26,
+      "rank_diff": 0,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 75
+    },
+    {
+      "app_id": "4126040",
+      "name": "Aniimo",
+      "rank": 27,
+      "rank_diff": 0,
+      "is_free": true,
+      "is_discounted": false,
+      "discount_pct": 0
+    },
+    {
+      "app_id": "216150",
+      "name": "MapleStory",
+      "rank": 29,
+      "rank_diff": 0,
+      "is_free": true,
+      "is_discounted": false,
+      "discount_pct": 0
+    },
+    {
+      "app_id": "2909400",
+      "name": "FINAL FANTASY VII REBIRTH",
+      "rank": 30,
+      "rank_diff": 0,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 85
+    },
+    {
+      "app_id": "5527800",
+      "name": "No Asteroids",
+      "rank": 32,
+      "rank_diff": 0,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 20
+    },
+    {
+      "app_id": "3052450",
+      "name": "Morimens",
+      "rank": 33,
+      "rank_diff": 0,
+      "is_free": true,
+      "is_discounted": false,
+      "discount_pct": 0
+    },
+    {
+      "app_id": "2001120",
+      "name": "Split Fiction",
+      "rank": 34,
+      "rank_diff": 0,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 40
+    },
+    {
+      "app_id": "1222670",
+      "name": "The Sims™ 4",
+      "rank": 35,
+      "rank_diff": 0,
+      "is_free": true,
+      "is_discounted": false,
+      "discount_pct": 0
+    },
+    {
+      "app_id": "311210",
+      "name": "Call of Duty®: Black Ops III",
+      "rank": 36,
+      "rank_diff": 0,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 75
+    },
+    {
+      "app_id": "3564740",
+      "name": "Where Winds Meet",
+      "rank": 37,
+      "rank_diff": 0,
+      "is_free": true,
+      "is_discounted": false,
+      "discount_pct": 0
     }
   ]
 }
