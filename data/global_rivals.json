@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-07T18:23:03.534819+09:00",
-  "crimson_desert_rank": 93,
-  "rank_diff": 1,
+  "generated_at": "2026-12-08T08:32:12.310528+09:00",
+  "crimson_desert_rank": 96,
+  "rank_diff": -3,
   "rivals": [
+    {
+      "app_id": "1361210",
+      "name": "Warhammer 40,000: Darktide",
+      "rank": 1,
+      "rank_diff": 65,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 75
+    },
     {
       "app_id": "730",
       "name": "Counter-Strike 2",
-      "rank": 1,
-      "rank_diff": 1,
-      "is_free": true,
-      "is_discounted": false,
-      "discount_pct": 0
-    },
-    {
-      "app_id": "570",
-      "name": "Dota 2",
-      "rank": 3,
-      "rank_diff": 1,
+      "rank": 2,
+      "rank_diff": -1,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
@@ -25,7 +25,16 @@
       "app_id": "4262460",
       "name": "ROB RUN",
       "rank": 4,
-      "rank_diff": -1,
+      "rank_diff": 0,
+      "is_free": true,
+      "is_discounted": false,
+      "discount_pct": 0
+    },
+    {
+      "app_id": "570",
+      "name": "Dota 2",
+      "rank": 6,
+      "rank_diff": -3,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
@@ -33,8 +42,8 @@
     {
       "app_id": "1172470",
       "name": "Apex Legends™",
-      "rank": 5,
-      "rank_diff": 0,
+      "rank": 7,
+      "rank_diff": -2,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
@@ -42,26 +51,17 @@
     {
       "app_id": "578080",
       "name": "PUBG: BATTLEGROUNDS",
-      "rank": 6,
-      "rank_diff": 1,
+      "rank": 8,
+      "rank_diff": -2,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
     },
     {
-      "app_id": "1174180",
-      "name": "Red Dead Redemption 2",
-      "rank": 7,
-      "rank_diff": -1,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 75
-    },
-    {
       "app_id": "1091500",
       "name": "Cyberpunk 2077",
-      "rank": 8,
-      "rank_diff": 0,
+      "rank": 9,
+      "rank_diff": -1,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 70
@@ -69,8 +69,8 @@
     {
       "app_id": "3393110",
       "name": "AION 2",
-      "rank": 9,
-      "rank_diff": 2,
+      "rank": 12,
+      "rank_diff": -3,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
@@ -78,17 +78,26 @@
     {
       "app_id": "4080220",
       "name": "EA SPORTS FC™ 27",
-      "rank": 10,
-      "rank_diff": 2,
+      "rank": 13,
+      "rank_diff": -3,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 60
     },
     {
+      "app_id": "5275590",
+      "name": "Dirt Town",
+      "rank": 14,
+      "rank_diff": 0,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 20
+    },
+    {
       "app_id": "2767030",
       "name": "Marvel Rivals",
-      "rank": 11,
-      "rank_diff": -2,
+      "rank": 15,
+      "rank_diff": -4,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
@@ -96,17 +105,17 @@
     {
       "app_id": "3240220",
       "name": "Grand Theft Auto V Enhanced",
-      "rank": 13,
-      "rank_diff": 1,
+      "rank": 16,
+      "rank_diff": -3,
       "is_free": false,
       "is_discounted": true,
-      "discount_pct": 56
+      "discount_pct": 50
     },
     {
-      "app_id": "5275590",
-      "name": "Dirt Town",
-      "rank": 14,
-      "rank_diff": -4,
+      "app_id": "1799840",
+      "name": "Queen's Domain",
+      "rank": 18,
+      "rank_diff": -1,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 20
@@ -114,35 +123,17 @@
     {
       "app_id": "359550",
       "name": "Tom Clancy's Rainbow Six Siege",
-      "rank": 15,
-      "rank_diff": -2,
-      "is_free": true,
-      "is_discounted": false,
-      "discount_pct": 0
-    },
-    {
-      "app_id": "1799840",
-      "name": "Queen's Domain",
-      "rank": 17,
-      "rank_diff": -1,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 20
-    },
-    {
-      "app_id": "1407200",
-      "name": "World of Tanks",
-      "rank": 18,
-      "rank_diff": 2,
-      "is_free": true,
-      "is_discounted": false,
-      "discount_pct": 0
-    },
-    {
-      "app_id": "381210",
-      "name": "Dead by Daylight",
       "rank": 19,
-      "rank_diff": -2,
+      "rank_diff": -4,
+      "is_free": true,
+      "is_discounted": false,
+      "discount_pct": 0
+    },
+    {
+      "app_id": "2668510",
+      "name": "Red Dead Redemption",
+      "rank": 20,
+      "rank_diff": 0,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 60
@@ -150,7 +141,34 @@
     {
       "app_id": "230410",
       "name": "Warframe",
-      "rank": 20,
+      "rank": 21,
+      "rank_diff": -1,
+      "is_free": true,
+      "is_discounted": false,
+      "discount_pct": 0
+    },
+    {
+      "app_id": "381210",
+      "name": "Dead by Daylight",
+      "rank": 22,
+      "rank_diff": -3,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 60
+    },
+    {
+      "app_id": "1407200",
+      "name": "World of Tanks",
+      "rank": 23,
+      "rank_diff": -5,
+      "is_free": true,
+      "is_discounted": false,
+      "discount_pct": 0
+    },
+    {
+      "app_id": "1962663",
+      "name": "Call of Duty®: Warzone™",
+      "rank": 24,
       "rank_diff": -1,
       "is_free": true,
       "is_discounted": false,
@@ -159,224 +177,242 @@
     {
       "app_id": "552990",
       "name": "World of Warships",
-      "rank": 21,
-      "rank_diff": 0,
-      "is_free": true,
-      "is_discounted": false,
-      "discount_pct": 0
-    },
-    {
-      "app_id": "1962663",
-      "name": "Call of Duty®: Warzone™",
-      "rank": 23,
-      "rank_diff": 4,
-      "is_free": true,
-      "is_discounted": false,
-      "discount_pct": 0
-    },
-    {
-      "app_id": "3764200",
-      "name": "Resident Evil Requiem",
-      "rank": 24,
-      "rank_diff": -2,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 43
-    },
-    {
-      "app_id": "2947440",
-      "name": "SILENT HILL f",
       "rank": 25,
-      "rank_diff": 0,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 72
-    },
-    {
-      "app_id": "4314170",
-      "name": "Jibbers",
-      "rank": 27,
-      "rank_diff": 3,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 20
-    },
-    {
-      "app_id": "3768760",
-      "name": "007 First Light",
-      "rank": 28,
-      "rank_diff": 0,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 50
-    },
-    {
-      "app_id": "2138330",
-      "name": "Cyberpunk 2077: Phantom Liberty",
-      "rank": 29,
-      "rank_diff": -3,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 40
-    },
-    {
-      "app_id": "1752080",
-      "name": "HUNGER",
-      "rank": 30,
-      "rank_diff": -7,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 10
-    },
-    {
-      "app_id": "2001120",
-      "name": "Split Fiction",
-      "rank": 31,
-      "rank_diff": 1,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 40
-    },
-    {
-      "app_id": "2870790",
-      "name": "Dumpster Gang",
-      "rank": 32,
-      "rank_diff": -3,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 15
-    },
-    {
-      "app_id": "2246340",
-      "name": "Monster Hunter Wilds",
-      "rank": 33,
-      "rank_diff": 2,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 25
-    },
-    {
-      "app_id": "3357650",
-      "name": "PRAGMATA",
-      "rank": 34,
-      "rank_diff": -3,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 34
-    },
-    {
-      "app_id": "236390",
-      "name": "War Thunder",
-      "rank": 35,
-      "rank_diff": -2,
-      "is_free": true,
-      "is_discounted": false,
-      "discount_pct": 0
-    },
-    {
-      "app_id": "5279840",
-      "name": "SCRAPSCRAP",
-      "rank": 36,
-      "rank_diff": -2,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 20
-    },
-    {
-      "app_id": "1151340",
-      "name": "Fallout 76",
-      "rank": 38,
-      "rank_diff": 6,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 80
-    },
-    {
-      "app_id": "438100",
-      "name": "VRChat",
-      "rank": 39,
-      "rank_diff": 7,
-      "is_free": true,
-      "is_discounted": false,
-      "discount_pct": 0
-    },
-    {
-      "app_id": "4162040",
-      "name": "Zenless Zone Zero",
-      "rank": 41,
       "rank_diff": -4,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
     },
     {
-      "app_id": "1449850",
-      "name": "Yu-Gi-Oh! Master Duel",
-      "rank": 42,
-      "rank_diff": -3,
-      "is_free": true,
-      "is_discounted": false,
-      "discount_pct": 0
-    },
-    {
-      "app_id": "990080",
-      "name": "Hogwarts Legacy",
-      "rank": 45,
-      "rank_diff": 2,
+      "app_id": "1752080",
+      "name": "HUNGER",
+      "rank": 26,
+      "rank_diff": 4,
       "is_free": false,
       "is_discounted": true,
-      "discount_pct": 90
+      "discount_pct": 10
     },
     {
-      "app_id": "1643320",
-      "name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-      "rank": 47,
-      "rank_diff": 2,
+      "app_id": "3764200",
+      "name": "Resident Evil Requiem",
+      "rank": 27,
+      "rank_diff": -3,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 43
+    },
+    {
+      "app_id": "2138330",
+      "name": "Cyberpunk 2077: Phantom Liberty",
+      "rank": 28,
+      "rank_diff": 1,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 40
     },
     {
-      "app_id": "2050650",
-      "name": "Resident Evil 4",
-      "rank": 49,
-      "rank_diff": 3,
+      "app_id": "2947440",
+      "name": "SILENT HILL f",
+      "rank": 29,
+      "rank_diff": -4,
       "is_free": false,
       "is_discounted": true,
-      "discount_pct": 75
+      "discount_pct": 72
     },
     {
-      "app_id": "5427110",
-      "name": "Lost Bitcoin",
-      "rank": 50,
-      "rank_diff": 5,
+      "app_id": "108600",
+      "name": "Project Zomboid",
+      "rank": 30,
+      "rank_diff": 0,
       "is_free": false,
       "is_discounted": true,
-      "discount_pct": 20
+      "discount_pct": 40
     },
     {
-      "app_id": "2054970",
-      "name": "Dragon's Dogma 2",
-      "rank": 51,
+      "app_id": "236390",
+      "name": "War Thunder",
+      "rank": 33,
+      "rank_diff": 2,
+      "is_free": true,
+      "is_discounted": false,
+      "discount_pct": 0
+    },
+    {
+      "app_id": "2246340",
+      "name": "Monster Hunter Wilds",
+      "rank": 34,
+      "rank_diff": -1,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 25
+    },
+    {
+      "app_id": "1030300",
+      "name": "Hollow Knight: Silksong",
+      "rank": 35,
       "rank_diff": 0,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 25
     },
     {
-      "app_id": "216150",
-      "name": "MapleStory",
-      "rank": 55,
-      "rank_diff": 22,
+      "app_id": "4139890",
+      "name": "TROLLHEIM: GNOMES",
+      "rank": 36,
+      "rank_diff": 0,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 20
+    },
+    {
+      "app_id": "2870790",
+      "name": "Dumpster Gang",
+      "rank": 37,
+      "rank_diff": -5,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 15
+    },
+    {
+      "app_id": "4162040",
+      "name": "Zenless Zone Zero",
+      "rank": 38,
+      "rank_diff": 3,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
     },
     {
-      "app_id": "3564740",
-      "name": "Where Winds Meet",
-      "rank": 56,
-      "rank_diff": -3,
+      "app_id": "4314170",
+      "name": "Jibbers",
+      "rank": 39,
+      "rank_diff": -12,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 20
+    },
+    {
+      "app_id": "5279840",
+      "name": "SCRAPSCRAP",
+      "rank": 41,
+      "rank_diff": -5,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 20
+    },
+    {
+      "app_id": "3357650",
+      "name": "PRAGMATA",
+      "rank": 43,
+      "rank_diff": -9,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 34
+    },
+    {
+      "app_id": "5138990",
+      "name": "Unharvest",
+      "rank": 44,
+      "rank_diff": 0,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 20
+    },
+    {
+      "app_id": "1449850",
+      "name": "Yu-Gi-Oh! Master Duel",
+      "rank": 48,
+      "rank_diff": -6,
+      "is_free": true,
+      "is_discounted": false,
+      "discount_pct": 0
+    },
+    {
+      "app_id": "2357570",
+      "name": "Overwatch®",
+      "rank": 49,
+      "rank_diff": 9,
+      "is_free": true,
+      "is_discounted": false,
+      "discount_pct": 0
+    },
+    {
+      "app_id": "4078430",
+      "name": "STAR WARS: Galactic Racer™",
+      "rank": 52,
+      "rank_diff": 0,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 20
+    },
+    {
+      "app_id": "4019220",
+      "name": "Dressmaker",
+      "rank": 53,
+      "rank_diff": 16,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 20
+    },
+    {
+      "app_id": "5427110",
+      "name": "Lost Bitcoin",
+      "rank": 55,
+      "rank_diff": -5,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 20
+    },
+    {
+      "app_id": "2050650",
+      "name": "Resident Evil 4",
+      "rank": 57,
+      "rank_diff": -8,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 75
+    },
+    {
+      "app_id": "1643320",
+      "name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+      "rank": 59,
+      "rank_diff": -12,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 40
+    },
+    {
+      "app_id": "1151340",
+      "name": "Fallout 76",
+      "rank": 60,
+      "rank_diff": -22,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 80
+    },
+    {
+      "app_id": "367520",
+      "name": "Hollow Knight",
+      "rank": 62,
+      "rank_diff": 0,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 50
+    },
+    {
+      "app_id": "2054970",
+      "name": "Dragon's Dogma 2",
+      "rank": 63,
+      "rank_diff": -12,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 25
+    },
+    {
+      "app_id": "4126040",
+      "name": "Aniimo",
+      "rank": 64,
+      "rank_diff": 11,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
@@ -384,53 +420,143 @@
     {
       "app_id": "2124490",
       "name": "SILENT HILL 2",
-      "rank": 57,
-      "rank_diff": 3,
+      "rank": 65,
+      "rank_diff": -8,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 72
     },
     {
-      "app_id": "2357570",
-      "name": "Overwatch®",
-      "rank": 58,
-      "rank_diff": 5,
+      "app_id": "602960",
+      "name": "Barotrauma",
+      "rank": 66,
+      "rank_diff": -3,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 50
+    },
+    {
+      "app_id": "216150",
+      "name": "MapleStory",
+      "rank": 67,
+      "rank_diff": -12,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
     },
     {
-      "app_id": "374320",
-      "name": "DARK SOULS™ III",
-      "rank": 60,
-      "rank_diff": 14,
+      "app_id": "3564740",
+      "name": "Where Winds Meet",
+      "rank": 68,
+      "rank_diff": -12,
+      "is_free": true,
+      "is_discounted": false,
+      "discount_pct": 0
+    },
+    {
+      "app_id": "2139460",
+      "name": "Once Human",
+      "rank": 70,
+      "rank_diff": -2,
+      "is_free": true,
+      "is_discounted": false,
+      "discount_pct": 0
+    },
+    {
+      "app_id": "1172710",
+      "name": "Dune: Awakening",
+      "rank": 71,
+      "rank_diff": 3,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 50
     },
     {
-      "app_id": "281990",
-      "name": "Stellaris",
-      "rank": 62,
-      "rank_diff": 14,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 70
+      "app_id": "438100",
+      "name": "VRChat",
+      "rank": 72,
+      "rank_diff": -33,
+      "is_free": true,
+      "is_discounted": false,
+      "discount_pct": 0
     },
     {
-      "app_id": "602960",
-      "name": "Barotrauma",
-      "rank": 63,
-      "rank_diff": -15,
+      "app_id": "2958130",
+      "name": "Jurassic World Evolution 3",
+      "rank": 73,
+      "rank_diff": 6,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 50
+    },
+    {
+      "app_id": "1623730",
+      "name": "Palworld",
+      "rank": 75,
+      "rank_diff": -4,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 30
+    },
+    {
+      "app_id": "221100",
+      "name": "DayZ",
+      "rank": 76,
+      "rank_diff": 10,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 55
+    },
+    {
+      "app_id": "5527800",
+      "name": "No Asteroids",
+      "rank": 83,
+      "rank_diff": 2,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 20
+    },
+    {
+      "app_id": "518790",
+      "name": "theHunter: Call of the Wild™",
+      "rank": 84,
+      "rank_diff": 0,
+      "is_free": true,
+      "is_discounted": false,
+      "discount_pct": 85
+    },
+    {
+      "app_id": "3219030",
+      "name": "Planet Zoo 2",
+      "rank": 86,
+      "rank_diff": -10,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 20
     },
     {
       "app_id": "686060",
       "name": "Mewgenics",
-      "rank": 64,
-      "rank_diff": -21,
+      "rank": 87,
+      "rank_diff": -23,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 30
+    },
+    {
+      "app_id": "4452700",
+      "name": "STAGE TOUR",
+      "rank": 88,
+      "rank_diff": 0,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 10
+    },
+    {
+      "app_id": "526870",
+      "name": "Satisfactory",
+      "rank": 89,
+      "rank_diff": 1,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 30
@@ -438,142 +564,25 @@
     {
       "app_id": "3161310",
       "name": "Hela: of Mice &amp; Magic",
-      "rank": 65,
-      "rank_diff": -15,
+      "rank": 90,
+      "rank_diff": -25,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 15
     },
     {
-      "app_id": "1361210",
-      "name": "Warhammer 40,000: Darktide",
-      "rank": 66,
-      "rank_diff": 0,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 75
-    },
-    {
-      "app_id": "2139460",
-      "name": "Once Human",
-      "rank": 68,
-      "rank_diff": -3,
-      "is_free": true,
-      "is_discounted": false,
-      "discount_pct": 0
-    },
-    {
-      "app_id": "4019220",
-      "name": "Dressmaker",
-      "rank": 69,
-      "rank_diff": -11,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 20
-    },
-    {
-      "app_id": "1623730",
-      "name": "Palworld",
-      "rank": 71,
-      "rank_diff": 0,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 30
-    },
-    {
-      "app_id": "1172710",
-      "name": "Dune: Awakening",
-      "rank": 74,
-      "rank_diff": -10,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 50
-    },
-    {
-      "app_id": "4126040",
-      "name": "Aniimo",
-      "rank": 75,
-      "rank_diff": 11,
-      "is_free": true,
-      "is_discounted": false,
-      "discount_pct": 0
-    },
-    {
-      "app_id": "3219030",
-      "name": "Planet Zoo 2",
-      "rank": 76,
-      "rank_diff": -1,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 20
-    },
-    {
-      "app_id": "2958130",
-      "name": "Jurassic World Evolution 3",
-      "rank": 79,
-      "rank_diff": -1,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 50
-    },
-    {
-      "app_id": "518790",
-      "name": "theHunter: Call of the Wild™",
-      "rank": 84,
-      "rank_diff": -5,
-      "is_free": true,
-      "is_discounted": false,
-      "discount_pct": 85
-    },
-    {
-      "app_id": "5527800",
-      "name": "No Asteroids",
-      "rank": 85,
-      "rank_diff": -3,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 20
-    },
-    {
-      "app_id": "221100",
-      "name": "DayZ",
-      "rank": 86,
-      "rank_diff": -5,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 55
-    },
-    {
-      "app_id": "2507950",
-      "name": "Delta Force",
-      "rank": 89,
+      "app_id": "3513350",
+      "name": "Wuthering Waves",
+      "rank": 91,
       "rank_diff": 1,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
     },
     {
-      "app_id": "526870",
-      "name": "Satisfactory",
-      "rank": 90,
-      "rank_diff": -6,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 30
-    },
-    {
-      "app_id": "3751260",
-      "name": "The Blood of Dawnwalker",
-      "rank": 91,
-      "rank_diff": -4,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 20
-    },
-    {
-      "app_id": "3513350",
-      "name": "Wuthering Waves",
-      "rank": 92,
+      "app_id": "2964090",
+      "name": "World of Warships: Legends",
+      "rank": 93,
       "rank_diff": 0,
       "is_free": true,
       "is_discounted": false,
