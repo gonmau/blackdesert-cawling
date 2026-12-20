@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-20T06:51:30.558952+09:00",
-  "crimson_desert_rank": 26,
-  "rank_diff": 0,
+  "generated_at": "2026-12-20T09:25:19.890957+09:00",
+  "crimson_desert_rank": 28,
+  "rank_diff": -2,
   "rivals": [
     {
-      "app_id": "730",
-      "name": "Counter-Strike 2",
+      "app_id": "2694490",
+      "name": "Path of Exile 2",
       "rank": 1,
-      "rank_diff": 0,
+      "rank_diff": 1,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
     },
     {
-      "app_id": "2694490",
-      "name": "Path of Exile 2",
+      "app_id": "730",
+      "name": "Counter-Strike 2",
       "rank": 2,
-      "rank_diff": 0,
+      "rank_diff": -1,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
@@ -79,7 +79,7 @@
       "app_id": "4262460",
       "name": "ROB RUN",
       "rank": 9,
-      "rank_diff": 1,
+      "rank_diff": 0,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
@@ -88,7 +88,7 @@
       "app_id": "4435490",
       "name": "Call of Duty®: Modern Warfare® 4",
       "rank": 10,
-      "rank_diff": -1,
+      "rank_diff": 0,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 30
@@ -105,8 +105,8 @@
     {
       "app_id": "2406770",
       "name": "Bodycam",
-      "rank": 13,
-      "rank_diff": 2,
+      "rank": 12,
+      "rank_diff": 1,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 25
@@ -115,7 +115,7 @@
       "app_id": "236390",
       "name": "War Thunder",
       "rank": 14,
-      "rank_diff": -1,
+      "rank_diff": 0,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
@@ -124,7 +124,7 @@
       "app_id": "230410",
       "name": "Warframe",
       "rank": 16,
-      "rank_diff": 2,
+      "rank_diff": 0,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
@@ -139,28 +139,28 @@
       "discount_pct": 70
     },
     {
-      "app_id": "2483190",
-      "name": "Forza Horizon 6",
-      "rank": 18,
-      "rank_diff": 1,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 25
-    },
-    {
       "app_id": "2767030",
       "name": "Marvel Rivals",
-      "rank": 19,
-      "rank_diff": 0,
+      "rank": 18,
+      "rank_diff": 1,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
     },
     {
+      "app_id": "2483190",
+      "name": "Forza Horizon 6",
+      "rank": 19,
+      "rank_diff": -1,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 25
+    },
+    {
       "app_id": "1144200",
       "name": "Ready or Not",
-      "rank": 21,
-      "rank_diff": 3,
+      "rank": 20,
+      "rank_diff": 1,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 60
@@ -168,8 +168,8 @@
     {
       "app_id": "578080",
       "name": "PUBG: BATTLEGROUNDS",
-      "rank": 22,
-      "rank_diff": -6,
+      "rank": 21,
+      "rank_diff": 1,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
@@ -177,8 +177,8 @@
     {
       "app_id": "553850",
       "name": "HELLDIVERS™ 2",
-      "rank": 23,
-      "rank_diff": 0,
+      "rank": 22,
+      "rank_diff": 1,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 25
@@ -187,7 +187,7 @@
       "app_id": "3240220",
       "name": "Grand Theft Auto V Enhanced",
       "rank": 24,
-      "rank_diff": -2,
+      "rank_diff": 0,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 50
@@ -196,10 +196,28 @@
       "app_id": "2358720",
       "name": "Black Myth: Wukong",
       "rank": 25,
-      "rank_diff": -2,
+      "rank_diff": 0,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 30
+    },
+    {
+      "app_id": "1426210",
+      "name": "It Takes Two",
+      "rank": 26,
+      "rank_diff": 0,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 80
+    },
+    {
+      "app_id": "413150",
+      "name": "Stardew Valley",
+      "rank": 27,
+      "rank_diff": 0,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 40
     }
   ]
 }
