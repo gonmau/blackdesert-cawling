@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-20T14:52:10.733801+09:00",
-  "crimson_desert_rank": 30,
-  "rank_diff": -2,
+  "generated_at": "2026-12-20T20:35:11.228468+09:00",
+  "crimson_desert_rank": 27,
+  "rank_diff": 3,
   "rivals": [
     {
       "app_id": "730",
       "name": "Counter-Strike 2",
       "rank": 1,
-      "rank_diff": 1,
+      "rank_diff": 0,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
@@ -16,7 +16,7 @@
       "app_id": "2694490",
       "name": "Path of Exile 2",
       "rank": 2,
-      "rank_diff": -1,
+      "rank_diff": 0,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
@@ -40,22 +40,22 @@
       "discount_pct": 60
     },
     {
-      "app_id": "1086940",
-      "name": "Baldur's Gate 3",
-      "rank": 5,
-      "rank_diff": 1,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 35
-    },
-    {
       "app_id": "570",
       "name": "Dota 2",
-      "rank": 6,
-      "rank_diff": -1,
+      "rank": 5,
+      "rank_diff": 1,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
+    },
+    {
+      "app_id": "1086940",
+      "name": "Baldur's Gate 3",
+      "rank": 6,
+      "rank_diff": -1,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 35
     },
     {
       "app_id": "1091500",
@@ -79,7 +79,7 @@
       "app_id": "4435490",
       "name": "Call of Duty®: Modern Warfare® 4",
       "rank": 9,
-      "rank_diff": 1,
+      "rank_diff": 0,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 30
@@ -88,7 +88,7 @@
       "app_id": "4262460",
       "name": "ROB RUN",
       "rank": 10,
-      "rank_diff": -1,
+      "rank_diff": 0,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
@@ -103,10 +103,19 @@
       "discount_pct": 75
     },
     {
+      "app_id": "578080",
+      "name": "PUBG: BATTLEGROUNDS",
+      "rank": 12,
+      "rank_diff": 5,
+      "is_free": true,
+      "is_discounted": false,
+      "discount_pct": 0
+    },
+    {
       "app_id": "230410",
       "name": "Warframe",
-      "rank": 12,
-      "rank_diff": 4,
+      "rank": 14,
+      "rank_diff": -2,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
@@ -114,8 +123,8 @@
     {
       "app_id": "2406770",
       "name": "Bodycam",
-      "rank": 13,
-      "rank_diff": -1,
+      "rank": 15,
+      "rank_diff": -2,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 25
@@ -123,17 +132,8 @@
     {
       "app_id": "236390",
       "name": "War Thunder",
-      "rank": 15,
+      "rank": 16,
       "rank_diff": -1,
-      "is_free": true,
-      "is_discounted": false,
-      "discount_pct": 0
-    },
-    {
-      "app_id": "578080",
-      "name": "PUBG: BATTLEGROUNDS",
-      "rank": 17,
-      "rank_diff": 4,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
@@ -141,26 +141,17 @@
     {
       "app_id": "1771300",
       "name": "Kingdom Come: Deliverance II",
-      "rank": 18,
-      "rank_diff": -1,
+      "rank": 17,
+      "rank_diff": 1,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 70
     },
     {
-      "app_id": "2767030",
-      "name": "Marvel Rivals",
-      "rank": 19,
-      "rank_diff": -1,
-      "is_free": true,
-      "is_discounted": false,
-      "discount_pct": 0
-    },
-    {
       "app_id": "2483190",
       "name": "Forza Horizon 6",
-      "rank": 20,
-      "rank_diff": -1,
+      "rank": 18,
+      "rank_diff": 2,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 25
@@ -168,8 +159,8 @@
     {
       "app_id": "1426210",
       "name": "It Takes Two",
-      "rank": 21,
-      "rank_diff": 5,
+      "rank": 19,
+      "rank_diff": 2,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 80
@@ -177,56 +168,47 @@
     {
       "app_id": "413150",
       "name": "Stardew Valley",
-      "rank": 22,
-      "rank_diff": 5,
+      "rank": 20,
+      "rank_diff": 2,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 40
     },
     {
-      "app_id": "2358720",
-      "name": "Black Myth: Wukong",
-      "rank": 23,
-      "rank_diff": 2,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 30
-    },
-    {
       "app_id": "3240220",
       "name": "Grand Theft Auto V Enhanced",
-      "rank": 24,
-      "rank_diff": 0,
+      "rank": 22,
+      "rank_diff": 2,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 50
     },
     {
+      "app_id": "2358720",
+      "name": "Black Myth: Wukong",
+      "rank": 23,
+      "rank_diff": 0,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 30
+    },
+    {
       "app_id": "1144200",
       "name": "Ready or Not",
       "rank": 25,
-      "rank_diff": -5,
+      "rank_diff": 0,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 60
     },
     {
-      "app_id": "553850",
-      "name": "HELLDIVERS™ 2",
+      "app_id": "227300",
+      "name": "Euro Truck Simulator 2",
       "rank": 26,
-      "rank_diff": -4,
+      "rank_diff": 0,
       "is_free": false,
       "is_discounted": true,
-      "discount_pct": 25
-    },
-    {
-      "app_id": "1172470",
-      "name": "Apex Legends™",
-      "rank": 29,
-      "rank_diff": 0,
-      "is_free": true,
-      "is_discounted": false,
-      "discount_pct": 0
+      "discount_pct": 75
     }
   ]
 }
