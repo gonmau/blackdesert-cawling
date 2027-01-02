@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-02T16:27:42.370249+09:00",
+  "generated_at": "2027-01-03T00:01:09.601116+09:00",
   "crimson_desert_rank": 31,
-  "rank_diff": -3,
+  "rank_diff": 0,
   "rivals": [
     {
       "app_id": "2694490",
@@ -34,16 +34,16 @@
       "app_id": "570",
       "name": "Dota 2",
       "rank": 5,
-      "rank_diff": 2,
+      "rank_diff": 0,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
     },
     {
-      "app_id": "2767030",
-      "name": "Marvel Rivals",
+      "app_id": "4262460",
+      "name": "ROB RUN",
       "rank": 6,
-      "rank_diff": -1,
+      "rank_diff": 4,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
@@ -52,16 +52,7 @@
       "app_id": "359550",
       "name": "Tom Clancy's Rainbow Six Siege",
       "rank": 7,
-      "rank_diff": -1,
-      "is_free": true,
-      "is_discounted": false,
-      "discount_pct": 0
-    },
-    {
-      "app_id": "1172470",
-      "name": "Apex Legends™",
-      "rank": 8,
-      "rank_diff": 4,
+      "rank_diff": 0,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
@@ -69,15 +60,24 @@
     {
       "app_id": "1245620",
       "name": "ELDEN RING",
-      "rank": 9,
-      "rank_diff": 0,
+      "rank": 8,
+      "rank_diff": 1,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 35
     },
     {
-      "app_id": "4262460",
-      "name": "ROB RUN",
+      "app_id": "2767030",
+      "name": "Marvel Rivals",
+      "rank": 9,
+      "rank_diff": -3,
+      "is_free": true,
+      "is_discounted": false,
+      "discount_pct": 0
+    },
+    {
+      "app_id": "1172470",
+      "name": "Apex Legends™",
       "rank": 10,
       "rank_diff": -2,
       "is_free": true,
@@ -85,10 +85,19 @@
       "discount_pct": 0
     },
     {
+      "app_id": "4080220",
+      "name": "EA SPORTS FC™ 27",
+      "rank": 11,
+      "rank_diff": 3,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 60
+    },
+    {
       "app_id": "3932890",
       "name": "Escape from Tarkov",
-      "rank": 11,
-      "rank_diff": 0,
+      "rank": 12,
+      "rank_diff": -1,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 25
@@ -96,8 +105,8 @@
     {
       "app_id": "1086940",
       "name": "Baldur's Gate 3",
-      "rank": 12,
-      "rank_diff": 1,
+      "rank": 13,
+      "rank_diff": -1,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 35
@@ -105,35 +114,17 @@
     {
       "app_id": "1091500",
       "name": "Cyberpunk 2077",
-      "rank": 13,
-      "rank_diff": 2,
+      "rank": 14,
+      "rank_diff": -1,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 70
     },
     {
-      "app_id": "4080220",
-      "name": "EA SPORTS FC™ 27",
-      "rank": 14,
-      "rank_diff": -4,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 60
-    },
-    {
-      "app_id": "4162040",
-      "name": "Zenless Zone Zero",
-      "rank": 15,
-      "rank_diff": -1,
-      "is_free": true,
-      "is_discounted": false,
-      "discount_pct": 0
-    },
-    {
       "app_id": "4435490",
       "name": "Call of Duty®: Modern Warfare® 4",
-      "rank": 16,
-      "rank_diff": 0,
+      "rank": 15,
+      "rank_diff": 1,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 30
@@ -141,17 +132,8 @@
     {
       "app_id": "3393110",
       "name": "AION 2",
-      "rank": 17,
-      "rank_diff": 0,
-      "is_free": true,
-      "is_discounted": false,
-      "discount_pct": 0
-    },
-    {
-      "app_id": "230410",
-      "name": "Warframe",
-      "rank": 18,
-      "rank_diff": 0,
+      "rank": 16,
+      "rank_diff": 1,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
@@ -159,26 +141,35 @@
     {
       "app_id": "1174180",
       "name": "Red Dead Redemption 2",
-      "rank": 19,
-      "rank_diff": 1,
+      "rank": 17,
+      "rank_diff": 2,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 75
     },
     {
-      "app_id": "236390",
-      "name": "War Thunder",
-      "rank": 20,
+      "app_id": "4162040",
+      "name": "Zenless Zone Zero",
+      "rank": 18,
+      "rank_diff": -3,
+      "is_free": true,
+      "is_discounted": false,
+      "discount_pct": 0
+    },
+    {
+      "app_id": "230410",
+      "name": "Warframe",
+      "rank": 19,
       "rank_diff": -1,
       "is_free": true,
       "is_discounted": false,
       "discount_pct": 0
     },
     {
-      "app_id": "252490",
-      "name": "Rust",
-      "rank": 21,
-      "rank_diff": 0,
+      "app_id": "3240220",
+      "name": "Grand Theft Auto V Enhanced",
+      "rank": 20,
+      "rank_diff": 7,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 50
@@ -186,83 +177,92 @@
     {
       "app_id": "2483190",
       "name": "Forza Horizon 6",
+      "rank": 21,
+      "rank_diff": 1,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 25
+    },
+    {
+      "app_id": "252490",
+      "name": "Rust",
       "rank": 22,
-      "rank_diff": 0,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 25
-    },
-    {
-      "app_id": "381210",
-      "name": "Dead by Daylight",
-      "rank": 23,
-      "rank_diff": 0,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 60
-    },
-    {
-      "app_id": "1144200",
-      "name": "Ready or Not",
-      "rank": 24,
-      "rank_diff": 1,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 60
-    },
-    {
-      "app_id": "2406770",
-      "name": "Bodycam",
-      "rank": 25,
       "rank_diff": -1,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 25
-    },
-    {
-      "app_id": "553850",
-      "name": "HELLDIVERS™ 2",
-      "rank": 26,
-      "rank_diff": 1,
-      "is_free": false,
-      "is_discounted": true,
-      "discount_pct": 25
-    },
-    {
-      "app_id": "3240220",
-      "name": "Grand Theft Auto V Enhanced",
-      "rank": 27,
-      "rank_diff": 0,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 50
     },
     {
-      "app_id": "4356430",
-      "name": "NBA 2K27",
-      "rank": 28,
-      "rank_diff": 0,
+      "app_id": "236390",
+      "name": "War Thunder",
+      "rank": 23,
+      "rank_diff": -3,
+      "is_free": true,
+      "is_discounted": false,
+      "discount_pct": 0
+    },
+    {
+      "app_id": "381210",
+      "name": "Dead by Daylight",
+      "rank": 24,
+      "rank_diff": -1,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 60
     },
     {
+      "app_id": "1771300",
+      "name": "Kingdom Come: Deliverance II",
+      "rank": 25,
+      "rank_diff": 5,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 70
+    },
+    {
+      "app_id": "1144200",
+      "name": "Ready or Not",
+      "rank": 26,
+      "rank_diff": -2,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 60
+    },
+    {
+      "app_id": "1426210",
+      "name": "It Takes Two",
+      "rank": 27,
+      "rank_diff": 0,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 80
+    },
+    {
+      "app_id": "2406770",
+      "name": "Bodycam",
+      "rank": 28,
+      "rank_diff": -3,
+      "is_free": false,
+      "is_discounted": true,
+      "discount_pct": 25
+    },
+    {
       "app_id": "3764200",
       "name": "Resident Evil Requiem",
       "rank": 29,
-      "rank_diff": -3,
+      "rank_diff": 0,
       "is_free": false,
       "is_discounted": true,
       "discount_pct": 43
     },
     {
-      "app_id": "1771300",
-      "name": "Kingdom Come: Deliverance II",
+      "app_id": "4356430",
+      "name": "NBA 2K27",
       "rank": 30,
-      "rank_diff": 0,
+      "rank_diff": -2,
       "is_free": false,
       "is_discounted": true,
-      "discount_pct": 70
+      "discount_pct": 60
     }
   ]
 }
